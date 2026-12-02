@@ -7,7 +7,6 @@ Software tool for evaluating the CO₂ reduction potential of lighter and more e
 AeroCO2 calculates how much fuel and CO₂ can be saved on a reference long-haul flight when cabin components become lighter or use less power. The Boeing 787 is the preferred reference aircraft.
 
 # Current status
-*Milestone "Lauffähiger Code", November 2026* 
 
 First runnable prototype: `src/aeroco2/main.py` calculates fuel burn and CO₂ for an example A319 flight using OpenAP and plots the fuel flow. It is adapted from the OpenAP examples (see [Acknowledgements](#acknowledgements)). See [Setup](#setup) and [Usage](#usage) for how to run it.
 
