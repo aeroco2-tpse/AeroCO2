@@ -10,5 +10,5 @@ def load_flight_data(filepath):
         DataFrame: Loaded flight data.
     """
     df = pd.read_csv(filepath, parse_dates=["timestamp"], dtype={"icao24": str},)
-    df = df.assign(d_ts=lambda d: d.timestamp.diff().dt.total_seconds().bfill())
+    df = df.assign(d_ts=lambda d: d.timestamp.diff().dt.total_seconds().bfill().fillna(0.0))
     return df
