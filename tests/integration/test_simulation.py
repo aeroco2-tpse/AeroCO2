@@ -1,7 +1,7 @@
 import pandas as pd
 import pytest
 
-from aeroco2.simulation import simulate_flight
+from aeroco2.flight_model import simulate_flight
 
 CO2_PER_KG_FUEL = 3.16   # ICAO-factor
 

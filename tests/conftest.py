@@ -18,7 +18,7 @@ def reference_flight_path() -> Path:
 @pytest.fixture
 def reference_flight() -> pd.DataFrame:
     """Tests the chosen reference flight (Paris -> Stockholm)"""
-    from aeroco2.flight_data import load_flight_data
+    from aeroco2.data_loader import load_flight_data
 
     return load_flight_data(REFERENCE_FLIGHT)
 
