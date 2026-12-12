@@ -88,3 +88,4 @@ def test_reference_flight_timestamps_are_strictly_increasing(reference_flight):
 def test_reference_flight_has_no_missing_values_in_model_inputs(reference_flight):
     inputs = reference_flight[["altitude", "groundspeed", "vertical_rate", "d_ts"]]
     assert not inputs.isna().any().any()
+
