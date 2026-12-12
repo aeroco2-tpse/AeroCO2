@@ -15,6 +15,9 @@ def simulate_flight(airplane: str, mass_takeoff_assumed: float, flight_data: pd.
     emission = openap.Emission(ac=airplane)
 
 
+    if mass_takeoff_assumed <= 0:
+        raise ValueError(f"mass_takeoff_assumed must be positive, got {mass_takeoff_assumed}")
+
     mass_current = mass_takeoff_assumed
     fuel_every_step = []
     fuel_flow_every_step = []

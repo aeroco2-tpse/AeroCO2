@@ -1,19 +1,20 @@
+import pytest
+
 from aeroco2.calculations import calculate_new_weight
 
 
-def test_calculate_new_weight():
-    result = calculate_new_weight(66000, 500)
+@pytest.mark.parametrize(
+    "old_weight, savings, expected",
+    [
+        (66000, 1000, 65000),   # typical case
+        (66000, 0, 66000),      # no savings -> remains the same
+        (100.5, 0.5, 100.0),    # Decimal numbers
+        (1000, 1000, 0),        # Edge case: saved everything
+    ],
+)
+def test_calculate_new_weight(old_weight, savings, expected):
+    assert calculate_new_weight(old_weight, savings) == pytest.approx(expected)
 
-    assert result == 65500
-
-
-def test_calculate_new_weight_without_savings():
-    result = calculate_new_weight(66000, 0)
-
-    assert result == 66000
-
-
-def test_calculate_new_weight_with_decimal_values():
-    result = calculate_new_weight(66000, 125.5)
-
-    assert result == 65874.5
+def test_negative_savings_are_rejected():
+    with pytest.raises(ValueError):
+        calculate_new_weight(66000, -500)
