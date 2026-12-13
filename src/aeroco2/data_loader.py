@@ -1,4 +1,6 @@
 import pandas as pd
+from aeroco2.config import CabinConfig
+
 def load_flight_data(filepath):
     """
     Load flight data from a CSV file.
@@ -34,8 +36,12 @@ def load_config(filepath):
         filepath (path) : path to the csv file
     
     Returns:
-        DataFrame: Loaded component data.
+        return {config_id: CabinConfig}.
     """
     df = pd.read_csv(filepath)
-    return df
+    configs = {}
+    for _, row in df.iterrows():
+        values = {name: row[name] for name in CabinConfig.COUNT_FIELDS}
+        configs[row["config_id"]] = CabinConfig(row["aircraft"], **values)
+    return configs
 

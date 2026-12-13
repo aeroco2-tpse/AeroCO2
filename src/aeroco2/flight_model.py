@@ -58,6 +58,5 @@ def simulate_flight(airplane: str, mass_takeoff_assumed: float, flight_data: pd.
         "initial_mass": mass_takeoff_assumed,
         "final_mass": mass_current
     }
-
     
    

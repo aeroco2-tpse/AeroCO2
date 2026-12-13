@@ -1,0 +1,93 @@
+config_id,aircraft,airline,variant,first_seats,business_seats,premium_economy_seats,economy_seats,carpet_area_m2,cabin_lights,meal_trolleys,galley_chillers,water_boilers,seats_source,class_mapping
+aeromexico,b789,Aeroméxico,Boeing 787-9,0,36,0,238,230,200,30,5,6,"AeroLOPA, Boeing 787-9 seat maps (accessed 2026-12-13)",inferred (2 or 4 cabins)
+air_canada,b789,Air Canada,Boeing 787-9,0,30,21,247,230,200,30,5,6,"AeroLOPA, Boeing 787-9 seat maps (accessed 2026-12-13)",inferred from cabin order
+air_china,b789,Air China,Boeing 787-9,0,30,34,229,230,200,30,5,6,"AeroLOPA, Boeing 787-9 seat maps (accessed 2026-12-13)",inferred from cabin order
+air_europa_1,b789,Air Europa,Boeing 787-9,0,30,0,303,230,200,30,5,6,"AeroLOPA, Boeing 787-9 seat maps (accessed 2026-12-13)",inferred (2 or 4 cabins)
+air_europa_2,b789,Air Europa,Boeing 787-9,0,32,0,307,230,200,30,5,6,"AeroLOPA, Boeing 787-9 seat maps (accessed 2026-12-13)",inferred (2 or 4 cabins)
+air_europa_boeing_787_9_ec_ogy,b789,Air Europa,Boeing 787-9 EC-OGY,0,28,0,287,230,200,30,5,6,"AeroLOPA, Boeing 787-9 seat maps (accessed 2026-12-13)",inferred (2 or 4 cabins)
+air_france,b789,Air France,Boeing 787-9,0,30,21,228,230,200,30,5,6,"AeroLOPA, Boeing 787-9 seat maps (accessed 2026-12-13)",inferred from cabin order
+air_india_former_vistara,b789,Air India,Former Vistara,0,30,21,248,230,200,30,5,6,"AeroLOPA, Boeing 787-9 seat maps (accessed 2026-12-13)",inferred from cabin order
+air_india_2026_cabin_iteration,b789,Air India,2026 cabin iteration,0,30,28,238,230,200,30,5,6,"AeroLOPA, Boeing 787-9 seat maps (accessed 2026-12-13)",inferred from cabin order
+air_new_zealand_1,b789,Air New Zealand,Boeing 787-9,0,18,21,263,230,200,30,5,6,"AeroLOPA, Boeing 787-9 seat maps (accessed 2026-12-13)",inferred from cabin order
+air_new_zealand_2,b789,Air New Zealand,Boeing 787-9,0,27,33,215,230,200,30,5,6,"AeroLOPA, Boeing 787-9 seat maps (accessed 2026-12-13)",inferred from cabin order
+air_new_zealand_3,b789,Air New Zealand,Boeing 787-9,0,26,33,213,230,200,30,5,6,"AeroLOPA, Boeing 787-9 seat maps (accessed 2026-12-13)",inferred from cabin order
+air_new_zealand_4,b789,Air New Zealand,Boeing 787-9,0,42,52,120,230,200,30,5,6,"AeroLOPA, Boeing 787-9 seat maps (accessed 2026-12-13)",inferred from cabin order
+air_new_zealand_5,b789,Air New Zealand,Boeing 787-9,0,42,52,125,230,200,30,5,6,"AeroLOPA, Boeing 787-9 seat maps (accessed 2026-12-13)",inferred from cabin order
+air_premia_1,b789,Air Premia,Boeing 787-9,0,56,0,253,230,200,30,5,6,"AeroLOPA, Boeing 787-9 seat maps (accessed 2026-12-13)",inferred (2 or 4 cabins)
+air_premia_2,b789,Air Premia,Boeing 787-9,0,56,0,264,230,200,30,5,6,"AeroLOPA, Boeing 787-9 seat maps (accessed 2026-12-13)",inferred (2 or 4 cabins)
+air_premia_3,b789,Air Premia,Boeing 787-9,0,35,0,309,230,200,30,5,6,"AeroLOPA, Boeing 787-9 seat maps (accessed 2026-12-13)",inferred (2 or 4 cabins)
+air_tahiti_nui,b789,Air Tahiti Nui,Boeing 787-9,0,30,32,232,230,200,30,5,6,"AeroLOPA, Boeing 787-9 seat maps (accessed 2026-12-13)",inferred from cabin order
+alaska_airlines,b789,Alaska Airlines,Boeing 787-9,0,34,0,266,230,200,30,5,6,"AeroLOPA, Boeing 787-9 seat maps (accessed 2026-12-13)",inferred (2 or 4 cabins)
+american_airlines_super_diamond,b789,American Airlines,Super Diamond,0,30,21,234,230,200,30,5,6,"AeroLOPA, Boeing 787-9 seat maps (accessed 2026-12-13)",inferred from cabin order
+american_airlines_flagship_suites,b789,American Airlines,Flagship Suites,0,51,32,161,230,200,30,5,6,"AeroLOPA, Boeing 787-9 seat maps (accessed 2026-12-13)",inferred from cabin order
+ana_international_1,b789,ANA,International,0,48,21,146,230,200,30,5,6,"AeroLOPA, Boeing 787-9 seat maps (accessed 2026-12-13)",inferred from cabin order
+ana_international_2,b789,ANA,International,0,40,14,192,230,200,30,5,6,"AeroLOPA, Boeing 787-9 seat maps (accessed 2026-12-13)",inferred from cabin order
+ana_domestic_1,b789,ANA,Domestic,0,18,0,377,230,200,30,5,6,"AeroLOPA, Boeing 787-9 seat maps (accessed 2026-12-13)",inferred (2 or 4 cabins)
+ana_domestic_2,b789,ANA,Domestic,0,28,0,347,230,200,30,5,6,"AeroLOPA, Boeing 787-9 seat maps (accessed 2026-12-13)",inferred (2 or 4 cabins)
+ana_the_room_fx,b789,ANA,The Room FX,0,48,21,137,230,200,30,5,6,"AeroLOPA, Boeing 787-9 seat maps (accessed 2026-12-13)",inferred from cabin order
+austrian_airlines,b789,Austrian Airlines,Boeing 787-9,0,26,21,247,230,200,30,5,6,"AeroLOPA, Boeing 787-9 seat maps (accessed 2026-12-13)",inferred from cabin order
+biman_bangladesh_airlines,b789,Biman Bangladesh Airlines,Boeing 787-9,0,30,21,247,230,200,30,5,6,"AeroLOPA, Boeing 787-9 seat maps (accessed 2026-12-13)",inferred from cabin order
+british_airways_2015_cabin_iteration,b789,British Airways,2015 cabin iteration,8,42,39,127,230,200,30,5,6,"AeroLOPA, Boeing 787-9 seat maps (accessed 2026-12-13)",inferred (2 or 4 cabins)
+british_airways_2026_cabin_iteration,b789,British Airways,2026 cabin iteration,8,38,39,130,230,200,30,5,6,"AeroLOPA, Boeing 787-9 seat maps (accessed 2026-12-13)",inferred (2 or 4 cabins)
+china_eastern,b789,China Eastern,Boeing 787-9,0,30,28,227,230,200,30,5,6,"AeroLOPA, Boeing 787-9 seat maps (accessed 2026-12-13)",inferred from cabin order
+china_southern_vantage_xl_1,b789,China Southern,Vantage XL,0,28,0,269,230,200,30,5,6,"AeroLOPA, Boeing 787-9 seat maps (accessed 2026-12-13)",inferred (2 or 4 cabins)
+china_southern_vantage_xl_2,b789,China Southern,Vantage XL,0,28,0,269,230,200,30,5,6,"AeroLOPA, Boeing 787-9 seat maps (accessed 2026-12-13)",inferred (2 or 4 cabins)
+china_southern_vantage_xl_3,b789,China Southern,Vantage XL,0,28,28,220,230,200,30,5,6,"AeroLOPA, Boeing 787-9 seat maps (accessed 2026-12-13)",inferred from cabin order
+egyptair,b789,Egyptair,Boeing 787-9,0,30,0,279,230,200,30,5,6,"AeroLOPA, Boeing 787-9 seat maps (accessed 2026-12-13)",inferred (2 or 4 cabins)
+el_al,b789,El Al,Boeing 787-9,0,32,35,204,230,200,30,5,6,"AeroLOPA, Boeing 787-9 seat maps (accessed 2026-12-13)",inferred from cabin order
+el_al_4x_edn,b789,El Al,4X-EDN,0,30,34,229,230,200,30,5,6,"AeroLOPA, Boeing 787-9 seat maps (accessed 2026-12-13)",inferred from cabin order
+ethiopian_diamond_parallel,b789,Ethiopian,Diamond Parallel,0,30,0,285,230,200,30,5,6,"AeroLOPA, Boeing 787-9 seat maps (accessed 2026-12-13)",inferred (2 or 4 cabins)
+ethiopian_super_diamond,b789,Ethiopian,Super Diamond,0,30,0,285,230,200,30,5,6,"AeroLOPA, Boeing 787-9 seat maps (accessed 2026-12-13)",inferred (2 or 4 cabins)
+etihad_airways_2015_cabin_iteration_1,b789,Etihad Airways,2015 cabin iteration,8,28,0,190,230,200,30,5,6,"AeroLOPA, Boeing 787-9 seat maps (accessed 2026-12-13)",inferred from cabin order
+etihad_airways_2015_cabin_iteration_2,b789,Etihad Airways,2015 cabin iteration,0,28,0,262,230,200,30,5,6,"AeroLOPA, Boeing 787-9 seat maps (accessed 2026-12-13)",inferred (2 or 4 cabins)
+etihad_airways_2024_cabin_iteration,b789,Etihad Airways,2024 cabin iteration,0,32,0,271,230,200,30,5,6,"AeroLOPA, Boeing 787-9 seat maps (accessed 2026-12-13)",inferred (2 or 4 cabins)
+etihad_airways_2026_cabin_iteration,b789,Etihad Airways,2026 cabin iteration,0,28,0,271,230,200,30,5,6,"AeroLOPA, Boeing 787-9 seat maps (accessed 2026-12-13)",inferred (2 or 4 cabins)
+eva_air_1,b789,EVA Air,Boeing 787-9,0,26,0,278,230,200,30,5,6,"AeroLOPA, Boeing 787-9 seat maps (accessed 2026-12-13)",inferred (2 or 4 cabins)
+eva_air_2,b789,EVA Air,Boeing 787-9,0,26,28,224,230,200,30,5,6,"AeroLOPA, Boeing 787-9 seat maps (accessed 2026-12-13)",inferred from cabin order
+gulf_air,b789,Gulf Air,Boeing 787-9,0,26,0,256,230,200,30,5,6,"AeroLOPA, Boeing 787-9 seat maps (accessed 2026-12-13)",inferred (2 or 4 cabins)
+hainan_airlines_aura_lite,b789,Hainan Airlines,Aura Lite,0,30,0,259,230,200,30,5,6,"AeroLOPA, Boeing 787-9 seat maps (accessed 2026-12-13)",inferred (2 or 4 cabins)
+hainan_airlines_cirrus_iii,b789,Hainan Airlines,Cirrus III,0,30,0,262,230,200,30,5,6,"AeroLOPA, Boeing 787-9 seat maps (accessed 2026-12-13)",inferred (2 or 4 cabins)
+hainan_airlines_dream_feather_interior,b789,Hainan Airlines,Dream Feather interior,0,26,21,247,230,200,30,5,6,"AeroLOPA, Boeing 787-9 seat maps (accessed 2026-12-13)",inferred from cabin order
+indigo,b789,IndiGo,Boeing 787-9,0,56,0,282,230,200,30,5,6,"AeroLOPA, Boeing 787-9 seat maps (accessed 2026-12-13)",inferred (2 or 4 cabins)
+japan_airlines_international_apex,b789,Japan Airlines,International Apex,0,44,35,116,230,200,30,5,6,"AeroLOPA, Boeing 787-9 seat maps (accessed 2026-12-13)",inferred from cabin order
+japan_airlines_international_sky_suite_iii_1,b789,Japan Airlines,International Sky Suite III,0,52,35,116,230,200,30,5,6,"AeroLOPA, Boeing 787-9 seat maps (accessed 2026-12-13)",inferred from cabin order
+japan_airlines_international_sky_suite_iii_2,b789,Japan Airlines,International Sky Suite III,0,28,21,190,230,200,30,5,6,"AeroLOPA, Boeing 787-9 seat maps (accessed 2026-12-13)",inferred from cabin order
+juneyao_air,b789,Juneyao Air,Boeing 787-9,0,29,0,295,230,200,30,5,6,"AeroLOPA, Boeing 787-9 seat maps (accessed 2026-12-13)",inferred (2 or 4 cabins)
+klm,b789,KLM,Boeing 787-9,0,30,21,224,230,200,30,5,6,"AeroLOPA, Boeing 787-9 seat maps (accessed 2026-12-13)",inferred from cabin order
+korean_air_1,b789,Korean Air,Boeing 787-9,0,24,0,245,230,200,30,5,6,"AeroLOPA, Boeing 787-9 seat maps (accessed 2026-12-13)",inferred (2 or 4 cabins)
+korean_air_2,b789,Korean Air,Boeing 787-9,0,24,0,254,230,200,30,5,6,"AeroLOPA, Boeing 787-9 seat maps (accessed 2026-12-13)",inferred (2 or 4 cabins)
+latam_2015_cabin_iteration,b789,LATAM,2015 cabin iteration,0,30,0,277,230,200,30,5,6,"AeroLOPA, Boeing 787-9 seat maps (accessed 2026-12-13)",inferred (2 or 4 cabins)
+latam_2019_cabin_iteration,b789,LATAM,2019 cabin iteration,0,30,0,273,230,200,30,5,6,"AeroLOPA, Boeing 787-9 seat maps (accessed 2026-12-13)",inferred (2 or 4 cabins)
+latam_2026_cabin_iteration,b789,LATAM,2026 cabin iteration,0,30,0,273,230,200,30,5,6,"AeroLOPA, Boeing 787-9 seat maps (accessed 2026-12-13)",inferred (2 or 4 cabins)
+lot_polish_airlines,b789,LOT Polish Airlines,Boeing 787-9,0,24,21,249,230,200,30,5,6,"AeroLOPA, Boeing 787-9 seat maps (accessed 2026-12-13)",inferred from cabin order
+lufthansa,b789,Lufthansa,Boeing 787-9,0,26,21,247,230,200,30,5,6,"AeroLOPA, Boeing 787-9 seat maps (accessed 2026-12-13)",inferred from cabin order
+lufthansa_allegris,b789,Lufthansa,Allegris,0,28,28,231,230,200,30,5,6,"AeroLOPA, Boeing 787-9 seat maps (accessed 2026-12-13)",inferred from cabin order
+mongolian_airlines,b789,Mongolian Airlines,Boeing 787-9,0,30,36,226,230,200,30,5,6,"AeroLOPA, Boeing 787-9 seat maps (accessed 2026-12-13)",inferred from cabin order
+neos_1,b789,Neos,Boeing 787-9,0,28,0,331,230,200,30,5,6,"AeroLOPA, Boeing 787-9 seat maps (accessed 2026-12-13)",inferred (2 or 4 cabins)
+neos_2,b789,Neos,Boeing 787-9,0,28,0,327,230,200,30,5,6,"AeroLOPA, Boeing 787-9 seat maps (accessed 2026-12-13)",inferred (2 or 4 cabins)
+norse_atlantic_airways,b789,Norse Atlantic Airways,Boeing 787-9,0,56,0,282,230,200,30,5,6,"AeroLOPA, Boeing 787-9 seat maps (accessed 2026-12-13)",inferred (2 or 4 cabins)
+oman_air_1,b789,Oman Air,Boeing 787-9,0,30,0,258,230,200,30,5,6,"AeroLOPA, Boeing 787-9 seat maps (accessed 2026-12-13)",inferred (2 or 4 cabins)
+oman_air_2,b789,Oman Air,Boeing 787-9,8,24,0,232,230,200,30,5,6,"AeroLOPA, Boeing 787-9 seat maps (accessed 2026-12-13)",inferred from cabin order
+qantas,b789,Qantas,Boeing 787-9,0,42,28,166,230,200,30,5,6,"AeroLOPA, Boeing 787-9 seat maps (accessed 2026-12-13)",inferred from cabin order
+qatar_airways_adient_ascent,b789,Qatar Airways,Adient Ascent,0,30,0,281,230,200,30,5,6,"AeroLOPA, Boeing 787-9 seat maps (accessed 2026-12-13)",inferred (2 or 4 cabins)
+riyadh_air,b789,Riyadh Air,Boeing 787-9,0,28,39,223,230,200,30,5,6,"AeroLOPA, Boeing 787-9 seat maps (accessed 2026-12-13)",inferred from cabin order
+riyadh_air_hz_rxx,b789,Riyadh Air,HZ-RXX,0,30,0,258,230,200,30,5,6,"AeroLOPA, Boeing 787-9 seat maps (accessed 2026-12-13)",inferred (2 or 4 cabins)
+royal_air_maroc,b789,Royal Air Maroc,Boeing 787-9,0,26,0,276,230,200,30,5,6,"AeroLOPA, Boeing 787-9 seat maps (accessed 2026-12-13)",inferred (2 or 4 cabins)
+royal_air_maroc_cn_rha_b,b789,Royal Air Maroc,CN-RHA/B,0,16,28,276,230,200,30,5,6,"AeroLOPA, Boeing 787-9 seat maps (accessed 2026-12-13)",inferred from cabin order
+royal_jordanian,b789,Royal Jordanian,Boeing 787-9,0,32,0,280,230,200,30,5,6,"AeroLOPA, Boeing 787-9 seat maps (accessed 2026-12-13)",inferred (2 or 4 cabins)
+saudia,b789,Saudia,Boeing 787-9,0,24,0,274,230,200,30,5,6,"AeroLOPA, Boeing 787-9 seat maps (accessed 2026-12-13)",inferred (2 or 4 cabins)
+scoot,b789,Scoot,Boeing 787-9,0,35,0,343,230,200,30,5,6,"AeroLOPA, Boeing 787-9 seat maps (accessed 2026-12-13)",inferred (2 or 4 cabins)
+shanghai_airlines,b789,Shanghai Airlines,Boeing 787-9,0,30,28,227,230,200,30,5,6,"AeroLOPA, Boeing 787-9 seat maps (accessed 2026-12-13)",inferred from cabin order
+taag_angola_airlines_1,b789,TAAG Angola Airlines,Boeing 787-9,0,16,21,276,230,200,30,5,6,"AeroLOPA, Boeing 787-9 seat maps (accessed 2026-12-13)",inferred from cabin order
+taag_angola_airlines_2,b789,TAAG Angola Airlines,Boeing 787-9,0,63,0,282,230,200,30,5,6,"AeroLOPA, Boeing 787-9 seat maps (accessed 2026-12-13)",inferred (2 or 4 cabins)
+thai_airways_1,b789,Thai Airways,Boeing 787-9,0,30,0,268,230,200,30,5,6,"AeroLOPA, Boeing 787-9 seat maps (accessed 2026-12-13)",inferred (2 or 4 cabins)
+thai_airways_2,b789,Thai Airways,Boeing 787-9,0,30,0,262,230,200,30,5,6,"AeroLOPA, Boeing 787-9 seat maps (accessed 2026-12-13)",inferred (2 or 4 cabins)
+tui_airways_se_uk,b789,TUI Airways,SE UK,0,63,0,282,230,200,30,5,6,"AeroLOPA, Boeing 787-9 seat maps (accessed 2026-12-13)",inferred (2 or 4 cabins)
+turkish_airlines,b789,Turkish Airlines,Boeing 787-9,0,30,0,270,230,200,30,5,6,"AeroLOPA, Boeing 787-9 seat maps (accessed 2026-12-13)",inferred (2 or 4 cabins)
+united_airlines_polaris,b789,United Airlines,Polaris,0,48,21,188,230,200,30,5,6,"AeroLOPA, Boeing 787-9 seat maps (accessed 2026-12-13)",inferred from cabin order
+united_airlines_elevated_interiors,b789,United Airlines,Elevated interiors,0,64,35,123,230,200,30,5,6,"AeroLOPA, Boeing 787-9 seat maps (accessed 2026-12-13)",inferred from cabin order
+vietnam_airlines_1,b789,Vietnam Airlines,Boeing 787-9,0,28,35,211,230,200,30,5,6,"AeroLOPA, Boeing 787-9 seat maps (accessed 2026-12-13)",inferred from cabin order
+vietnam_airlines_2,b789,Vietnam Airlines,Boeing 787-9,0,28,0,283,230,200,30,5,6,"AeroLOPA, Boeing 787-9 seat maps (accessed 2026-12-13)",inferred (2 or 4 cabins)
+virgin_atlantic,b789,Virgin Atlantic,Boeing 787-9,0,31,35,192,230,200,30,5,6,"AeroLOPA, Boeing 787-9 seat maps (accessed 2026-12-13)",inferred from cabin order
+westjet,b789,WestJet,Boeing 787-9,0,16,28,276,230,200,30,5,6,"AeroLOPA, Boeing 787-9 seat maps (accessed 2026-12-13)",inferred from cabin order
+xiamenair_super_diamond,b789,XiamenAir,Super Diamond,0,30,0,257,230,200,30,5,6,"AeroLOPA, Boeing 787-9 seat maps (accessed 2026-12-13)",inferred (2 or 4 cabins)
