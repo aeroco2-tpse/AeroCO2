@@ -44,5 +44,5 @@ class CabinConfig:
         return CabinConfig(self.aircraft, **values)
 
     def __repr__(self):
-        return (f"CabinConfig({self.aircraft}: F{self.first_seats} J{self.business_seats}"
+        return (f"CabinConfig({self.aircraft}: F{self.first_seats} J{self.business_seats}" 
                 f"W{self.premium_economy_seats} Y{self.economy_seats}, total {self.total_seats})")
