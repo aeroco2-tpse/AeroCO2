@@ -39,3 +39,27 @@ def load_config(filepath):
     df = pd.read_csv(filepath)
     return df
 
+def prepare_components_for_config(components: pd.DataFrame, config: pd.Series) -> pd.DataFrame:
+    """
+    Prepare the components DataFrame for the config DataFrame.
+
+    Args:
+        components (DataFrame): The components DataFrame.
+        config (DataFrame): The config DataFrame.
+    Returns:
+        DataFrame: Prepared components DataFrame.
+    """
+    simulation_components = components.copy()
+    for index,row in simulation_components.iterrows():
+        if row["count_basis"] == "fixed":
+            simulation_components.loc[index, "quantity"] =row["count_per_basis"]
+        else:
+            if row["count_basis"] not in config.index:
+                raise ValueError(
+                f"Unknown count_basis: {row['count_basis']}"
+                )
+            simulation_components.loc[index, "quantity"] =row["count_per_basis"]*config[row["count_basis"]]
+        
+
+    simulation_components["total_weight"]=simulation_components["quantity"]*simulation_components["unit_mass"]
+    return simulation_components
