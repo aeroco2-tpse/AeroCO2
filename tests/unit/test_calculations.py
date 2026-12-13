@@ -1,7 +1,37 @@
 import pytest
 
-from aeroco2.calculations import calculate_new_weight
+from aeroco2.calculations import calculate_new_weight, calculate_weight_saving
 
+
+@pytest.mark.parametrize(
+   "quantity, unit_mass, reduction_percent, expected",
+    [
+        (10, 15, 10, 15),       # 10 Komponenten, je 15 kg, 10 % Reduktion
+        (10, 15, 0, 0),         # Keine Reduktion
+        (10, 15, 100, 150),     # Vollständige Reduktion
+        (0, 15, 10, 0),         # Keine Komponenten
+        (2.5, 10, 20, 5),       # Dezimalwerte
+    ],
+)
+def test_calculate_weight_saving(quantity, unit_mass, reduction_percent, expected):
+    assert calculate_weight_saving(quantity, unit_mass, reduction_percent) == pytest.approx(expected)
+
+@pytest.mark.parametrize(
+    "quantity, unit_mass, reduction_percent",
+    [
+        (-1, 15, 10),
+        (10, -15, 10),
+        (10, 15, -1),
+        (10, 15, 101),
+    ],
+)
+def test_invalid_inputs_are_rejected(
+    quantity, unit_mass, reduction_percent
+):
+    with pytest.raises(ValueError):
+        calculate_weight_saving(
+            quantity, unit_mass, reduction_percent
+        )
 
 @pytest.mark.parametrize(
     "old_weight, savings, expected",
@@ -18,3 +48,4 @@ def test_calculate_new_weight(old_weight, savings, expected):
 def test_negative_savings_are_rejected():
     with pytest.raises(ValueError):
         calculate_new_weight(66000, -500)
+

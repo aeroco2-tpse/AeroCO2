@@ -1,7 +1,7 @@
 import pandas as pd
 import pytest
 
-from aeroco2.flight_data import load_flight_data
+from aeroco2.data_loader import load_flight_data
 
 CSV_HEADER = "timestamp,icao24,altitude,groundspeed,vertical_rate\n"
 
