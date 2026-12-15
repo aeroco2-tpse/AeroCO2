@@ -1,7 +1,31 @@
 import pandas as pd
 import pytest
 
-from aeroco2.data_loader import load_flight_data
+from aeroco2.data_loader import load_flight_data,prepare_components_for_config,load_components,load_config
+# ============================================================
+#Fixtures
+# ============================================================
+@pytest.fixture
+def components():
+    return pd.DataFrame({
+        "component": ["economy_seat", "business_seat", "carpet", "oven"],
+        "count_basis": ["economy_seats", "business_seats", "fixed", "total_seats"],
+        "count_per_basis": [1, 1, 230, 0.03125],
+        "unit_mass": [12, 85, 1.85, 17.23]
+    })
+
+
+@pytest.fixture
+def config():
+    return pd.Series({
+        "economy_seats": 262,
+        "business_seats": 28,
+        "total_seats": 290
+    })
+
+# ============================================================
+# test load_flight_data 
+# ============================================================
 
 CSV_HEADER = "timestamp,icao24,altitude,groundspeed,vertical_rate\n"
 
@@ -89,3 +113,61 @@ def test_reference_flight_has_no_missing_values_in_model_inputs(reference_flight
     inputs = reference_flight[["altitude", "groundspeed", "vertical_rate", "d_ts"]]
     assert not inputs.isna().any().any()
 
+# ============================================================
+# test prepare_components_for_config
+# ============================================================
+
+def test_quantity_is_calculated_correctly(components, config):
+    result = prepare_components_for_config(components, config)
+
+    assert result["quantity"].tolist() == pytest.approx([
+        262, 28, 230, 9.0625
+    ])
+
+def test_total_weight_is_calculated_correctly(components, config):
+    result = prepare_components_for_config(components, config)
+
+    assert result["total_weight"].tolist() == pytest.approx([
+    3144, 2380, 425.5, 156.146875
+    ])
+
+def test_unknown_count_basis_raises_error(components, config):
+    components.loc[0, "count_basis"] = "unknown_basis"
+
+    with pytest.raises(ValueError, match="Unknown count_basis"):
+        prepare_components_for_config(components, config)
+
+# ============================================================
+# test load_components
+# ============================================================
+
+def test_load_components(tmp_path):
+    path = tmp_path / "components.csv"
+    path.write_text(
+        "component,unit_mass\n"
+        "economy_seat,12\n"
+        "business_seat,85\n"
+    )
+
+    df = load_components(path)
+
+    assert len(df) == 2
+    assert "component" in df.columns
+    assert df.loc[0, "unit_mass"] == 12
+
+# ============================================================
+# test load_config()
+# ============================================================
+
+def test_load_config(tmp_path):
+    path = tmp_path / "config.csv"
+    path.write_text(
+        "config_id,economy_seats,business_seats,total_seats\n"
+        "dual_class,262,28,290\n"
+    )
+
+    df = load_config(path)
+
+    assert len(df) == 1
+    assert df.loc[0, "config_id"] == "dual_class"
+    assert df.loc[0, "total_seats"] == 290
