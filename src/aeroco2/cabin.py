@@ -1,4 +1,3 @@
-# aeroco2/cabin.py
 
 class CabinConfig:
     COUNT_FIELDS = (

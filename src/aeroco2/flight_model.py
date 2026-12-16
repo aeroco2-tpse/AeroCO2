@@ -47,3 +47,21 @@ def simulate_flight(airplane: str, oew: float, flight_data: pd.DataFrame,
         "landing_mass": landing_mass,
         "flight_data": result,
     }
+
+def phase_times(flight):
+    """Time spent in each flight phase, in minutes."""
+    step = flight["t"].diff().shift(-1).fillna(0)            # seconds per row
+    in_air = flight["altitude"] > 0
+    top = flight["altitude"] > 0.95 * flight["altitude"].max()
+    cruise = flight[top & (flight["vertical_rate"] == 0)]
+    start, end = cruise.index[0], cruise.index[-1]           # first and last cruise row
+    row = flight.index
+
+    phases = {
+        "takeoff": ~in_air & (row < start),
+        "climb": in_air & (row < start),
+        "cruise": (row >= start) & (row <= end),
+        "descent": in_air & (row > end),
+        "landing": ~in_air & (row > end),
+    }
+    return {name: float(step[rows].sum() / 60) for name, rows in phases.items()}
