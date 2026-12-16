@@ -5,19 +5,23 @@ from aeroco2.flight_model import simulate_flight
 
 CO2_PER_KG_FUEL = 3.16   # ICAO-factor
 
+# simulate_flight starts from the landing mass (oew + payload + reserve).
+# 66000 kg takeoff mass - 4971 kg fuel, so the reference flight takes off with about 66 t.
+REFERENCE_LANDING_MASS = 61029
+
 
 # ---------- structure of the results ----------
 
 def test_result_contains_expected_keys(cruise_flight):
     result = simulate_flight("A319", 66000, cruise_flight)
     assert set(result) == {"fuel_consumed", "co2_emissions", "flight_data",
-                           "initial_mass", "final_mass"}
+                           "takeoff_mass", "landing_mass"}
 
 
 def test_result_flight_data_has_new_columns_and_same_length(cruise_flight):
     result = simulate_flight("A319", 66000, cruise_flight)
     df = result["flight_data"]
-    assert {"fuel_flow", "fuel", "co2_flow", "co2"} <= set(df.columns)
+    assert {"fuel_flow", "fuel", "co2"} <= set(df.columns)
     assert len(df) == len(cruise_flight)
 
 
@@ -37,7 +41,7 @@ def test_fuel_and_co2_are_positive(cruise_flight):
 
 def test_mass_balance(cruise_flight):
     result = simulate_flight("A319", 66000, cruise_flight)
-    assert result["initial_mass"] - result["fuel_consumed"] == pytest.approx(result["final_mass"])
+    assert result["takeoff_mass"] - result["fuel_consumed"] == pytest.approx(result["landing_mass"])
 
 
 def test_co2_is_3_16_times_fuel(cruise_flight):
@@ -68,10 +72,10 @@ def test_fuel_decreases_monotonically_with_mass(cruise_flight, lighter_mass):
 # ---------- edge cases & failure cases ----------
 
 def test_empty_flight_burns_nothing():
-    empty = pd.DataFrame({"altitude": [], "groundspeed": [], "vertical_rate": [], "d_ts": []})
+    empty = pd.DataFrame({"t": [], "altitude": [], "groundspeed": [], "vertical_rate": []})
     result = simulate_flight("A319", 66000, empty)
     assert result["fuel_consumed"] == 0
-    assert result["final_mass"] == 66000
+    assert result["takeoff_mass"] == 66000
 
 
 def test_unknown_aircraft_raises(cruise_flight):
@@ -87,18 +91,18 @@ def test_non_positive_mass_is_rejected(cruise_flight, bad_mass):
 
 # ---------- Integration tests with the example flight ----------
 
-def test_reference_flight_values_are_plausible(reference_flight):
+def test_reference_flight_values_are_plausible(reference_flight_with_t):
     """regression test
     reference values from a run with openap 2.6.2:
     ~4971 kg fuel, ~15708 kg CO2. Tolerance 5%, to account for model updates."""
-    result = simulate_flight("A319", 66000, reference_flight)
+    result = simulate_flight("A319", REFERENCE_LANDING_MASS, reference_flight_with_t)
     assert result["fuel_consumed"] == pytest.approx(4971, rel=0.05)
     assert result["co2_emissions"] == pytest.approx(15708, rel=0.05)
 
 
-def test_reference_flight_saving_from_1000kg_less_mass_is_plausible(reference_flight):
+def test_reference_flight_saving_from_1000kg_less_mass_is_plausible(reference_flight_with_t):
     """1 t less mass saves a plausible amount. Expected is about 0,9% but it leaves some toleranz."""
-    base = simulate_flight("A319", 66000, reference_flight)["fuel_consumed"]
-    light = simulate_flight("A319", 65000, reference_flight)["fuel_consumed"]
+    base = simulate_flight("A319", REFERENCE_LANDING_MASS, reference_flight_with_t)["fuel_consumed"]
+    light = simulate_flight("A319", REFERENCE_LANDING_MASS - 1000, reference_flight_with_t)["fuel_consumed"]
     saving_percent = (base - light) / base * 100
     assert 0.3 < saving_percent < 3

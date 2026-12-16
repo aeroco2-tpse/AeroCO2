@@ -1,8 +1,8 @@
 import pandas as pd
 import pytest
 
-from aeroco2.cabin import component_masses, adjust_component_masses, cabin_mass
-from aeroco2.config import CabinConfig
+from aeroco2.cabin import CabinConfig
+from aeroco2.calculations import component_masses, adjust_component_masses, cabin_mass
 
 
 # ---------- small, hand-made test data ----------
