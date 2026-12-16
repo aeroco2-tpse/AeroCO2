@@ -1,2 +1,4 @@
 pandas
 openap
+streamlit
+plotly
