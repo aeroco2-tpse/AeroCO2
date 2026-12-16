@@ -1,5 +1,5 @@
 import pandas as pd
-from aeroco2.config import CabinConfig
+from aeroco2.cabin import CabinConfig
 
 def load_flight_data(filepath):
     """

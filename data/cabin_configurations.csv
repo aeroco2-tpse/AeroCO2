@@ -1,93 +1,1410 @@
-config_id,aircraft,airline,variant,first_seats,business_seats,premium_economy_seats,economy_seats,carpet_area_m2,cabin_lights,meal_trolleys,galley_chillers,water_boilers,seats_source,class_mapping
-aeromexico,b789,Aeroméxico,Boeing 787-9,0,36,0,238,230,200,30,5,6,"AeroLOPA, Boeing 787-9 seat maps (accessed 2026-12-13)",inferred (2 or 4 cabins)
-air_canada,b789,Air Canada,Boeing 787-9,0,30,21,247,230,200,30,5,6,"AeroLOPA, Boeing 787-9 seat maps (accessed 2026-12-13)",inferred from cabin order
-air_china,b789,Air China,Boeing 787-9,0,30,34,229,230,200,30,5,6,"AeroLOPA, Boeing 787-9 seat maps (accessed 2026-12-13)",inferred from cabin order
-air_europa_1,b789,Air Europa,Boeing 787-9,0,30,0,303,230,200,30,5,6,"AeroLOPA, Boeing 787-9 seat maps (accessed 2026-12-13)",inferred (2 or 4 cabins)
-air_europa_2,b789,Air Europa,Boeing 787-9,0,32,0,307,230,200,30,5,6,"AeroLOPA, Boeing 787-9 seat maps (accessed 2026-12-13)",inferred (2 or 4 cabins)
-air_europa_boeing_787_9_ec_ogy,b789,Air Europa,Boeing 787-9 EC-OGY,0,28,0,287,230,200,30,5,6,"AeroLOPA, Boeing 787-9 seat maps (accessed 2026-12-13)",inferred (2 or 4 cabins)
-air_france,b789,Air France,Boeing 787-9,0,30,21,228,230,200,30,5,6,"AeroLOPA, Boeing 787-9 seat maps (accessed 2026-12-13)",inferred from cabin order
-air_india_former_vistara,b789,Air India,Former Vistara,0,30,21,248,230,200,30,5,6,"AeroLOPA, Boeing 787-9 seat maps (accessed 2026-12-13)",inferred from cabin order
-air_india_2026_cabin_iteration,b789,Air India,2026 cabin iteration,0,30,28,238,230,200,30,5,6,"AeroLOPA, Boeing 787-9 seat maps (accessed 2026-12-13)",inferred from cabin order
-air_new_zealand_1,b789,Air New Zealand,Boeing 787-9,0,18,21,263,230,200,30,5,6,"AeroLOPA, Boeing 787-9 seat maps (accessed 2026-12-13)",inferred from cabin order
-air_new_zealand_2,b789,Air New Zealand,Boeing 787-9,0,27,33,215,230,200,30,5,6,"AeroLOPA, Boeing 787-9 seat maps (accessed 2026-12-13)",inferred from cabin order
-air_new_zealand_3,b789,Air New Zealand,Boeing 787-9,0,26,33,213,230,200,30,5,6,"AeroLOPA, Boeing 787-9 seat maps (accessed 2026-12-13)",inferred from cabin order
-air_new_zealand_4,b789,Air New Zealand,Boeing 787-9,0,42,52,120,230,200,30,5,6,"AeroLOPA, Boeing 787-9 seat maps (accessed 2026-12-13)",inferred from cabin order
-air_new_zealand_5,b789,Air New Zealand,Boeing 787-9,0,42,52,125,230,200,30,5,6,"AeroLOPA, Boeing 787-9 seat maps (accessed 2026-12-13)",inferred from cabin order
-air_premia_1,b789,Air Premia,Boeing 787-9,0,56,0,253,230,200,30,5,6,"AeroLOPA, Boeing 787-9 seat maps (accessed 2026-12-13)",inferred (2 or 4 cabins)
-air_premia_2,b789,Air Premia,Boeing 787-9,0,56,0,264,230,200,30,5,6,"AeroLOPA, Boeing 787-9 seat maps (accessed 2026-12-13)",inferred (2 or 4 cabins)
-air_premia_3,b789,Air Premia,Boeing 787-9,0,35,0,309,230,200,30,5,6,"AeroLOPA, Boeing 787-9 seat maps (accessed 2026-12-13)",inferred (2 or 4 cabins)
-air_tahiti_nui,b789,Air Tahiti Nui,Boeing 787-9,0,30,32,232,230,200,30,5,6,"AeroLOPA, Boeing 787-9 seat maps (accessed 2026-12-13)",inferred from cabin order
-alaska_airlines,b789,Alaska Airlines,Boeing 787-9,0,34,0,266,230,200,30,5,6,"AeroLOPA, Boeing 787-9 seat maps (accessed 2026-12-13)",inferred (2 or 4 cabins)
-american_airlines_super_diamond,b789,American Airlines,Super Diamond,0,30,21,234,230,200,30,5,6,"AeroLOPA, Boeing 787-9 seat maps (accessed 2026-12-13)",inferred from cabin order
-american_airlines_flagship_suites,b789,American Airlines,Flagship Suites,0,51,32,161,230,200,30,5,6,"AeroLOPA, Boeing 787-9 seat maps (accessed 2026-12-13)",inferred from cabin order
-ana_international_1,b789,ANA,International,0,48,21,146,230,200,30,5,6,"AeroLOPA, Boeing 787-9 seat maps (accessed 2026-12-13)",inferred from cabin order
-ana_international_2,b789,ANA,International,0,40,14,192,230,200,30,5,6,"AeroLOPA, Boeing 787-9 seat maps (accessed 2026-12-13)",inferred from cabin order
-ana_domestic_1,b789,ANA,Domestic,0,18,0,377,230,200,30,5,6,"AeroLOPA, Boeing 787-9 seat maps (accessed 2026-12-13)",inferred (2 or 4 cabins)
-ana_domestic_2,b789,ANA,Domestic,0,28,0,347,230,200,30,5,6,"AeroLOPA, Boeing 787-9 seat maps (accessed 2026-12-13)",inferred (2 or 4 cabins)
-ana_the_room_fx,b789,ANA,The Room FX,0,48,21,137,230,200,30,5,6,"AeroLOPA, Boeing 787-9 seat maps (accessed 2026-12-13)",inferred from cabin order
-austrian_airlines,b789,Austrian Airlines,Boeing 787-9,0,26,21,247,230,200,30,5,6,"AeroLOPA, Boeing 787-9 seat maps (accessed 2026-12-13)",inferred from cabin order
-biman_bangladesh_airlines,b789,Biman Bangladesh Airlines,Boeing 787-9,0,30,21,247,230,200,30,5,6,"AeroLOPA, Boeing 787-9 seat maps (accessed 2026-12-13)",inferred from cabin order
-british_airways_2015_cabin_iteration,b789,British Airways,2015 cabin iteration,8,42,39,127,230,200,30,5,6,"AeroLOPA, Boeing 787-9 seat maps (accessed 2026-12-13)",inferred (2 or 4 cabins)
-british_airways_2026_cabin_iteration,b789,British Airways,2026 cabin iteration,8,38,39,130,230,200,30,5,6,"AeroLOPA, Boeing 787-9 seat maps (accessed 2026-12-13)",inferred (2 or 4 cabins)
-china_eastern,b789,China Eastern,Boeing 787-9,0,30,28,227,230,200,30,5,6,"AeroLOPA, Boeing 787-9 seat maps (accessed 2026-12-13)",inferred from cabin order
-china_southern_vantage_xl_1,b789,China Southern,Vantage XL,0,28,0,269,230,200,30,5,6,"AeroLOPA, Boeing 787-9 seat maps (accessed 2026-12-13)",inferred (2 or 4 cabins)
-china_southern_vantage_xl_2,b789,China Southern,Vantage XL,0,28,0,269,230,200,30,5,6,"AeroLOPA, Boeing 787-9 seat maps (accessed 2026-12-13)",inferred (2 or 4 cabins)
-china_southern_vantage_xl_3,b789,China Southern,Vantage XL,0,28,28,220,230,200,30,5,6,"AeroLOPA, Boeing 787-9 seat maps (accessed 2026-12-13)",inferred from cabin order
-egyptair,b789,Egyptair,Boeing 787-9,0,30,0,279,230,200,30,5,6,"AeroLOPA, Boeing 787-9 seat maps (accessed 2026-12-13)",inferred (2 or 4 cabins)
-el_al,b789,El Al,Boeing 787-9,0,32,35,204,230,200,30,5,6,"AeroLOPA, Boeing 787-9 seat maps (accessed 2026-12-13)",inferred from cabin order
-el_al_4x_edn,b789,El Al,4X-EDN,0,30,34,229,230,200,30,5,6,"AeroLOPA, Boeing 787-9 seat maps (accessed 2026-12-13)",inferred from cabin order
-ethiopian_diamond_parallel,b789,Ethiopian,Diamond Parallel,0,30,0,285,230,200,30,5,6,"AeroLOPA, Boeing 787-9 seat maps (accessed 2026-12-13)",inferred (2 or 4 cabins)
-ethiopian_super_diamond,b789,Ethiopian,Super Diamond,0,30,0,285,230,200,30,5,6,"AeroLOPA, Boeing 787-9 seat maps (accessed 2026-12-13)",inferred (2 or 4 cabins)
-etihad_airways_2015_cabin_iteration_1,b789,Etihad Airways,2015 cabin iteration,8,28,0,190,230,200,30,5,6,"AeroLOPA, Boeing 787-9 seat maps (accessed 2026-12-13)",inferred from cabin order
-etihad_airways_2015_cabin_iteration_2,b789,Etihad Airways,2015 cabin iteration,0,28,0,262,230,200,30,5,6,"AeroLOPA, Boeing 787-9 seat maps (accessed 2026-12-13)",inferred (2 or 4 cabins)
-etihad_airways_2024_cabin_iteration,b789,Etihad Airways,2024 cabin iteration,0,32,0,271,230,200,30,5,6,"AeroLOPA, Boeing 787-9 seat maps (accessed 2026-12-13)",inferred (2 or 4 cabins)
-etihad_airways_2026_cabin_iteration,b789,Etihad Airways,2026 cabin iteration,0,28,0,271,230,200,30,5,6,"AeroLOPA, Boeing 787-9 seat maps (accessed 2026-12-13)",inferred (2 or 4 cabins)
-eva_air_1,b789,EVA Air,Boeing 787-9,0,26,0,278,230,200,30,5,6,"AeroLOPA, Boeing 787-9 seat maps (accessed 2026-12-13)",inferred (2 or 4 cabins)
-eva_air_2,b789,EVA Air,Boeing 787-9,0,26,28,224,230,200,30,5,6,"AeroLOPA, Boeing 787-9 seat maps (accessed 2026-12-13)",inferred from cabin order
-gulf_air,b789,Gulf Air,Boeing 787-9,0,26,0,256,230,200,30,5,6,"AeroLOPA, Boeing 787-9 seat maps (accessed 2026-12-13)",inferred (2 or 4 cabins)
-hainan_airlines_aura_lite,b789,Hainan Airlines,Aura Lite,0,30,0,259,230,200,30,5,6,"AeroLOPA, Boeing 787-9 seat maps (accessed 2026-12-13)",inferred (2 or 4 cabins)
-hainan_airlines_cirrus_iii,b789,Hainan Airlines,Cirrus III,0,30,0,262,230,200,30,5,6,"AeroLOPA, Boeing 787-9 seat maps (accessed 2026-12-13)",inferred (2 or 4 cabins)
-hainan_airlines_dream_feather_interior,b789,Hainan Airlines,Dream Feather interior,0,26,21,247,230,200,30,5,6,"AeroLOPA, Boeing 787-9 seat maps (accessed 2026-12-13)",inferred from cabin order
-indigo,b789,IndiGo,Boeing 787-9,0,56,0,282,230,200,30,5,6,"AeroLOPA, Boeing 787-9 seat maps (accessed 2026-12-13)",inferred (2 or 4 cabins)
-japan_airlines_international_apex,b789,Japan Airlines,International Apex,0,44,35,116,230,200,30,5,6,"AeroLOPA, Boeing 787-9 seat maps (accessed 2026-12-13)",inferred from cabin order
-japan_airlines_international_sky_suite_iii_1,b789,Japan Airlines,International Sky Suite III,0,52,35,116,230,200,30,5,6,"AeroLOPA, Boeing 787-9 seat maps (accessed 2026-12-13)",inferred from cabin order
-japan_airlines_international_sky_suite_iii_2,b789,Japan Airlines,International Sky Suite III,0,28,21,190,230,200,30,5,6,"AeroLOPA, Boeing 787-9 seat maps (accessed 2026-12-13)",inferred from cabin order
-juneyao_air,b789,Juneyao Air,Boeing 787-9,0,29,0,295,230,200,30,5,6,"AeroLOPA, Boeing 787-9 seat maps (accessed 2026-12-13)",inferred (2 or 4 cabins)
-klm,b789,KLM,Boeing 787-9,0,30,21,224,230,200,30,5,6,"AeroLOPA, Boeing 787-9 seat maps (accessed 2026-12-13)",inferred from cabin order
-korean_air_1,b789,Korean Air,Boeing 787-9,0,24,0,245,230,200,30,5,6,"AeroLOPA, Boeing 787-9 seat maps (accessed 2026-12-13)",inferred (2 or 4 cabins)
-korean_air_2,b789,Korean Air,Boeing 787-9,0,24,0,254,230,200,30,5,6,"AeroLOPA, Boeing 787-9 seat maps (accessed 2026-12-13)",inferred (2 or 4 cabins)
-latam_2015_cabin_iteration,b789,LATAM,2015 cabin iteration,0,30,0,277,230,200,30,5,6,"AeroLOPA, Boeing 787-9 seat maps (accessed 2026-12-13)",inferred (2 or 4 cabins)
-latam_2019_cabin_iteration,b789,LATAM,2019 cabin iteration,0,30,0,273,230,200,30,5,6,"AeroLOPA, Boeing 787-9 seat maps (accessed 2026-12-13)",inferred (2 or 4 cabins)
-latam_2026_cabin_iteration,b789,LATAM,2026 cabin iteration,0,30,0,273,230,200,30,5,6,"AeroLOPA, Boeing 787-9 seat maps (accessed 2026-12-13)",inferred (2 or 4 cabins)
-lot_polish_airlines,b789,LOT Polish Airlines,Boeing 787-9,0,24,21,249,230,200,30,5,6,"AeroLOPA, Boeing 787-9 seat maps (accessed 2026-12-13)",inferred from cabin order
-lufthansa,b789,Lufthansa,Boeing 787-9,0,26,21,247,230,200,30,5,6,"AeroLOPA, Boeing 787-9 seat maps (accessed 2026-12-13)",inferred from cabin order
-lufthansa_allegris,b789,Lufthansa,Allegris,0,28,28,231,230,200,30,5,6,"AeroLOPA, Boeing 787-9 seat maps (accessed 2026-12-13)",inferred from cabin order
-mongolian_airlines,b789,Mongolian Airlines,Boeing 787-9,0,30,36,226,230,200,30,5,6,"AeroLOPA, Boeing 787-9 seat maps (accessed 2026-12-13)",inferred from cabin order
-neos_1,b789,Neos,Boeing 787-9,0,28,0,331,230,200,30,5,6,"AeroLOPA, Boeing 787-9 seat maps (accessed 2026-12-13)",inferred (2 or 4 cabins)
-neos_2,b789,Neos,Boeing 787-9,0,28,0,327,230,200,30,5,6,"AeroLOPA, Boeing 787-9 seat maps (accessed 2026-12-13)",inferred (2 or 4 cabins)
-norse_atlantic_airways,b789,Norse Atlantic Airways,Boeing 787-9,0,56,0,282,230,200,30,5,6,"AeroLOPA, Boeing 787-9 seat maps (accessed 2026-12-13)",inferred (2 or 4 cabins)
-oman_air_1,b789,Oman Air,Boeing 787-9,0,30,0,258,230,200,30,5,6,"AeroLOPA, Boeing 787-9 seat maps (accessed 2026-12-13)",inferred (2 or 4 cabins)
-oman_air_2,b789,Oman Air,Boeing 787-9,8,24,0,232,230,200,30,5,6,"AeroLOPA, Boeing 787-9 seat maps (accessed 2026-12-13)",inferred from cabin order
-qantas,b789,Qantas,Boeing 787-9,0,42,28,166,230,200,30,5,6,"AeroLOPA, Boeing 787-9 seat maps (accessed 2026-12-13)",inferred from cabin order
-qatar_airways_adient_ascent,b789,Qatar Airways,Adient Ascent,0,30,0,281,230,200,30,5,6,"AeroLOPA, Boeing 787-9 seat maps (accessed 2026-12-13)",inferred (2 or 4 cabins)
-riyadh_air,b789,Riyadh Air,Boeing 787-9,0,28,39,223,230,200,30,5,6,"AeroLOPA, Boeing 787-9 seat maps (accessed 2026-12-13)",inferred from cabin order
-riyadh_air_hz_rxx,b789,Riyadh Air,HZ-RXX,0,30,0,258,230,200,30,5,6,"AeroLOPA, Boeing 787-9 seat maps (accessed 2026-12-13)",inferred (2 or 4 cabins)
-royal_air_maroc,b789,Royal Air Maroc,Boeing 787-9,0,26,0,276,230,200,30,5,6,"AeroLOPA, Boeing 787-9 seat maps (accessed 2026-12-13)",inferred (2 or 4 cabins)
-royal_air_maroc_cn_rha_b,b789,Royal Air Maroc,CN-RHA/B,0,16,28,276,230,200,30,5,6,"AeroLOPA, Boeing 787-9 seat maps (accessed 2026-12-13)",inferred from cabin order
-royal_jordanian,b789,Royal Jordanian,Boeing 787-9,0,32,0,280,230,200,30,5,6,"AeroLOPA, Boeing 787-9 seat maps (accessed 2026-12-13)",inferred (2 or 4 cabins)
-saudia,b789,Saudia,Boeing 787-9,0,24,0,274,230,200,30,5,6,"AeroLOPA, Boeing 787-9 seat maps (accessed 2026-12-13)",inferred (2 or 4 cabins)
-scoot,b789,Scoot,Boeing 787-9,0,35,0,343,230,200,30,5,6,"AeroLOPA, Boeing 787-9 seat maps (accessed 2026-12-13)",inferred (2 or 4 cabins)
-shanghai_airlines,b789,Shanghai Airlines,Boeing 787-9,0,30,28,227,230,200,30,5,6,"AeroLOPA, Boeing 787-9 seat maps (accessed 2026-12-13)",inferred from cabin order
-taag_angola_airlines_1,b789,TAAG Angola Airlines,Boeing 787-9,0,16,21,276,230,200,30,5,6,"AeroLOPA, Boeing 787-9 seat maps (accessed 2026-12-13)",inferred from cabin order
-taag_angola_airlines_2,b789,TAAG Angola Airlines,Boeing 787-9,0,63,0,282,230,200,30,5,6,"AeroLOPA, Boeing 787-9 seat maps (accessed 2026-12-13)",inferred (2 or 4 cabins)
-thai_airways_1,b789,Thai Airways,Boeing 787-9,0,30,0,268,230,200,30,5,6,"AeroLOPA, Boeing 787-9 seat maps (accessed 2026-12-13)",inferred (2 or 4 cabins)
-thai_airways_2,b789,Thai Airways,Boeing 787-9,0,30,0,262,230,200,30,5,6,"AeroLOPA, Boeing 787-9 seat maps (accessed 2026-12-13)",inferred (2 or 4 cabins)
-tui_airways_se_uk,b789,TUI Airways,SE UK,0,63,0,282,230,200,30,5,6,"AeroLOPA, Boeing 787-9 seat maps (accessed 2026-12-13)",inferred (2 or 4 cabins)
-turkish_airlines,b789,Turkish Airlines,Boeing 787-9,0,30,0,270,230,200,30,5,6,"AeroLOPA, Boeing 787-9 seat maps (accessed 2026-12-13)",inferred (2 or 4 cabins)
-united_airlines_polaris,b789,United Airlines,Polaris,0,48,21,188,230,200,30,5,6,"AeroLOPA, Boeing 787-9 seat maps (accessed 2026-12-13)",inferred from cabin order
-united_airlines_elevated_interiors,b789,United Airlines,Elevated interiors,0,64,35,123,230,200,30,5,6,"AeroLOPA, Boeing 787-9 seat maps (accessed 2026-12-13)",inferred from cabin order
-vietnam_airlines_1,b789,Vietnam Airlines,Boeing 787-9,0,28,35,211,230,200,30,5,6,"AeroLOPA, Boeing 787-9 seat maps (accessed 2026-12-13)",inferred from cabin order
-vietnam_airlines_2,b789,Vietnam Airlines,Boeing 787-9,0,28,0,283,230,200,30,5,6,"AeroLOPA, Boeing 787-9 seat maps (accessed 2026-12-13)",inferred (2 or 4 cabins)
-virgin_atlantic,b789,Virgin Atlantic,Boeing 787-9,0,31,35,192,230,200,30,5,6,"AeroLOPA, Boeing 787-9 seat maps (accessed 2026-12-13)",inferred from cabin order
-westjet,b789,WestJet,Boeing 787-9,0,16,28,276,230,200,30,5,6,"AeroLOPA, Boeing 787-9 seat maps (accessed 2026-12-13)",inferred from cabin order
-xiamenair_super_diamond,b789,XiamenAir,Super Diamond,0,30,0,257,230,200,30,5,6,"AeroLOPA, Boeing 787-9 seat maps (accessed 2026-12-13)",inferred (2 or 4 cabins)
+config_id,aircraft,aircraft_name,airline,variant,first_seats,business_seats,premium_economy_seats,economy_seats,total_seats,carpet_area_m2,cabin_lights,meal_trolleys,galley_chillers,water_boilers
+a318_air_france,a318,Airbus A318,Air France,Airbus A318-111,0,0,0,131,131,63.7,82,8,2,3
+a319_air_canada,a319,Airbus A319,Air Canada,Airbus A319-112/114,0,12,0,124,136,68.6,88,8,2,3
+a319_air_china_1,a319,Airbus A319,Air China,Airbus A319-115,0,8,0,120,128,68.6,88,8,2,3
+a319_air_china_2,a319,Airbus A319,Air China,Airbus A319-153N,0,8,0,120,128,68.6,88,8,2,3
+a319_air_cote_d_ivoire_1,a319,Airbus A319,Air Côte d'Ivoire,Airbus A319-112,0,12,0,108,120,68.6,88,7,2,2
+a319_air_cote_d_ivoire_2,a319,Airbus A319,Air Côte d'Ivoire,Airbus A319-112,0,16,0,96,112,68.6,88,7,2,2
+a319_air_france,a319,Airbus A319,Air France,Airbus A319-111 Euro,0,0,0,143,143,68.6,88,9,2,3
+a319_air_india,a319,Airbus A319,Air India,Airbus A319-112,0,8,0,114,122,68.6,88,8,2,3
+a319_air_serbia,a319,Airbus A319,Air Serbia,Airbus A319-131/132,0,0,0,144,144,68.6,88,9,2,3
+a319_allegiant,a319,Airbus A319,Allegiant,Airbus A319-111/2,0,0,0,156,156,68.6,88,10,2,3
+a319_american_airlines_1,a319,Airbus A319,American Airlines,Airbus A319-112 N778XF,0,8,0,120,128,68.6,88,8,2,3
+a319_american_airlines_2,a319,Airbus A319,American Airlines,Airbus A319-112 Former US Airways,0,8,0,120,128,68.6,88,8,2,3
+a319_american_airlines_3,a319,Airbus A319,American Airlines,Airbus A319-115,0,8,0,120,128,68.6,88,8,2,3
+a319_american_airlines_4,a319,Airbus A319,American Airlines,Airbus A319-115 2026 cabin iteration,0,12,0,120,132,68.6,88,8,2,3
+a319_avianca,a319,Airbus A319,Avianca,Airbus A319,0,18,0,132,150,68.6,88,9,2,3
+a319_azerbaijan_airlines,a319,Airbus A319,Azerbaijan Airlines,Airbus A319-111,0,8,0,114,122,68.6,88,8,2,3
+a319_bangkok_airways_1,a319,Airbus A319,Bangkok Airways,Airbus A319,0,12,0,108,120,68.6,88,7,2,2
+a319_bangkok_airways_2,a319,Airbus A319,Bangkok Airways,Airbus A319-132,0,0,0,144,144,68.6,88,9,2,3
+a319_beond,a319,Airbus A319,BeOnd,Airbus A319-111,0,44,0,0,44,68.6,88,3,1,1
+a319_british_airways_1,a319,Airbus A319,British Airways,Airbus A319-131,0,0,0,144,144,68.6,88,9,2,3
+a319_british_airways_2,a319,Airbus A319,British Airways,Airbus A319-131,0,0,0,143,143,68.6,88,9,2,3
+a319_brussels_airlines,a319,Airbus A319,Brussels Airlines,Airbus A319-111,0,0,0,141,141,68.6,88,9,2,3
+a319_bulgaria_air,a319,Airbus A319,Bulgaria Air,Airbus A319-112,0,8,0,132,140,68.6,88,9,2,3
+a319_chair_airlines,a319,Airbus A319,Chair Airlines,Airbus A319-112,0,0,0,150,150,68.6,88,9,2,3
+a319_china_eastern,a319,Airbus A319,China Eastern,Airbus A319-115,0,8,0,114,122,68.6,88,8,2,3
+a319_china_southern,a319,Airbus A319,China Southern,Airbus A319-153N,0,4,0,132,136,68.6,88,8,2,3
+a319_croatia_airlines,a319,Airbus A319,Croatia Airlines,Airbus A319-112,0,0,0,144,144,68.6,88,9,2,3
+a319_delta_air_lines,a319,Airbus A319,Delta Air Lines,Airbus A319-114,0,12,0,120,132,68.6,88,8,2,3
+a319_easyjet,a319,Airbus A319,EasyJet,Airbus A319-111,0,0,0,156,156,68.6,88,10,2,3
+a319_eurowings,a319,Airbus A319,Eurowings,Airbus A319-132,0,0,0,150,150,68.6,88,9,2,3
+a319_finnair,a319,Airbus A319,Finnair,Airbus A319-112,0,0,0,144,144,68.6,88,9,2,3
+a319_iberia_1,a319,Airbus A319,Iberia,Airbus A319-111 Mid haul,0,14,0,108,122,68.6,88,8,2,3
+a319_iberia_2,a319,Airbus A319,Iberia,Airbus A319-111,0,0,0,141,141,68.6,88,9,2,3
+a319_ita_airways,a319,Airbus A319,ITA Airways,Airbus A319-112,0,0,0,138,138,68.6,88,9,2,3
+a319_latam_1,a319,Airbus A319,LATAM,Airbus A319-112 2025 cabin refresh,0,0,0,144,144,68.6,88,9,2,3
+a319_latam_2,a319,Airbus A319,LATAM,Airbus A319-132 2026 cabin refresh,0,0,0,144,144,68.6,88,9,2,3
+a319_latam_3,a319,Airbus A319,LATAM,Airbus A319,0,0,0,144,144,68.6,88,9,2,3
+a319_lufthansa_1,a319,Airbus A319,Lufthansa,Airbus A319-112,0,0,0,138,138,68.6,88,9,2,3
+a319_lufthansa_2,a319,Airbus A319,Lufthansa,Airbus A319-112,0,0,0,150,150,68.6,88,9,2,3
+a319_qantas,a319,Airbus A319,Qantas,Airbus A319-132,0,0,0,150,150,68.6,88,9,2,3
+a319_sas,a319,Airbus A319,SAS,Airbus A319-131,0,0,0,150,150,68.6,88,9,2,3
+a319_sichuan_airlines_1,a319,Airbus A319,Sichuan Airlines,Airbus A319-133,0,8,0,124,132,68.6,88,8,2,3
+a319_sichuan_airlines_2,a319,Airbus A319,Sichuan Airlines,Airbus A319-133,0,0,0,144,144,68.6,88,9,2,3
+a319_tap_air_portugal,a319,Airbus A319,TAP Air Portugal,Airbus A319,0,0,0,144,144,68.6,88,9,2,3
+a319_tunisair,a319,Airbus A319,Tunisair,Airbus A319-112,0,12,0,102,114,68.6,88,7,2,2
+a319_turkish_airlines,a319,Airbus A319,Turkish Airlines,Airbus A319-132,0,0,0,132,132,68.6,88,8,2,3
+a319_united_airlines_1,a319,Airbus A319,United Airlines,Airbus A319-131 36 Economy Plus seats,0,12,0,114,126,68.6,88,8,2,3
+a319_united_airlines_2,a319,Airbus A319,United Airlines,Airbus A319-131 NEXT cabin interior,0,12,0,114,126,68.6,88,8,2,3
+a319_volotea,a319,Airbus A319,Volotea,Airbus A319-111,0,0,0,156,156,68.6,88,10,2,3
+a319_vueling,a319,Airbus A319,Vueling,Airbus A319-112,0,0,0,144,144,68.6,88,9,2,3
+a320_aegean_airlines_1,a320,Airbus A320,Aegean Airlines,Airbus A320-232,0,0,0,174,174,76.1,98,11,2,4
+a320_aegean_airlines_2,a320,Airbus A320,Aegean Airlines,Airbus A320-232 SX-DGD/E,0,0,0,174,174,76.1,98,11,2,4
+a320_aer_lingus,a320,Airbus A320,Aer Lingus,Airbus A320-214,0,0,0,174,174,76.1,98,11,2,4
+a320_air_arabia_1,a320,Airbus A320,Air Arabia,Airbus A320-214,0,0,0,174,174,76.1,98,11,2,4
+a320_air_arabia_2,a320,Airbus A320,Air Arabia,Airbus A320-214,0,0,0,168,168,76.1,98,10,2,3
+a320_air_busan,a320,Airbus A320,Air Busan,Airbus A320,0,0,0,180,180,76.1,98,11,2,4
+a320_air_cairo_1,a320,Airbus A320,Air Cairo,Airbus A320-214,0,0,0,177,177,76.1,98,11,2,4
+a320_air_cairo_2,a320,Airbus A320,Air Cairo,Airbus A320-214,0,0,0,180,180,76.1,98,11,2,4
+a320_air_canada_1,a320,Airbus A320,Air Canada,Airbus A320-214 2006 XM cabins,0,14,0,132,146,76.1,98,9,2,3
+a320_air_canada_2,a320,Airbus A320,Air Canada,Airbus A320-214 C-FCQD/QX/YX/ZF,0,12,0,138,150,76.1,98,9,2,3
+a320_air_canada_3,a320,Airbus A320,Air Canada,Airbus A320-214 C-FCUG and C-FDGQ,0,8,0,144,152,76.1,98,9,2,3
+a320_air_canada_4,a320,Airbus A320,Air Canada,Airbus A320,0,0,0,70,70,76.1,98,5,1,1
+a320_air_canada_5,a320,Airbus A320,Air Canada,Airbus A320-214,0,12,0,156,168,76.1,98,10,2,3
+a320_air_canada_6,a320,Airbus A320,Air Canada,Airbus A320-214 Dream Cabin,0,12,0,156,168,76.1,98,10,2,3
+a320_air_china,a320,Airbus A320,Air China,Airbus A320-214/232,0,8,0,150,158,76.1,98,10,2,3
+a320_air_cote_d_ivoire,a320,Airbus A320,Air Côte d'Ivoire,Airbus A320-214,0,16,0,132,148,76.1,98,9,2,3
+a320_air_france_1,a320,Airbus A320,Air France,Airbus A320-214 Euro,0,0,0,174,174,76.1,98,11,2,4
+a320_air_france_2,a320,Airbus A320,Air France,Airbus A320-214 Metro,0,0,0,178,178,76.1,98,11,2,4
+a320_air_india_1,a320,Airbus A320,Air India,Airbus A320-214,0,12,0,138,150,76.1,98,9,2,3
+a320_air_india_2,a320,Airbus A320,Air India,Airbus A320,0,0,0,180,180,76.1,98,11,2,4
+a320_air_macau,a320,Airbus A320,Air Macau,Airbus A320-232,0,8,0,150,158,76.1,98,10,2,3
+a320_air_new_zealand,a320,Airbus A320,Air New Zealand,Airbus A320-232,0,0,0,171,171,76.1,98,10,2,4
+a320_air_serbia,a320,Airbus A320,Air Serbia,Airbus A320-232,0,0,0,180,180,76.1,98,11,2,4
+a320_airasia_1,a320,Airbus A320,AirAsia,Airbus A320-216,0,0,0,180,180,76.1,98,11,2,4
+a320_airasia_2,a320,Airbus A320,AirAsia,Airbus A320-216,0,0,0,186,186,76.1,98,11,2,4
+a320_allegiant_1,a320,Airbus A320,Allegiant,Airbus A320-214,0,0,0,186,186,76.1,98,11,2,4
+a320_allegiant_2,a320,Airbus A320,Allegiant,Airbus A320-214,0,0,0,177,177,76.1,98,11,2,4
+a320_allegiant_3,a320,Airbus A320,Allegiant,Airbus A320-214,0,0,0,180,180,76.1,98,11,2,4
+a320_american_airlines_1,a320,Airbus A320,American Airlines,Airbus A320-214,0,12,0,138,150,76.1,98,9,2,3
+a320_american_airlines_2,a320,Airbus A320,American Airlines,Airbus A320-214 2026 cabin iteration,0,16,0,134,150,76.1,98,9,2,3
+a320_arkia,a320,Airbus A320,Arkia,Airbus A320-214,0,0,0,180,180,76.1,98,11,2,4
+a320_austrian_airlines_1,a320,Airbus A320,Austrian Airlines,Airbus A320-214,0,0,0,174,174,76.1,98,11,2,4
+a320_austrian_airlines_2,a320,Airbus A320,Austrian Airlines,Airbus A320-214,0,0,0,180,180,76.1,98,11,2,4
+a320_austrian_airlines_3,a320,Airbus A320,Austrian Airlines,Airbus A320-216,0,0,0,180,180,76.1,98,11,2,4
+a320_avianca,a320,Airbus A320,Avianca,Airbus A320-214,0,18,0,168,186,76.1,98,11,2,4
+a320_azerbaijan_airlines,a320,Airbus A320,Azerbaijan Airlines,Airbus A320-214,0,12,0,144,156,76.1,98,10,2,3
+a320_azores_airlines,a320,Airbus A320,Azores Airlines,Airbus A320-214,0,0,0,168,168,76.1,98,10,2,3
+a320_bangkok_airways,a320,Airbus A320,Bangkok Airways,Airbus A320-232,0,0,0,162,162,76.1,98,10,2,3
+a320_batik_air,a320,Airbus A320,Batik Air,Airbus A320-214,0,12,0,144,156,76.1,98,10,2,3
+a320_british_airways_1,a320,Airbus A320,British Airways,Airbus A320-232,0,0,0,180,180,76.1,98,11,2,4
+a320_british_airways_2,a320,Airbus A320,British Airways,Airbus A320-232 BA Euroflyer,0,0,0,177,177,76.1,98,11,2,4
+a320_british_airways_3,a320,Airbus A320,British Airways,Airbus A320-232 G-MEDK,0,0,0,180,180,76.1,98,11,2,4
+a320_brussels_airlines,a320,Airbus A320,Brussels Airlines,Airbus A320-214,0,0,0,180,180,76.1,98,11,2,4
+a320_bulgaria_air,a320,Airbus A320,Bulgaria Air,Airbus A320-214,0,0,0,180,180,76.1,98,11,2,4
+a320_cebu_pacific,a320,Airbus A320,Cebu Pacific,Airbus A320-214,0,0,0,180,180,76.1,98,11,2,4
+a320_chair_airlines,a320,Airbus A320,Chair Airlines,Airbus A320-214,0,0,0,180,180,76.1,98,11,2,4
+a320_china_eastern_1,a320,Airbus A320,China Eastern,Airbus A320-214,0,8,0,150,158,76.1,98,10,2,3
+a320_china_eastern_2,a320,Airbus A320,China Eastern,Airbus A320-214,0,8,0,150,158,76.1,98,10,2,3
+a320_china_eastern_3,a320,Airbus A320,China Eastern,Airbus A320-214,0,8,0,150,158,76.1,98,10,2,3
+a320_china_southern_1,a320,Airbus A320,China Southern,Airbus A320-232,0,8,0,144,152,76.1,98,9,2,3
+a320_china_southern_2,a320,Airbus A320,China Southern,Airbus A320-232,0,4,0,162,166,76.1,98,10,2,3
+a320_china_southern_3,a320,Airbus A320,China Southern,Airbus A320-214,0,4,0,156,160,76.1,98,10,2,3
+a320_china_southern_4,a320,Airbus A320,China Southern,Airbus A320-214,0,0,0,180,180,76.1,98,11,2,4
+a320_citilink,a320,Airbus A320,Citilink,Airbus A320-214,0,0,0,180,180,76.1,98,11,2,4
+a320_condor,a320,Airbus A320,Condor,Airbus A320-212/214,0,0,0,180,180,76.1,98,11,2,4
+a320_croatia_airlines,a320,Airbus A320,Croatia Airlines,Airbus A320-214,0,0,0,174,174,76.1,98,11,2,4
+a320_cyprus_airways,a320,Airbus A320,Cyprus Airways,Airbus A320,0,0,0,180,180,76.1,98,11,2,4
+a320_delta_air_lines,a320,Airbus A320,Delta Air Lines,Airbus A320-212,0,16,0,141,157,76.1,98,10,2,3
+a320_discover_airlines,a320,Airbus A320,Discover Airlines,Airbus A320-214,0,0,0,180,180,76.1,98,11,2,4
+a320_easyjet_1,a320,Airbus A320,EasyJet,Airbus A320-214,0,0,0,180,180,76.1,98,11,2,4
+a320_easyjet_2,a320,Airbus A320,EasyJet,Airbus A320-214,0,0,0,186,186,76.1,98,11,2,4
+a320_edelweiss_1,a320,Airbus A320,Edelweiss,Airbus A320-214,0,0,0,174,174,76.1,98,11,2,4
+a320_edelweiss_2,a320,Airbus A320,Edelweiss,Airbus A320-214 HB-JLP/Q,0,0,0,180,180,76.1,98,11,2,4
+a320_etihad_airways_1,a320,Airbus A320,Etihad Airways,Airbus A320-232,0,16,0,120,136,76.1,98,8,2,3
+a320_etihad_airways_2,a320,Airbus A320,Etihad Airways,Airbus A320-232,0,8,0,150,158,76.1,98,10,2,3
+a320_eurowings,a320,Airbus A320,Eurowings,Airbus A320-214,0,0,0,180,180,76.1,98,11,2,4
+a320_finnair,a320,Airbus A320,Finnair,Airbus A320-214,0,0,0,174,174,76.1,98,11,2,4
+a320_flyadeal,a320,Airbus A320,Flyadeal,Airbus A320-214,0,0,0,186,186,76.1,98,11,2,4
+a320_flynas,a320,Airbus A320,Flynas,Airbus A320-214,0,8,0,156,164,76.1,98,10,2,3
+a320_frontier_airlines_1,a320,Airbus A320,Frontier Airlines,Airbus A320-214,0,0,0,180,180,76.1,98,11,2,4
+a320_frontier_airlines_2,a320,Airbus A320,Frontier Airlines,Airbus A320-214,0,0,0,186,186,76.1,98,11,2,4
+a320_gulf_air,a320,Airbus A320,Gulf Air,Airbus A320-214,0,16,0,120,136,76.1,98,8,2,3
+a320_hk_express,a320,Airbus A320,HK Express,Airbus A320-232,0,0,0,180,180,76.1,98,11,2,4
+a320_hong_kong_airlines_1,a320,Airbus A320,Hong Kong Airlines,Airbus A320-214,0,8,0,144,152,76.1,98,9,2,3
+a320_hong_kong_airlines_2,a320,Airbus A320,Hong Kong Airlines,Airbus A320-214,0,0,0,174,174,76.1,98,11,2,4
+a320_hong_kong_airlines_3,a320,Airbus A320,Hong Kong Airlines,Airbus A320-214,0,0,0,150,150,76.1,98,9,2,3
+a320_hong_kong_airlines_4,a320,Airbus A320,Hong Kong Airlines,Airbus A320-232,0,0,0,180,180,76.1,98,11,2,4
+a320_iberia_1,a320,Airbus A320,Iberia,Airbus A320-214,0,0,0,180,180,76.1,98,11,2,4
+a320_iberia_2,a320,Airbus A320,Iberia,Airbus A320-214,0,0,0,180,180,76.1,98,11,2,4
+a320_indigo,a320,Airbus A320,IndiGo,Airbus A320-214/232,0,0,0,180,180,76.1,98,11,2,4
+a320_ita_airways_1,a320,Airbus A320,ITA Airways,Airbus A320,0,0,0,180,180,76.1,98,11,2,4
+a320_ita_airways_2,a320,Airbus A320,ITA Airways,Airbus A320-216,0,0,0,174,174,76.1,98,11,2,4
+a320_jetblue_airways_1,a320,Airbus A320,JetBlue Airways,Airbus A320-232 Classic,0,0,0,150,150,76.1,98,9,2,3
+a320_jetblue_airways_2,a320,Airbus A320,JetBlue Airways,Airbus A320-232,0,0,0,162,162,76.1,98,10,2,3
+a320_jetsmart,a320,Airbus A320,JetSmart,Airbus A320-232,0,0,0,186,186,76.1,98,11,2,4
+a320_jetstar,a320,Airbus A320,Jetstar,Airbus A320-232,0,0,0,186,186,76.1,98,11,2,4
+a320_juneyao_air,a320,Airbus A320,Juneyao Air,Airbus A320-214,0,8,0,156,164,76.1,98,10,2,3
+a320_latam,a320,Airbus A320,LATAM,Airbus A320,0,0,0,180,180,76.1,98,11,2,4
+a320_lot_polish_airlines,a320,Airbus A320,LOT Polish Airlines,Airbus A320-214,0,0,0,174,174,76.1,98,11,2,4
+a320_lufthansa_1,a320,Airbus A320,Lufthansa,Airbus A320-214,0,0,0,168,168,76.1,98,10,2,3
+a320_lufthansa_2,a320,Airbus A320,Lufthansa,Airbus A320-214,0,0,0,180,180,76.1,98,11,2,4
+a320_middle_east_airlines_1,a320,Airbus A320,Middle East Airlines,Airbus A320-232,0,24,0,102,126,76.1,98,8,2,3
+a320_middle_east_airlines_2,a320,Airbus A320,Middle East Airlines,Airbus A320-232 OD-MRR/S,0,0,0,156,156,76.1,98,10,2,3
+a320_middle_east_airlines_3,a320,Airbus A320,Middle East Airlines,Airbus A320-233 T7-FBA to C,0,0,0,180,180,76.1,98,11,2,4
+a320_nepal_airlines,a320,Airbus A320,Nepal Airlines,Airbus A320,0,8,0,150,158,76.1,98,10,2,3
+a320_peach,a320,Airbus A320,Peach,Airbus A320-214,0,0,0,180,180,76.1,98,11,2,4
+a320_pegasus_airlines_1,a320,Airbus A320,Pegasus Airlines,Airbus A320-214,0,0,0,180,180,76.1,98,11,2,4
+a320_pegasus_airlines_2,a320,Airbus A320,Pegasus Airlines,Airbus A320-214,0,0,0,186,186,76.1,98,11,2,4
+a320_philippine_airlines,a320,Airbus A320,Philippine Airlines,Airbus A320-214,0,0,0,180,180,76.1,98,11,2,4
+a320_pia,a320,Airbus A320,PIA,Airbus A320-214,0,0,0,174,174,76.1,98,11,2,4
+a320_qantas_1,a320,Airbus A320,Qantas,Airbus A320-232,0,0,0,180,180,76.1,98,11,2,4
+a320_qantas_2,a320,Airbus A320,Qantas,Airbus A320-232,0,0,0,180,180,76.1,98,11,2,4
+a320_qatar_airways_1,a320,Airbus A320,Qatar Airways,Airbus A320-232 qr-320h,0,12,0,132,144,76.1,98,9,2,3
+a320_qatar_airways_2,a320,Airbus A320,Qatar Airways,Airbus A320-232 qr-320l,0,12,0,120,132,76.1,98,8,2,3
+a320_royal_jordanian,a320,Airbus A320,Royal Jordanian,Airbus A320-232 JY-ATR,0,12,0,138,150,76.1,98,9,2,3
+a320_ryanair,a320,Airbus A320,Ryanair,Airbus A320-214/232,0,0,0,180,180,76.1,98,11,2,4
+a320_sas,a320,Airbus A320,SAS,Airbus A320-232,0,0,0,168,168,76.1,98,10,2,3
+a320_saudia_1,a320,Airbus A320,Saudia,Airbus A320-214,0,12,0,132,144,76.1,98,9,2,3
+a320_saudia_2,a320,Airbus A320,Saudia,Airbus A320,0,20,0,90,110,76.1,98,7,2,2
+a320_scoot,a320,Airbus A320,Scoot,Airbus A320-232,0,0,0,180,180,76.1,98,11,2,4
+a320_shenzhen_airlines_1,a320,Airbus A320,Shenzhen Airlines,Airbus A320-214/232,0,8,0,150,158,76.1,98,10,2,3
+a320_shenzhen_airlines_2,a320,Airbus A320,Shenzhen Airlines,Airbus A320-214/232,0,8,0,144,152,76.1,98,9,2,3
+a320_shenzhen_airlines_3,a320,Airbus A320,Shenzhen Airlines,Airbus A320,0,0,0,174,174,76.1,98,11,2,4
+a320_sichuan_airlines_1,a320,Airbus A320,Sichuan Airlines,Airbus A320-232,0,8,0,156,164,76.1,98,10,2,3
+a320_sichuan_airlines_2,a320,Airbus A320,Sichuan Airlines,Airbus A320-214,0,0,0,180,180,76.1,98,11,2,4
+a320_sky_express,a320,Airbus A320,Sky Express,Airbus A320-214,0,0,0,180,180,76.1,98,11,2,4
+a320_south_african_airways_1,a320,Airbus A320,South African Airways,Airbus A320-232,0,24,0,114,138,76.1,98,9,2,3
+a320_south_african_airways_2,a320,Airbus A320,South African Airways,Airbus A320-232,0,0,0,186,186,76.1,98,11,2,4
+a320_spring_airlines_1,a320,Airbus A320,Spring Airlines,Airbus A320-214,0,0,0,180,180,76.1,98,11,2,4
+a320_spring_airlines_2,a320,Airbus A320,Spring Airlines,Airbus A320-214,0,0,0,186,186,76.1,98,11,2,4
+a320_srilankan_airlines_1,a320,Airbus A320,SriLankan Airlines,Airbus A320 CEO,0,12,0,150,162,76.1,98,10,2,3
+a320_srilankan_airlines_2,a320,Airbus A320,SriLankan Airlines,Airbus A320 CEO,0,16,0,120,136,76.1,98,8,2,3
+a320_srilankan_airlines_3,a320,Airbus A320,SriLankan Airlines,Airbus A320 CEO,0,12,0,138,150,76.1,98,9,2,3
+a320_starflyer_1,a320,Airbus A320,StarFlyer,Airbus A320-214,0,0,0,150,150,76.1,98,9,2,3
+a320_starflyer_2,a320,Airbus A320,StarFlyer,Airbus A320,0,0,0,150,150,76.1,98,9,2,3
+a320_swiss,a320,Airbus A320,Swiss,Airbus A320-214,0,0,0,180,180,76.1,98,11,2,4
+a320_tap_air_portugal,a320,Airbus A320,TAP Air Portugal,Airbus A320,0,0,0,174,174,76.1,98,11,2,4
+a320_thai_airways,a320,Airbus A320,Thai Airways,Airbus A320-232,0,12,0,144,156,76.1,98,10,2,3
+a320_tianjin_airlines_1,a320,Airbus A320,Tianjin Airlines,Airbus A320-214,0,8,0,150,158,76.1,98,10,2,3
+a320_tianjin_airlines_2,a320,Airbus A320,Tianjin Airlines,Airbus A320,0,0,0,174,174,76.1,98,11,2,4
+a320_tianjin_airlines_3,a320,Airbus A320,Tianjin Airlines,Airbus A320-232,0,0,0,180,180,76.1,98,11,2,4
+a320_tianjin_airlines_4,a320,Airbus A320,Tianjin Airlines,Airbus A320,0,0,0,186,186,76.1,98,11,2,4
+a320_titan_airways,a320,Airbus A320,Titan Airways,Airbus A320-233,0,0,0,180,180,76.1,98,11,2,4
+a320_tunisair_1,a320,Airbus A320,Tunisair,Airbus A320-214,0,0,0,162,162,76.1,98,10,2,3
+a320_tunisair_2,a320,Airbus A320,Tunisair,Airbus A320-214,0,12,0,138,150,76.1,98,9,2,3
+a320_turkish_airlines_1,a320,Airbus A320,Turkish Airlines,Airbus A320-232 tk-320-2,0,0,0,180,180,76.1,98,11,2,4
+a320_turkish_airlines_2,a320,Airbus A320,Turkish Airlines,Airbus A320-232 tk-320-3,0,0,0,186,186,76.1,98,11,2,4
+a320_turkish_airlines_3,a320,Airbus A320,Turkish Airlines,Airbus A320-232 tk-320-1,0,0,0,159,159,76.1,98,10,2,3
+a320_turkish_airlines_4,a320,Airbus A320,Turkish Airlines,Airbus A320-232 tk-320-4,0,0,0,162,162,76.1,98,10,2,3
+a320_united_airlines_1,a320,Airbus A320,United Airlines,Airbus A320-232 42 Economy Plus seats,0,12,0,138,150,76.1,98,9,2,3
+a320_united_airlines_2,a320,Airbus A320,United Airlines,Airbus A320-232 NEXT cabin interior,0,12,0,139,151,76.1,98,9,2,3
+a320_uzbekistan_airways_1,a320,Airbus A320,Uzbekistan Airways,Airbus A320-214,0,12,0,138,150,76.1,98,9,2,3
+a320_uzbekistan_airways_2,a320,Airbus A320,Uzbekistan Airways,Airbus A320-214,0,0,0,174,174,76.1,98,11,2,4
+a320_vietjet_air,a320,Airbus A320,VietJet Air,Airbus A320-214,0,0,0,180,180,76.1,98,11,2,4
+a320_virgin_australia,a320,Airbus A320,Virgin Australia,Airbus A320-232,0,0,0,180,180,76.1,98,11,2,4
+a320_viva,a320,Airbus A320,Viva,Airbus A320-232,0,0,0,180,180,76.1,98,11,2,4
+a320_volaris_1,a320,Airbus A320,Volaris,Airbus A320-233,0,0,0,179,179,76.1,98,11,2,4
+a320_volaris_2,a320,Airbus A320,Volaris,Airbus A320-233,0,0,0,180,180,76.1,98,11,2,4
+a320_volaris_3,a320,Airbus A320,Volaris,Airbus A320-233,0,0,0,174,174,76.1,98,11,2,4
+a320_volotea,a320,Airbus A320,Volotea,Airbus A320-214,0,0,0,180,180,76.1,98,11,2,4
+a320_vueling_1,a320,Airbus A320,Vueling,Airbus A320-232,0,0,0,186,186,76.1,98,11,2,4
+a320_vueling_2,a320,Airbus A320,Vueling,Airbus A320-214,0,0,0,180,180,76.1,98,11,2,4
+a320_wizz_air_1,a320,Airbus A320,Wizz Air,Airbus A320-232,0,0,0,180,180,76.1,98,11,2,4
+a320_wizz_air_2,a320,Airbus A320,Wizz Air,Airbus A320-232,0,0,0,186,186,76.1,98,11,2,4
+a321_aegean_airlines_1,a321,Airbus A321,Aegean Airlines,Airbus A321-231 SZ-DGA/DVZ,0,0,0,206,206,90.2,116,13,3,4
+a321_aegean_airlines_2,a321,Airbus A321,Aegean Airlines,Airbus A321-231 SX-DNG,0,0,0,207,207,90.2,116,13,3,4
+a321_air_astana,a321,Airbus A321,Air Astana,Airbus A321-231,0,28,0,151,179,90.2,116,11,2,4
+a321_air_busan_1,a321,Airbus A321,Air Busan,Airbus A321-231,0,0,0,195,195,90.2,116,12,2,4
+a321_air_busan_2,a321,Airbus A321,Air Busan,Airbus A321-231,0,0,0,220,220,90.2,116,13,3,5
+a321_air_canada_1,a321,Airbus A321,Air Canada,Airbus A321-211 Dream Cabin,0,16,0,180,196,90.2,116,12,2,4
+a321_air_canada_2,a321,Airbus A321,Air Canada,Airbus A321-211 C-FFGZ and C-GYGU,0,8,0,176,184,90.2,116,11,2,4
+a321_air_canada_3,a321,Airbus A321,Air Canada,Airbus A321-211,0,12,0,184,196,90.2,116,12,2,4
+a321_air_canada_4,a321,Airbus A321,Air Canada,Airbus A321-211 Glowing Hearted cabins,0,16,0,180,196,90.2,116,12,2,4
+a321_air_china_1,a321,Airbus A321,Air China,Airbus A321-213/232,0,16,0,161,177,90.2,116,11,2,4
+a321_air_china_2,a321,Airbus A321,Air China,Airbus A321-213/232,0,12,0,173,185,90.2,116,11,2,4
+a321_air_france_1,a321,Airbus A321,Air France,Airbus A321-212 Euro,0,0,0,212,212,90.2,116,13,3,4
+a321_air_france_2,a321,Airbus A321,Air France,Airbus A321-111 Metro,0,0,0,212,212,90.2,116,13,3,4
+a321_air_india,a321,Airbus A321,Air India,Airbus A321-211,0,12,0,170,182,90.2,116,11,2,4
+a321_air_macau_1,a321,Airbus A321,Air Macau,Airbus A321-231,0,24,0,155,179,90.2,116,11,2,4
+a321_air_macau_2,a321,Airbus A321,Air Macau,Airbus A321-231,0,12,0,170,182,90.2,116,11,2,4
+a321_air_seoul_1,a321,Airbus A321,Air Seoul,Airbus A321-231,0,0,0,195,195,90.2,116,12,2,4
+a321_air_seoul_2,a321,Airbus A321,Air Seoul,Airbus A321-231,0,0,0,220,220,90.2,116,13,3,5
+a321_air_transat_1,a321,Airbus A321,Air Transat,Airbus A321-211,0,0,0,211,211,90.2,116,13,3,4
+a321_air_transat_2,a321,Airbus A321,Air Transat,Airbus A321-211,0,0,0,198,198,90.2,116,12,2,4
+a321_american_airlines_1,a321,Airbus A321,American Airlines,Airbus A321-211 Oasis,0,20,0,170,190,90.2,116,12,2,4
+a321_american_airlines_2,a321,Airbus A321,American Airlines,Airbus A321-231 Transcon,10,20,0,72,102,90.2,116,6,1,2
+a321_ana,a321,Airbus A321,ANA,Airbus A321-211,0,8,0,186,194,90.2,116,12,2,4
+a321_asiana_airlines,a321,Airbus A321,Asiana Airlines,Airbus A321-231,0,12,0,162,174,90.2,116,11,2,4
+a321_austrian_airlines,a321,Airbus A321,Austrian Airlines,Airbus A321-111/211,0,0,0,206,206,90.2,116,13,3,4
+a321_british_airways,a321,Airbus A321,British Airways,Airbus A321-231 BA Euroflyer,0,0,0,218,218,90.2,116,13,3,5
+a321_capital_airlines_1,a321,Airbus A321,Capital Airlines,Airbus A321-231,0,0,0,212,212,90.2,116,13,3,4
+a321_capital_airlines_2,a321,Airbus A321,Capital Airlines,Airbus A321-231,0,0,0,220,220,90.2,116,13,3,5
+a321_cebu_pacific,a321,Airbus A321,Cebu Pacific,Airbus A321-211,0,0,0,230,230,90.2,116,14,3,5
+a321_china_eastern_1,a321,Airbus A321,China Eastern,Airbus A321-211,0,12,0,170,182,90.2,116,11,2,4
+a321_china_eastern_2,a321,Airbus A321,China Eastern,Airbus A321-211,0,20,0,155,175,90.2,116,11,2,4
+a321_china_eastern_3,a321,Airbus A321,China Eastern,Airbus A321-231,0,12,0,167,179,90.2,116,11,2,4
+a321_china_southern_1,a321,Airbus A321,China Southern,Airbus A321-231,0,12,0,167,179,90.2,116,11,2,4
+a321_china_southern_2,a321,Airbus A321,China Southern,Airbus A321-231,0,4,0,185,189,90.2,116,12,2,4
+a321_china_southern_3,a321,Airbus A321,China Southern,Airbus A321-231,0,4,0,191,195,90.2,116,12,2,4
+a321_condor,a321,Airbus A321,Condor,Airbus A321-211,0,0,0,220,220,90.2,116,13,3,5
+a321_delta_air_lines,a321,Airbus A321,Delta Air Lines,Airbus A321-211,0,20,0,171,191,90.2,116,12,2,4
+a321_etihad_airways,a321,Airbus A321,Etihad Airways,Airbus A321-231,0,8,0,188,196,90.2,116,12,2,4
+a321_eurowings,a321,Airbus A321,Eurowings,Airbus A321-231,0,0,0,231,231,90.2,116,14,3,5
+a321_eva_air,a321,Airbus A321,EVA Air,Airbus A321-211,0,8,0,176,184,90.2,116,11,2,4
+a321_finnair,a321,Airbus A321,Finnair,Airbus A321-231,0,0,0,209,209,90.2,116,13,3,4
+a321_frontier_airlines_1,a321,Airbus A321,Frontier Airlines,Airbus A321-211,0,0,0,230,230,90.2,116,14,3,5
+a321_frontier_airlines_2,a321,Airbus A321,Frontier Airlines,Airbus A321-211 2027 cabin iteration,0,0,0,220,220,90.2,116,13,3,5
+a321_gulf_air,a321,Airbus A321,Gulf Air,Airbus A321-231,0,8,0,161,169,90.2,116,10,2,3
+a321_hk_express,a321,Airbus A321,HK Express,Airbus A321-231,0,0,0,230,230,90.2,116,14,3,5
+a321_hong_kong_airlines_1,a321,Airbus A321,Hong Kong Airlines,Airbus A321-231 B-LPR,0,0,0,220,220,90.2,116,13,3,5
+a321_hong_kong_airlines_2,a321,Airbus A321,Hong Kong Airlines,Airbus A321-231 B-LPW/X,0,0,0,220,220,90.2,116,13,3,5
+a321_iberia,a321,Airbus A321,Iberia,Airbus A321-212,0,0,0,217,217,90.2,116,13,3,4
+a321_jet2,a321,Airbus A321,Jet2,Airbus A321-211,0,0,0,220,220,90.2,116,13,3,5
+a321_jetblue_airways_1,a321,Airbus A321,JetBlue Airways,Airbus A321-231 Classic,0,0,0,200,200,90.2,116,12,2,4
+a321_jetblue_airways_2,a321,Airbus A321,JetBlue Airways,Airbus A321-231 Mint,0,16,0,143,159,90.2,116,10,2,3
+a321_jetstar,a321,Airbus A321,Jetstar,Airbus A321-231,0,0,0,230,230,90.2,116,14,3,5
+a321_jin_air,a321,Airbus A321,Jin Air,Airbus A321-231,0,12,0,162,174,90.2,116,11,2,4
+a321_juneyao_air,a321,Airbus A321,Juneyao Air,Airbus A321-211/231,0,8,0,190,198,90.2,116,12,2,4
+a321_latam,a321,Airbus A321,LATAM,Airbus A321,0,0,0,224,224,90.2,116,14,3,5
+a321_lufthansa,a321,Airbus A321,Lufthansa,Airbus A321-131/231,0,0,0,205,205,90.2,116,12,2,4
+a321_philippine_airlines_1,a321,Airbus A321,Philippine Airlines,Airbus A321-231,0,12,0,187,199,90.2,116,12,2,4
+a321_philippine_airlines_2,a321,Airbus A321,Philippine Airlines,Airbus A321-231 2025 cabin update,0,12,0,182,194,90.2,116,12,2,4
+a321_royal_jordanian,a321,Airbus A321,Royal Jordanian,Airbus A321-231,0,20,0,142,162,90.2,116,10,2,3
+a321_saudia,a321,Airbus A321,Saudia,Airbus A321,0,20,0,145,165,90.2,116,10,2,3
+a321_sichuan_airlines_1,a321,Airbus A321,Sichuan Airlines,Airbus A321-231,0,8,0,186,194,90.2,116,12,2,4
+a321_sichuan_airlines_2,a321,Airbus A321,Sichuan Airlines,Airbus A321-231,0,12,0,177,189,90.2,116,12,2,4
+a321_swiss,a321,Airbus A321,Swiss,Airbus A321-111,0,0,0,219,219,90.2,116,13,3,5
+a321_tap_air_portugal,a321,Airbus A321,TAP Air Portugal,Airbus A321,0,0,0,216,216,90.2,116,13,3,4
+a321_tianjin_airlines_1,a321,Airbus A321,Tianjin Airlines,Airbus A321,0,0,0,220,220,90.2,116,13,3,5
+a321_tianjin_airlines_2,a321,Airbus A321,Tianjin Airlines,Airbus A321,0,0,0,230,230,90.2,116,14,3,5
+a321_turkish_airlines_1,a321,Airbus A321,Turkish Airlines,Airbus A321-231,0,0,0,194,194,90.2,116,12,2,4
+a321_turkish_airlines_2,a321,Airbus A321,Turkish Airlines,Airbus A321-231,0,0,0,220,220,90.2,116,13,3,5
+a321_turkish_airlines_3,a321,Airbus A321,Turkish Airlines,Airbus A321-231,0,20,0,158,178,90.2,116,11,2,4
+a321_turkish_airlines_4,a321,Airbus A321,Turkish Airlines,Airbus A321-231,0,16,0,164,180,90.2,116,11,2,4
+a321_vietjet_air_1,a321,Airbus A321,VietJet Air,Airbus A321-211,0,0,0,214,214,90.2,116,13,3,4
+a321_vietjet_air_2,a321,Airbus A321,VietJet Air,Airbus A321-211,0,0,0,230,230,90.2,116,14,3,5
+a321_vietnam_airlines_1,a321,Airbus A321,Vietnam Airlines,Airbus A321-231,0,16,0,169,185,90.2,116,11,2,4
+a321_vietnam_airlines_2,a321,Airbus A321,Vietnam Airlines,Airbus A321-231,0,16,0,163,179,90.2,116,11,2,4
+a321_vietnam_airlines_3,a321,Airbus A321,Vietnam Airlines,Airbus A321-231,0,8,0,195,203,90.2,116,12,2,4
+a321_viva,a321,Airbus A321,Viva,Airbus A321-231,0,0,0,220,220,90.2,116,13,3,5
+a321_volaris,a321,Airbus A321,Volaris,Airbus A321-231,0,0,0,218,218,90.2,116,13,3,5
+a321_vueling,a321,Airbus A321,Vueling,Airbus A321-231,0,0,0,220,220,90.2,116,13,3,5
+a321_west_air,a321,Airbus A321,West Air,Airbus A321-211,0,0,0,230,230,90.2,116,14,3,5
+a321_wizz_air,a321,Airbus A321,Wizz Air,Airbus A321-231,0,0,0,230,230,90.2,116,14,3,5
+a20n_aegean_airlines,a20n,Airbus A320neo,Aegean Airlines,Airbus A320-271N,0,0,0,180,180,76.1,98,11,2,4
+a20n_aer_lingus,a20n,Airbus A320neo,Aer Lingus,Airbus A320-251N,0,0,0,186,186,76.1,98,11,2,4
+a20n_air_astana,a20n,Airbus A320neo,Air Astana,Airbus A320-271N,0,16,0,132,148,76.1,98,9,2,3
+a20n_air_cairo_1,a20n,Airbus A320neo,Air Cairo,Airbus A320-251N sm-32n-1,0,0,0,180,180,76.1,98,11,2,4
+a20n_air_cairo_2,a20n,Airbus A320neo,Air Cairo,Airbus A320-251N sm-32n-2,0,0,0,186,186,76.1,98,11,2,4
+a20n_air_china,a20n,Airbus A320neo,Air China,Airbus A320-251/271N,0,8,0,150,158,76.1,98,10,2,3
+a20n_air_cote_d_ivoire,a20n,Airbus A320neo,Air Côte d'Ivoire,Airbus A320-251N,0,16,0,132,148,76.1,98,9,2,3
+a20n_air_india_1,a20n,Airbus A320neo,Air India,Airbus A320-251N ai-32n-3,0,8,24,132,164,76.1,98,10,2,3
+a20n_air_india_2,a20n,Airbus A320neo,Air India,Airbus A320-251N ix-32n,0,0,0,186,186,76.1,98,11,2,4
+a20n_air_macau,a20n,Airbus A320neo,Air Macau,Airbus A320-271N,0,8,0,150,158,76.1,98,10,2,3
+a20n_air_new_zealand,a20n,Airbus A320neo,Air New Zealand,Airbus A320-271N,0,0,0,165,165,76.1,98,10,2,3
+a20n_airasia,a20n,Airbus A320neo,AirAsia,Airbus A320-251N,0,0,0,186,186,76.1,98,11,2,4
+a20n_ajet,a20n,Airbus A320neo,AJet,Airbus A320-271N,0,0,0,186,186,76.1,98,11,2,4
+a20n_ana,a20n,Airbus A320neo,ANA,Airbus A320-271N,0,8,0,138,146,76.1,98,9,2,3
+a20n_austrian_airlines,a20n,Airbus A320neo,Austrian Airlines,Airbus A320-271N,0,0,0,180,180,76.1,98,11,2,4
+a20n_avianca,a20n,Airbus A320neo,Avianca,Airbus A320-251N,0,12,0,168,180,76.1,98,11,2,4
+a20n_azerbaijan_airlines,a20n,Airbus A320neo,Azerbaijan Airlines,Airbus A320 NEO,0,0,0,186,186,76.1,98,11,2,4
+a20n_azores_airlines,a20n,Airbus A320neo,Azores Airlines,Airbus A320-251N,0,0,0,168,168,76.1,98,10,2,3
+a20n_azul,a20n,Airbus A320neo,Azul,Airbus A320-251N,0,0,0,174,174,76.1,98,11,2,4
+a20n_batik_air,a20n,Airbus A320neo,Batik Air,Airbus A320-251N,0,12,0,144,156,76.1,98,10,2,3
+a20n_british_airways_1,a20n,Airbus A320neo,British Airways,Airbus A320-251N G-TTNA to U,0,0,0,180,180,76.1,98,11,2,4
+a20n_british_airways_2,a20n,Airbus A320neo,British Airways,Airbus A320-251N G-TTNV to Z; G-TTSA to H,0,0,0,180,180,76.1,98,11,2,4
+a20n_brussels_airlines,a20n,Airbus A320neo,Brussels Airlines,Airbus A320-251N,0,0,0,180,180,76.1,98,11,2,4
+a20n_cebu_pacific_1,a20n,Airbus A320neo,Cebu Pacific,Airbus A320-271N 5j-32n,0,0,0,188,188,76.1,98,11,2,4
+a20n_cebu_pacific_2,a20n,Airbus A320neo,Cebu Pacific,Airbus A320-271N 5j-32n-2,0,0,0,194,194,76.1,98,12,2,4
+a20n_china_eastern_1,a20n,Airbus A320neo,China Eastern,Airbus A320-251N mu-32n-1,0,8,0,150,158,76.1,98,10,2,3
+a20n_china_eastern_2,a20n,Airbus A320neo,China Eastern,Airbus A320-251N mu-32n-2,0,8,0,150,158,76.1,98,10,2,3
+a20n_china_eastern_3,a20n,Airbus A320neo,China Eastern,Airbus A320-251N mu-32n-3,0,8,0,156,164,76.1,98,10,2,3
+a20n_china_southern,a20n,Airbus A320neo,China Southern,Airbus A320-251N,0,4,0,162,166,76.1,98,10,2,3
+a20n_citilink,a20n,Airbus A320neo,Citilink,Airbus A320neo,0,0,0,180,180,76.1,98,11,2,4
+a20n_condor,a20n,Airbus A320neo,Condor,Airbus A320-271N,0,0,0,180,180,76.1,98,11,2,4
+a20n_easyjet,a20n,Airbus A320neo,EasyJet,Airbus A320-251N,0,0,0,186,186,76.1,98,11,2,4
+a20n_edelweiss,a20n,Airbus A320neo,Edelweiss,Airbus A320-271N,0,0,0,180,180,76.1,98,11,2,4
+a20n_egyptair,a20n,Airbus A320neo,Egyptair,Airbus A320-251N,0,16,0,126,142,76.1,98,9,2,3
+a20n_etihad_airways,a20n,Airbus A320neo,Etihad Airways,Airbus A320-251N,0,8,0,168,176,76.1,98,11,2,4
+a20n_eurowings_1,a20n,Airbus A320neo,Eurowings,Airbus A320-251N ew-32n-1,0,0,0,180,180,76.1,98,11,2,4
+a20n_eurowings_2,a20n,Airbus A320neo,Eurowings,Airbus A320-251N ew-32n-2,0,8,0,162,170,76.1,98,10,2,4
+a20n_flyadeal,a20n,Airbus A320neo,Flyadeal,Airbus A320-271N,0,0,0,186,186,76.1,98,11,2,4
+a20n_flynas,a20n,Airbus A320neo,Flynas,Airbus A320-251N,0,0,0,174,174,76.1,98,11,2,4
+a20n_frontier_airlines,a20n,Airbus A320neo,Frontier Airlines,Airbus A320-251N,0,0,0,186,186,76.1,98,11,2,4
+a20n_gulf_air_1,a20n,Airbus A320neo,Gulf Air,Airbus A320-251N gf-32n-1,0,16,0,120,136,76.1,98,8,2,3
+a20n_gulf_air_2,a20n,Airbus A320neo,Gulf Air,Airbus A320-251N gf-32n-2,0,12,0,138,150,76.1,98,9,2,3
+a20n_hainan_airlines_1,a20n,Airbus A320neo,Hainan Airlines,Airbus A320-251N hu-32n-1,0,4,0,168,172,76.1,98,11,2,4
+a20n_hainan_airlines_2,a20n,Airbus A320neo,Hainan Airlines,Airbus A320-251N hu-32n-2,0,8,0,156,164,76.1,98,10,2,3
+a20n_hk_express,a20n,Airbus A320neo,HK Express,Airbus A320-271N,0,0,0,188,188,76.1,98,11,2,4
+a20n_indigo_1,a20n,Airbus A320neo,IndiGo,Airbus A320-251N 6e-32n-1,0,0,0,186,186,76.1,98,11,2,4
+a20n_indigo_2,a20n,Airbus A320neo,IndiGo,Airbus A320-251N 6e-32n-2,0,0,0,180,180,76.1,98,11,2,4
+a20n_ita_airways,a20n,Airbus A320neo,ITA Airways,Airbus A320-272N EI-INA to E,0,0,0,180,180,76.1,98,11,2,4
+a20n_jetsmart,a20n,Airbus A320neo,JetSmart,Airbus A320-271N,0,0,0,186,186,76.1,98,11,2,4
+a20n_jetstar,a20n,Airbus A320neo,Jetstar,Airbus A320-251N,0,0,0,188,188,76.1,98,11,2,4
+a20n_juneyao_air,a20n,Airbus A320neo,Juneyao Air,Airbus A320-271N,0,8,0,156,164,76.1,98,10,2,3
+a20n_km_malta_airlines,a20n,Airbus A320neo,KM Malta Airlines,Airbus A320-251N,0,0,0,180,180,76.1,98,11,2,4
+a20n_kuwait_airways,a20n,Airbus A320neo,Kuwait Airways,Airbus A320-251N,0,12,0,122,134,76.1,98,8,2,3
+a20n_latam,a20n,Airbus A320neo,LATAM,Airbus A320-271N,0,0,0,180,180,76.1,98,11,2,4
+a20n_lufthansa_1,a20n,Airbus A320neo,Lufthansa,Airbus A320-271N lh-32n,0,0,0,180,180,76.1,98,11,2,4
+a20n_lufthansa_2,a20n,Airbus A320neo,Lufthansa,Airbus A320-271N vl-32n,0,0,0,180,180,76.1,98,11,2,4
+a20n_peach,a20n,Airbus A320neo,Peach,Airbus A320neo,0,0,0,188,188,76.1,98,11,2,4
+a20n_pegasus_airlines,a20n,Airbus A320neo,Pegasus Airlines,Airbus A320-251N,0,0,0,186,186,76.1,98,11,2,4
+a20n_royal_brunei_airlines,a20n,Airbus A320neo,Royal Brunei Airlines,Airbus A320-251N,0,12,18,120,150,76.1,98,9,2,3
+a20n_royal_jordanian_1,a20n,Airbus A320neo,Royal Jordanian,Airbus A320-271N rj-32n-1,0,0,0,180,180,76.1,98,11,2,4
+a20n_royal_jordanian_2,a20n,Airbus A320neo,Royal Jordanian,Airbus A320-271N rj-32n-2,0,12,0,138,150,76.1,98,9,2,3
+a20n_sas,a20n,Airbus A320neo,SAS,Airbus A320-251N,0,0,0,180,180,76.1,98,11,2,4
+a20n_scoot,a20n,Airbus A320neo,Scoot,Airbus A320-271N,0,0,0,186,186,76.1,98,11,2,4
+a20n_shenzhen_airlines,a20n,Airbus A320neo,Shenzhen Airlines,Airbus A320-251N,0,8,0,150,158,76.1,98,10,2,3
+a20n_sichuan_airlines_1,a20n,Airbus A320neo,Sichuan Airlines,Airbus A320-271N 3u-32n-1,0,8,0,150,158,76.1,98,10,2,3
+a20n_sichuan_airlines_2,a20n,Airbus A320neo,Sichuan Airlines,Airbus A320-271N 3u-32n-2,0,0,0,180,180,76.1,98,11,2,4
+a20n_sky_express_1,a20n,Airbus A320neo,Sky Express,Airbus A320-251N gq-32n-1,0,0,0,180,180,76.1,98,11,2,4
+a20n_sky_express_2,a20n,Airbus A320neo,Sky Express,Airbus A320-251N gq-32n-2,0,0,0,186,186,76.1,98,11,2,4
+a20n_sky_express_3,a20n,Airbus A320neo,Sky Express,Airbus A320-251N gq-32n-3,0,0,0,174,174,76.1,98,11,2,4
+a20n_spring_airlines,a20n,Airbus A320neo,Spring Airlines,Airbus A320-251N,0,0,0,186,186,76.1,98,11,2,4
+a20n_srilankan_airlines,a20n,Airbus A320neo,SriLankan Airlines,Airbus A320 NEO,0,12,0,138,150,76.1,98,9,2,3
+a20n_starflyer,a20n,Airbus A320neo,StarFlyer,Airbus A320-251N,0,0,0,162,162,76.1,98,10,2,3
+a20n_swiss,a20n,Airbus A320neo,Swiss,Airbus A320-271N,0,0,0,180,180,76.1,98,11,2,4
+a20n_tap_air_portugal,a20n,Airbus A320neo,TAP Air Portugal,Airbus A320neo,0,0,0,174,174,76.1,98,11,2,4
+a20n_tianjin_airlines_1,a20n,Airbus A320neo,Tianjin Airlines,Airbus A320neo gs-32n-1,0,0,0,174,174,76.1,98,11,2,4
+a20n_tianjin_airlines_2,a20n,Airbus A320neo,Tianjin Airlines,Airbus A320-271N gs-32n-2,0,0,0,186,186,76.1,98,11,2,4
+a20n_transavia,a20n,Airbus A320neo,Transavia,Airbus A320-252N,0,0,0,186,186,76.1,98,11,2,4
+a20n_tunisair,a20n,Airbus A320neo,Tunisair,Airbus A320-251N,0,12,0,138,150,76.1,98,9,2,3
+a20n_uzbekistan_airways_1,a20n,Airbus A320neo,Uzbekistan Airways,Airbus A320-251N hy-32n-1,0,12,0,138,150,76.1,98,9,2,3
+a20n_uzbekistan_airways_2,a20n,Airbus A320neo,Uzbekistan Airways,Airbus A320-251N hy-32n-2,0,0,0,186,186,76.1,98,11,2,4
+a20n_vietnam_airlines,a20n,Airbus A320neo,Vietnam Airlines,Airbus A320-272N,0,4,0,180,184,76.1,98,11,2,4
+a20n_viva,a20n,Airbus A320neo,Viva,Airbus A320-251N,0,0,0,186,186,76.1,98,11,2,4
+a20n_volaris,a20n,Airbus A320neo,Volaris,Airbus A320-271N,0,0,0,186,186,76.1,98,11,2,4
+a20n_vueling,a20n,Airbus A320neo,Vueling,Airbus A320-271N,0,0,0,186,186,76.1,98,11,2,4
+a20n_wizz_air,a20n,Airbus A320neo,Wizz Air,Airbus A320-271N,0,0,0,186,186,76.1,98,11,2,4
+a20n_xiamenair,a20n,Airbus A320neo,XiamenAir,Airbus A320-251N,0,0,0,180,180,76.1,98,11,2,4
+a21n_aegean_airlines,a21n,Airbus A321neo,Aegean Airlines,Airbus A321-271NX,0,0,0,220,220,90.2,116,13,3,5
+a21n_aer_lingus_1,a21n,Airbus A321neo,Aer Lingus,Airbus A321-253NX,0,16,0,168,184,90.2,116,11,2,4
+a21n_aer_lingus_2,a21n,Airbus A321neo,Aer Lingus,Airbus A321-253NY,0,16,0,168,184,90.2,116,11,2,4
+a21n_air_arabia,a21n,Airbus A321neo,Air Arabia,Airbus A321-251NX,0,0,0,215,215,90.2,116,13,3,4
+a21n_air_astana_1,a21n,Airbus A321neo,Air Astana,Airbus A321-271N,0,28,0,147,175,90.2,116,11,2,4
+a21n_air_astana_2,a21n,Airbus A321neo,Air Astana,Airbus A321-271NX,0,16,0,150,166,90.2,116,10,2,3
+a21n_air_busan_1,a21n,Airbus A321neo,Air Busan,Airbus A321-251NX,0,0,0,232,232,90.2,116,14,3,5
+a21n_air_busan_2,a21n,Airbus A321neo,Air Busan,Airbus A321-251NX,0,0,0,220,220,90.2,116,13,3,5
+a21n_air_canada,a21n,Airbus A321neo,Air Canada,Airbus A321-271NY Glowing Hearted cabins,0,14,0,168,182,90.2,116,11,2,4
+a21n_air_china_1,a21n,Airbus A321neo,Air China,Airbus A321-271N,0,12,0,182,194,90.2,116,12,2,4
+a21n_air_china_2,a21n,Airbus A321neo,Air China,Airbus A321-251/252NX,0,12,0,186,198,90.2,116,12,2,4
+a21n_air_india,a21n,Airbus A321neo,Air India,Airbus A321-251NX,0,12,24,153,189,90.2,116,12,2,4
+a21n_air_india_express,a21n,Airbus A321neo,Air India Express,Airbus A321-251NX,0,0,0,232,232,90.2,116,14,3,5
+a21n_air_macau,a21n,Airbus A321neo,Air Macau,Airbus A321-271NX,0,12,0,186,198,90.2,116,12,2,4
+a21n_air_new_zealand_1,a21n,Airbus A321neo,Air New Zealand,Airbus A321-271NX International,0,0,0,214,214,90.2,116,13,3,4
+a21n_air_new_zealand_2,a21n,Airbus A321neo,Air New Zealand,Airbus A321-271NX Domestic,0,0,0,217,217,90.2,116,13,3,4
+a21n_air_transat,a21n,Airbus A321neo,Air Transat,Airbus A321-271NX,0,12,0,187,199,90.2,116,12,2,4
+a21n_airasia,a21n,Airbus A321neo,AirAsia,Airbus A321-251NX,0,0,0,236,236,90.2,116,14,3,5
+a21n_ajet_1,a21n,Airbus A321neo,AJet,Airbus A321-271NX,0,8,0,203,211,90.2,116,13,3,4
+a21n_ajet_2,a21n,Airbus A321neo,AJet,Airbus A321-271NX,0,0,0,240,240,90.2,116,14,3,5
+a21n_ajet_3,a21n,Airbus A321neo,AJet,Airbus A321-271NX,0,0,0,222,222,90.2,116,13,3,5
+a21n_ajet_4,a21n,Airbus A321neo,AJet,Airbus A321-271N,0,0,0,230,230,90.2,116,14,3,5
+a21n_american_airlines_1,a21n,Airbus A321neo,American Airlines,Airbus A321-253NX,0,20,0,176,196,90.2,116,12,2,4
+a21n_american_airlines_2,a21n,Airbus A321neo,American Airlines,Airbus A321-253N N950XV to N959XV,0,20,0,170,190,90.2,116,12,2,4
+a21n_american_airlines_3,a21n,Airbus A321neo,American Airlines,Airbus A321-253NY,0,20,12,123,155,90.2,116,10,2,3
+a21n_ana,a21n,Airbus A321neo,ANA,Airbus A321-272N,0,8,0,186,194,90.2,116,12,2,4
+a21n_arkia,a21n,Airbus A321neo,Arkia,Airbus A321-251NX,0,0,0,220,220,90.2,116,13,3,5
+a21n_asiana_airlines_1,a21n,Airbus A321neo,Asiana Airlines,Airbus A321-251NX,0,8,0,180,188,90.2,116,11,2,4
+a21n_asiana_airlines_2,a21n,Airbus A321neo,Asiana Airlines,Airbus A321-251NX,0,12,0,168,180,90.2,116,11,2,4
+a21n_azerbaijan_airlines,a21n,Airbus A321neo,Azerbaijan Airlines,Airbus A321-251NX,0,12,0,179,191,90.2,116,12,2,4
+a21n_azores_airlines_1,a21n,Airbus A321neo,Azores Airlines,Airbus A321-253N,0,16,0,170,186,90.2,116,11,2,4
+a21n_azores_airlines_2,a21n,Airbus A321neo,Azores Airlines,Airbus A321-253NX,0,16,0,174,190,90.2,116,12,2,4
+a21n_azul,a21n,Airbus A321neo,Azul,Airbus A321-251N,0,0,0,214,214,90.2,116,13,3,4
+a21n_british_airways_1,a21n,Airbus A321neo,British Airways,Airbus A321-251NX G-NEOx and G-TNEA to C,0,0,0,220,220,90.2,116,13,3,5
+a21n_british_airways_2,a21n,Airbus A321neo,British Airways,Airbus A321-251NX G-TNED to J,0,0,0,220,220,90.2,116,13,3,5
+a21n_capital_airlines,a21n,Airbus A321neo,Capital Airlines,Airbus A321-251NX,0,8,0,190,198,90.2,116,12,2,4
+a21n_cathay_pacific,a21n,Airbus A321neo,Cathay Pacific,Airbus A321-251NX Regional,0,12,0,190,202,90.2,116,12,2,4
+a21n_cebu_pacific,a21n,Airbus A321neo,Cebu Pacific,Airbus A321-271NX,0,0,0,236,236,90.2,116,14,3,5
+a21n_chengdu_airlines,a21n,Airbus A321neo,Chengdu Airlines,Airbus A321-251NX,0,0,0,227,227,90.2,116,14,3,5
+a21n_china_airlines_1,a21n,Airbus A321neo,China Airlines,Airbus A321-271NX,0,12,0,168,180,90.2,116,11,2,4
+a21n_china_airlines_2,a21n,Airbus A321neo,China Airlines,Airbus A321-271NX B-18135 and B-18136,0,8,0,227,235,90.2,116,14,3,5
+a21n_china_eastern,a21n,Airbus A321neo,China Eastern,Airbus A321-251NX,0,12,0,186,198,90.2,116,12,2,4
+a21n_china_southern_1,a21n,Airbus A321neo,China Southern,Airbus A321-253N,0,4,0,191,195,90.2,116,12,2,4
+a21n_china_southern_2,a21n,Airbus A321neo,China Southern,Airbus A321-253NX,0,12,0,188,200,90.2,116,12,2,4
+a21n_chongqing_airlines,a21n,Airbus A321neo,Chongqing Airlines,Airbus A321-253NX,0,8,0,200,208,90.2,116,13,3,4
+a21n_condor,a21n,Airbus A321neo,Condor,Airbus A321-271NX,0,0,0,233,233,90.2,116,14,3,5
+a21n_delta_air_lines_1,a21n,Airbus A321neo,Delta Air Lines,Airbus A321-271NX,0,20,0,174,194,90.2,116,12,2,4
+a21n_delta_air_lines_2,a21n,Airbus A321neo,Delta Air Lines,Airbus A321-271NX Transcon,0,16,12,120,148,90.2,116,9,2,3
+a21n_delta_air_lines_3,a21n,Airbus A321neo,Delta Air Lines,Airbus A321-251NX Transcon,0,44,0,120,164,90.2,116,10,2,3
+a21n_easyjet,a21n,Airbus A321neo,EasyJet,Airbus A321-251NX,0,0,0,235,235,90.2,116,14,3,5
+a21n_egyptair,a21n,Airbus A321neo,Egyptair,Airbus A321-251NX,0,16,0,166,182,90.2,116,11,2,4
+a21n_etihad_airways_1,a21n,Airbus A321neo,Etihad Airways,Airbus A321-251N,0,16,0,182,198,90.2,116,12,2,4
+a21n_etihad_airways_2,a21n,Airbus A321neo,Etihad Airways,Airbus A321-251N,0,8,0,200,208,90.2,116,13,3,4
+a21n_etihad_airways_3,a21n,Airbus A321neo,Etihad Airways,Airbus A321-251NX,0,8,0,215,223,90.2,116,14,3,5
+a21n_etihad_airways_4,a21n,Airbus A321neo,Etihad Airways,Airbus A321-251NX,2,14,0,144,160,90.2,116,10,2,3
+a21n_eurowings,a21n,Airbus A321neo,Eurowings,Airbus A321-251NX,0,0,0,232,232,90.2,116,14,3,5
+a21n_frontier_airlines_1,a21n,Airbus A321neo,Frontier Airlines,Airbus A321-271NX,0,0,0,240,240,90.2,116,14,3,5
+a21n_frontier_airlines_2,a21n,Airbus A321neo,Frontier Airlines,Airbus A321-271NX 2027 cabin iteration,0,0,0,230,230,90.2,116,14,3,5
+a21n_gulf_air_1,a21n,Airbus A321neo,Gulf Air,Airbus A321-253NX,0,16,0,150,166,90.2,116,10,2,3
+a21n_gulf_air_2,a21n,Airbus A321neo,Gulf Air,Airbus A321-253NX,0,12,0,180,192,90.2,116,12,2,4
+a21n_hainan_airlines,a21n,Airbus A321neo,Hainan Airlines,Airbus A321-251NX,0,8,0,196,204,90.2,116,12,2,4
+a21n_hawaiian_airlines,a21n,Airbus A321neo,Hawaiian Airlines,Airbus A321-271N,0,16,0,173,189,90.2,116,12,2,4
+a21n_hisky_europe,a21n,Airbus A321neo,HiSky Europe,Airbus A321-271NX,0,0,0,220,220,90.2,116,13,3,5
+a21n_hk_express_1,a21n,Airbus A321neo,HK Express,Airbus A321-251NX,0,0,0,236,236,90.2,116,14,3,5
+a21n_hk_express_2,a21n,Airbus A321neo,HK Express,Airbus A321-251NX,0,0,0,239,239,90.2,116,14,3,5
+a21n_iberia_1,a21n,Airbus A321neo,Iberia,Airbus A321-251NX,0,0,0,232,232,90.2,116,14,3,5
+a21n_iberia_2,a21n,Airbus A321neo,Iberia,Airbus A321-253NY,0,14,0,168,182,90.2,116,11,2,4
+a21n_icelandair,a21n,Airbus A321neo,Icelandair,Airbus A321-271NX,0,22,0,165,187,90.2,116,11,2,4
+a21n_indigo_1,a21n,Airbus A321neo,IndiGo,Airbus A321-271NX,0,0,0,222,222,90.2,116,13,3,5
+a21n_indigo_2,a21n,Airbus A321neo,IndiGo,Airbus A321-252NX,0,0,0,232,232,90.2,116,14,3,5
+a21n_indigo_3,a21n,Airbus A321neo,IndiGo,Airbus A321-252NX,0,12,0,208,220,90.2,116,13,3,5
+a21n_indigo_4,a21n,Airbus A321neo,IndiGo,Airbus A321-251NX,0,0,0,236,236,90.2,116,14,3,5
+a21n_indigo_5,a21n,Airbus A321neo,IndiGo,Airbus A321-253NY,0,12,0,183,195,90.2,116,12,2,4
+a21n_ita_airways,a21n,Airbus A321neo,ITA Airways,Airbus A321-271NX,0,12,12,141,165,90.2,116,10,2,3
+a21n_jet2,a21n,Airbus A321neo,Jet2,Airbus A321-251NX,0,0,0,232,232,90.2,116,14,3,5
+a21n_jetblue_airways_1,a21n,Airbus A321neo,JetBlue Airways,Airbus A321-271NX,0,0,0,200,200,90.2,116,12,2,4
+a21n_jetblue_airways_2,a21n,Airbus A321neo,JetBlue Airways,Airbus A321-271NX Mint,0,16,0,144,160,90.2,116,10,2,3
+a21n_jetblue_airways_3,a21n,Airbus A321neo,JetBlue Airways,Airbus A321-271NX Mint,0,24,0,114,138,90.2,116,9,2,3
+a21n_jetsmart,a21n,Airbus A321neo,JetSmart,Airbus A321-271NX,0,0,0,240,240,90.2,116,14,3,5
+a21n_jetstar,a21n,Airbus A321neo,Jetstar,Airbus A321-251NX,0,0,0,232,232,90.2,116,14,3,5
+a21n_juneyao_air,a21n,Airbus A321neo,Juneyao Air,Airbus A321-271NX,0,8,0,199,207,90.2,116,13,3,4
+a21n_klm,a21n,Airbus A321neo,KLM,Airbus A321neo,0,0,0,227,227,90.2,116,14,3,5
+a21n_korean_air,a21n,Airbus A321neo,Korean Air,Airbus A321-272NX,0,8,0,174,182,90.2,116,11,2,4
+a21n_kuwait_airways,a21n,Airbus A321neo,Kuwait Airways,Airbus A321-251NX,0,16,0,150,166,90.2,116,10,2,3
+a21n_la_compagnie,a21n,Airbus A321neo,La Compagnie,Airbus A321-252NX,0,76,0,0,76,90.2,116,5,1,2
+a21n_latam_1,a21n,Airbus A321neo,LATAM,Airbus A321-271NX,0,0,0,224,224,90.2,116,14,3,5
+a21n_latam_2,a21n,Airbus A321neo,LATAM,Airbus A321-271NY,0,12,0,162,174,90.2,116,11,2,4
+a21n_loong_air_1,a21n,Airbus A321neo,Loong Air,Airbus A321-251NX,0,8,0,202,210,90.2,116,13,3,4
+a21n_loong_air_2,a21n,Airbus A321neo,Loong Air,Airbus A321-251NX,0,16,0,184,200,90.2,116,12,2,4
+a21n_lucky_air,a21n,Airbus A321neo,Lucky Air,Airbus A321-271NX,0,8,0,198,206,90.2,116,13,3,4
+a21n_lufthansa,a21n,Airbus A321neo,Lufthansa,Airbus A321-271NX,0,0,0,215,215,90.2,116,13,3,4
+a21n_middle_east_airlines_1,a21n,Airbus A321neo,Middle East Airlines,Airbus A321-271NX,0,28,0,132,160,90.2,116,10,2,3
+a21n_middle_east_airlines_2,a21n,Airbus A321neo,Middle East Airlines,Airbus A321-271NY,0,22,0,138,160,90.2,116,10,2,3
+a21n_peach,a21n,Airbus A321neo,Peach,Airbus A321-251NX,0,0,0,218,218,90.2,116,13,3,5
+a21n_pegasus_airlines,a21n,Airbus A321neo,Pegasus Airlines,Airbus A321-251NX,0,0,0,239,239,90.2,116,14,3,5
+a21n_philippine_airlines_1,a21n,Airbus A321neo,Philippine Airlines,Airbus A321-271N,0,12,0,156,168,90.2,116,10,2,3
+a21n_philippine_airlines_2,a21n,Airbus A321neo,Philippine Airlines,Airbus A321-271NX,0,12,0,180,192,90.2,116,12,2,4
+a21n_qantas_1,a21n,Airbus A321neo,Qantas,Airbus A321-271NY,0,20,0,180,200,90.2,116,12,2,4
+a21n_qantas_2,a21n,Airbus A321neo,Qantas,Airbus A321-271NY,0,20,0,177,197,90.2,116,12,2,4
+a21n_qatar_airways,a21n,Airbus A321neo,Qatar Airways,Airbus A321-251NX,0,0,0,236,236,90.2,116,14,3,5
+a21n_qingdao_airlines,a21n,Airbus A321neo,Qingdao Airlines,Airbus A321-271NX,0,8,0,199,207,90.2,116,13,3,4
+a21n_riyadh_air,a21n,Airbus A321neo,Riyadh Air,Airbus A321-251NX,0,12,0,186,198,90.2,116,12,2,4
+a21n_royal_jordanian,a21n,Airbus A321neo,Royal Jordanian,Airbus A321-271NX,0,12,0,177,189,90.2,116,12,2,4
+a21n_sas,a21n,Airbus A321neo,SAS,Airbus A321-253NX,0,22,12,123,157,90.2,116,10,2,3
+a21n_saudia_1,a21n,Airbus A321neo,Saudia,Airbus A321-251NX,0,20,0,168,188,90.2,116,11,2,4
+a21n_saudia_2,a21n,Airbus A321neo,Saudia,Airbus A321-253NY,0,24,0,120,144,90.2,116,9,2,3
+a21n_scoot,a21n,Airbus A321neo,Scoot,Airbus A321-271NX,0,0,0,236,236,90.2,116,14,3,5
+a21n_shenzhen_airlines,a21n,Airbus A321neo,Shenzhen Airlines,Airbus A321-271NX,0,12,0,172,184,90.2,116,11,2,4
+a21n_sichuan_airlines_1,a21n,Airbus A321neo,Sichuan Airlines,Airbus A321-271N,0,8,0,190,198,90.2,116,12,2,4
+a21n_sichuan_airlines_2,a21n,Airbus A321neo,Sichuan Airlines,Airbus A321-271NX,0,8,0,193,201,90.2,116,12,2,4
+a21n_sky_airline,a21n,Airbus A321neo,Sky Airline,Airbus A321-251NX,0,0,0,238,238,90.2,116,14,3,5
+a21n_sky_express,a21n,Airbus A321neo,Sky Express,Airbus A321-251N,0,0,0,230,230,90.2,116,14,3,5
+a21n_spring_airlines,a21n,Airbus A321neo,Spring Airlines,Airbus A321-253NX,0,0,0,240,240,90.2,116,14,3,5
+a21n_srilankan_airlines,a21n,Airbus A321neo,SriLankan Airlines,Airbus A321-251N,0,12,0,176,188,90.2,116,11,2,4
+a21n_starlux_airlines,a21n,Airbus A321neo,Starlux Airlines,Airbus A321-252NX,0,8,0,180,188,90.2,116,11,2,4
+a21n_swiss,a21n,Airbus A321neo,Swiss,Airbus A321-271NX,0,0,0,216,216,90.2,116,13,3,4
+a21n_tap_air_portugal_1,a21n,Airbus A321neo,TAP Air Portugal,Airbus A321neo,0,0,0,216,216,90.2,116,13,3,4
+a21n_tap_air_portugal_2,a21n,Airbus A321neo,TAP Air Portugal,Airbus A321neo,0,0,0,218,218,90.2,116,13,3,5
+a21n_tap_air_portugal_3,a21n,Airbus A321neo,TAP Air Portugal,Airbus A321neo CS-TJM/N,0,0,0,221,221,90.2,116,13,3,5
+a21n_tap_air_portugal_4,a21n,Airbus A321neo,TAP Air Portugal,Airbus A321neo LR Long-haul,0,16,0,155,171,90.2,116,10,2,4
+a21n_thai_airways,a21n,Airbus A321neo,Thai Airways,Airbus A321-251NX,0,16,0,159,175,90.2,116,11,2,4
+a21n_titan_airways,a21n,Airbus A321neo,Titan Airways,Airbus A321-253NX,0,0,0,195,195,90.2,116,12,2,4
+a21n_transavia,a21n,Airbus A321neo,Transavia,Airbus A321-252NX NL,0,0,0,232,232,90.2,116,14,3,5
+a21n_turkish_airlines_1,a21n,Airbus A321neo,Turkish Airlines,Airbus A321-271NX,0,20,0,162,182,90.2,116,11,2,4
+a21n_turkish_airlines_2,a21n,Airbus A321neo,Turkish Airlines,Airbus A321-271NX,0,16,0,174,190,90.2,116,12,2,4
+a21n_united_airlines_1,a21n,Airbus A321neo,United Airlines,Airbus A321-271NX,0,20,0,180,200,90.2,116,12,2,4
+a21n_united_airlines_2,a21n,Airbus A321neo,United Airlines,Airbus A321-271NX Type 21L,0,20,12,118,150,90.2,116,9,2,3
+a21n_uzbekistan_airways,a21n,Airbus A321neo,Uzbekistan Airways,Airbus A321-253NX,0,16,0,172,188,90.2,116,11,2,4
+a21n_vietjet_air_1,a21n,Airbus A321neo,VietJet Air,Airbus A321-271N,0,0,0,230,230,90.2,116,14,3,5
+a21n_vietjet_air_2,a21n,Airbus A321neo,VietJet Air,Airbus A321-271NX,0,0,0,240,240,90.2,116,14,3,5
+a21n_vietnam_airlines_1,a21n,Airbus A321neo,Vietnam Airlines,Airbus A321-272N,0,8,0,195,203,90.2,116,12,2,4
+a21n_vietnam_airlines_2,a21n,Airbus A321neo,Vietnam Airlines,Airbus A321-272N 2026 cabin iteration,0,8,0,201,209,90.2,116,13,3,4
+a21n_viva,a21n,Airbus A321neo,Viva,Airbus A321-271NX,0,0,0,240,240,90.2,116,14,3,5
+a21n_volaris_1,a21n,Airbus A321neo,Volaris,Airbus A321-271NX,0,0,0,239,239,90.2,116,14,3,5
+a21n_volaris_2,a21n,Airbus A321neo,Volaris,Airbus A321-271N,0,0,0,230,230,90.2,116,14,3,5
+a21n_vueling,a21n,Airbus A321neo,Vueling,Airbus A321-271NX,0,0,0,236,236,90.2,116,14,3,5
+a21n_west_air,a21n,Airbus A321neo,West Air,Airbus A321-271NX,0,8,0,199,207,90.2,116,13,3,4
+a21n_wizz_air,a21n,Airbus A321neo,Wizz Air,Airbus A321-271NX,0,0,0,239,239,90.2,116,14,3,5
+a21n_xiamenair,a21n,Airbus A321neo,XiamenAir,Airbus A321-251NX,0,8,0,200,208,90.2,116,13,3,4
+a332_aer_lingus_1,a332,Airbus A330-200,Aer Lingus,Airbus A330-202 EI-DAA,0,23,0,243,266,181.2,164,28,5,6
+a332_aer_lingus_2,a332,Airbus A330-200,Aer Lingus,Airbus A330-202 EI-DUO,0,23,0,250,273,181.2,164,29,5,6
+a332_aer_lingus_3,a332,Airbus A330-200,Aer Lingus,Airbus A330-202 EI-GEY,0,23,0,258,281,181.2,164,30,5,6
+a332_aerolineas_argentinas_1,a332,Airbus A330-200,Aerolíneas Argentinas,"Airbus A330-202 LV-FVH/I, LV-GHQ, LV-GIF",0,24,0,248,272,181.2,164,29,5,6
+a332_aerolineas_argentinas_2,a332,Airbus A330-200,Aerolíneas Argentinas,Airbus A330-203 LV-GKO/P,0,24,0,239,263,181.2,164,28,5,5
+a332_aerolineas_argentinas_3,a332,Airbus A330-200,Aerolíneas Argentinas,Airbus A330-202 LV-KAN/O,0,25,0,244,269,181.2,164,28,5,6
+a332_aerolineas_argentinas_4,a332,Airbus A330-200,Aerolíneas Argentinas,Airbus A330-243 LV-KHT/U,0,18,0,248,266,181.2,164,28,5,6
+a332_air_algerie,a332,Airbus A330-200,Air Algérie,Airbus A330-202,0,18,14,219,251,181.2,164,26,5,5
+a332_air_china_1,a332,Airbus A330-200,Air China,Airbus A330-200,0,30,0,207,237,181.2,164,25,5,5
+a332_air_china_2,a332,Airbus A330-200,Air China,Airbus A330-200,0,12,0,271,283,181.2,164,30,5,6
+a332_air_china_3,a332,Airbus A330-200,Air China,Airbus A330-200,0,18,0,247,265,181.2,164,28,5,5
+a332_air_france,a332,Airbus A330-200,Air France,Airbus A330-203,0,36,21,167,224,181.2,164,24,4,5
+a332_air_mauritius,a332,Airbus A330-200,Air Mauritius,Airbus A330-200,0,18,0,236,254,181.2,164,27,5,5
+a332_air_serbia_1,a332,Airbus A330-200,Air Serbia,Airbus A330-243 YU-ARB,0,21,0,236,257,181.2,164,27,5,5
+a332_air_serbia_2,a332,Airbus A330-200,Air Serbia,Airbus A330-243 YU-ARC,0,18,0,250,268,181.2,164,28,5,6
+a332_air_serbia_3,a332,Airbus A330-200,Air Serbia,Airbus A330-243 YU-ARD/E,0,22,0,240,262,181.2,164,28,5,5
+a332_air_transat_1,a332,Airbus A330-200,Air Transat,Airbus A330-243,0,12,0,317,329,181.2,164,35,6,7
+a332_air_transat_2,a332,Airbus A330-200,Air Transat,Airbus A330-243,0,12,0,333,345,181.2,164,36,6,7
+a332_arkia_1,a332,Airbus A330-200,Arkia,Airbus A330-203 9H-ALC,0,18,32,218,268,181.2,164,28,5,6
+a332_arkia_2,a332,Airbus A330-200,Arkia,Airbus A330-203 CS-TSE,0,20,17,219,256,181.2,164,27,5,5
+a332_azul_1,a332,Airbus A330-200,Azul,Airbus A330-243,0,20,0,251,271,181.2,164,29,5,6
+a332_azul_2,a332,Airbus A330-200,Azul,Airbus A330-232,0,35,0,203,238,181.2,164,25,5,5
+a332_boliviana_de_aviacion,a332,Airbus A330-200,Boliviana de Aviación,Airbus A330-243,0,20,0,255,275,181.2,164,29,5,6
+a332_capital_airlines_1,a332,Airbus A330-200,Capital Airlines,Airbus A330-243,0,18,0,246,264,181.2,164,28,5,5
+a332_capital_airlines_2,a332,Airbus A330-200,Capital Airlines,Airbus A330-243,0,18,0,242,260,181.2,164,27,5,5
+a332_china_eastern_1,a332,Airbus A330-200,China Eastern,Airbus A330-243,0,18,0,238,256,181.2,164,27,5,5
+a332_china_eastern_2,a332,Airbus A330-200,China Eastern,Airbus A330-243,0,18,0,238,256,181.2,164,27,5,5
+a332_china_eastern_3,a332,Airbus A330-200,China Eastern,Airbus A330-243,0,24,0,236,260,181.2,164,27,5,5
+a332_delta_air_lines,a332,Airbus A330-200,Delta Air Lines,Airbus A330-223,0,34,21,168,223,181.2,164,24,4,5
+a332_discover_airlines,a332,Airbus A330-200,Discover Airlines,Airbus A330-203,0,32,17,195,244,181.2,164,26,5,5
+a332_egyptair,a332,Airbus A330-200,Egyptair,Airbus A330-242,0,24,0,244,268,181.2,164,28,5,6
+a332_fiji_airways,a332,Airbus A330-200,Fiji Airways,Airbus A330-243,0,24,0,249,273,181.2,164,29,5,6
+a332_garuda_indonesia_1,a332,Airbus A330-200,Garuda Indonesia,Airbus A330-243,0,36,0,186,222,181.2,164,23,4,5
+a332_garuda_indonesia_2,a332,Airbus A330-200,Garuda Indonesia,Airbus A330-243,0,18,0,242,260,181.2,164,27,5,5
+a332_gol,a332,Airbus A330-200,GOL,Airbus A330-243 EC-NBN,0,20,0,260,280,181.2,164,29,5,6
+a332_hainan_airlines_1,a332,Airbus A330-200,Hainan Airlines,Airbus A330-243 Aura Lite,0,36,0,186,222,181.2,164,23,4,5
+a332_hainan_airlines_2,a332,Airbus A330-200,Hainan Airlines,Airbus A330-243,0,18,0,242,260,181.2,164,27,5,5
+a332_hawaiian_airlines,a332,Airbus A330-200,Hawaiian Airlines,Airbus A330-243,0,18,0,260,278,181.2,164,29,5,6
+a332_hisky_europe,a332,Airbus A330-200,HiSky Europe,Airbus A330-243,0,24,0,250,274,181.2,164,29,5,6
+a332_iberia,a332,Airbus A330-200,Iberia,Airbus A330-202,0,19,0,269,288,181.2,164,30,5,6
+a332_ita_airways,a332,Airbus A330-200,ITA Airways,Airbus A330-203 EI-EJO,0,20,17,219,256,181.2,164,27,5,5
+a332_jet2,a332,Airbus A330-200,Jet2,Airbus A330-243,0,0,0,327,327,181.2,164,34,6,7
+a332_klm,a332,Airbus A330-200,KLM,Airbus A330-203,0,18,0,250,268,181.2,164,28,5,6
+a332_level_1,a332,Airbus A330-200,Level,Airbus A330-200,0,42,0,269,311,181.2,164,33,6,6
+a332_level_2,a332,Airbus A330-200,Level,Airbus A330-243,0,20,0,255,275,181.2,164,29,5,6
+a332_level_3,a332,Airbus A330-200,Level,Airbus A330-202,0,24,0,271,295,181.2,164,31,6,6
+a332_malaysia_airlines_1,a332,Airbus A330-200,Malaysia Airlines,Airbus A330-223,0,19,0,268,287,181.2,164,30,5,6
+a332_malaysia_airlines_2,a332,Airbus A330-200,Malaysia Airlines,Airbus A330-223,0,19,0,268,287,181.2,164,30,5,6
+a332_middle_east_airlines_1,a332,Airbus A330-200,Middle East Airlines,Airbus A330-200,0,44,0,200,244,181.2,164,26,5,5
+a332_middle_east_airlines_2,a332,Airbus A330-200,Middle East Airlines,Airbus A330-200 OD-MEE,0,44,0,200,244,181.2,164,26,5,5
+a332_nepal_airlines,a332,Airbus A330-200,Nepal Airlines,Airbus A330-200,0,18,0,256,274,181.2,164,29,5,6
+a332_parata_air_1,a332,Airbus A330-200,Parata Air,Airbus A330-243,0,18,0,242,260,181.2,164,27,5,5
+a332_parata_air_2,a332,Airbus A330-200,Parata Air,Airbus A330-243,0,49,0,245,294,181.2,164,31,6,6
+a332_qantas_1,a332,Airbus A330-200,Qantas,Airbus A330-202 2014 cabin iteration,0,26,0,245,271,181.2,164,29,5,6
+a332_qantas_2,a332,Airbus A330-200,Qantas,Airbus A330-202 2018 cabin iteration,0,27,0,228,255,181.2,164,27,5,5
+a332_qantas_3,a332,Airbus A330-200,Qantas,Airbus A330-202 2026 cabin iteration,0,28,0,243,271,181.2,164,29,5,6
+a332_qantas_4,a332,Airbus A330-200,Qantas,Airbus A330-202 2026 cabin iteration,0,27,0,224,251,181.2,164,26,5,5
+a332_qatar_airways_1,a332,Airbus A330-200,Qatar Airways,Airbus A330-202 A7-ACM/T,0,24,0,236,260,181.2,164,27,5,5
+a332_qatar_airways_2,a332,Airbus A330-200,Qatar Airways,Airbus A330-243 A7-ACU to ACX,0,30,0,196,226,181.2,164,24,4,5
+a332_rwandair_1,a332,Airbus A330-200,RwandAir,Airbus A330-200,0,20,21,207,248,181.2,164,26,5,5
+a332_rwandair_2,a332,Airbus A330-200,RwandAir,Airbus A330-243 9XR-WS,0,30,0,196,226,181.2,164,24,4,5
+a332_sichuan_airlines,a332,Airbus A330-200,Sichuan Airlines,Airbus A330-243,0,24,0,250,274,181.2,164,29,5,6
+a332_srilankan_airlines_1,a332,Airbus A330-200,SriLankan Airlines,Airbus A330-243 4R-ALH,0,18,0,252,270,181.2,164,28,5,6
+a332_srilankan_airlines_2,a332,Airbus A330-200,SriLankan Airlines,Airbus A330-243 4R-ALS,0,18,0,251,269,181.2,164,28,5,6
+a332_srilankan_airlines_3,a332,Airbus A330-200,SriLankan Airlines,Airbus A330-243 4R-ALT,0,18,0,242,260,181.2,164,27,5,5
+a332_tap_air_portugal,a332,Airbus A330-200,TAP Air Portugal,Airbus A330-200,0,23,0,244,267,181.2,164,28,5,6
+a332_tianjin_airlines,a332,Airbus A330-200,Tianjin Airlines,Airbus A330-243,0,18,0,242,260,181.2,164,27,5,5
+a332_trinity_airways_1,a332,Airbus A330-200,Trinity Airways,Airbus A330-223,0,18,0,228,246,181.2,164,26,5,5
+a332_trinity_airways_2,a332,Airbus A330-200,Trinity Airways,Airbus A330-223 HL8708,0,18,0,246,264,181.2,164,28,5,5
+a332_tunisair,a332,Airbus A330-200,Tunisair,Airbus A330-243,0,24,0,242,266,181.2,164,28,5,6
+a332_turkish_airlines_1,a332,Airbus A330-200,Turkish Airlines,Airbus A330-203,0,18,0,232,250,181.2,164,26,5,5
+a332_turkish_airlines_2,a332,Airbus A330-200,Turkish Airlines,Airbus A330-223,0,24,0,255,279,181.2,164,29,5,6
+a332_turkish_airlines_3,a332,Airbus A330-200,Turkish Airlines,Airbus A330-243,0,30,0,222,252,181.2,164,27,5,5
+a332_xizang_airlines,a332,Airbus A330-200,Xizang Airlines,Airbus A330-243,12,32,0,235,279,181.2,164,29,5,6
+a333_aer_lingus_1,a333,Airbus A330-300,Aer Lingus,Airbus A330-302,0,30,0,287,317,196.2,178,33,6,7
+a333_aer_lingus_2,a333,Airbus A330-300,Aer Lingus,Airbus A330-302,0,30,0,283,313,196.2,178,33,6,6
+a333_aer_lingus_3,a333,Airbus A330-300,Aer Lingus,Airbus A330-302 EI-EIL,0,30,0,287,317,196.2,178,33,6,7
+a333_aer_lingus_4,a333,Airbus A330-300,Aer Lingus,Airbus A330-302 2027 cabin iteration,0,28,28,238,294,196.2,178,31,6,6
+a333_air_canada_1,a333,Airbus A330-300,Air Canada,Airbus A330-343,0,32,24,241,297,196.2,178,31,6,6
+a333_air_canada_2,a333,Airbus A330-300,Air Canada,Airbus A330-343,0,30,0,255,285,196.2,178,30,5,6
+a333_air_caraibes,a333,Airbus A330-300,Air Caraïbes,Airbus A330-323,12,35,0,307,354,196.2,178,37,7,7
+a333_air_china_1,a333,Airbus A330-300,Air China,Airbus A330-300,0,30,16,255,301,196.2,178,32,6,6
+a333_air_china_2,a333,Airbus A330-300,Air China,Airbus A330-300,0,36,20,255,311,196.2,178,33,6,6
+a333_air_macau,a333,Airbus A330-300,Air Macau,Airbus A330-343,0,30,0,271,301,196.2,178,32,6,6
+a333_air_transat,a333,Airbus A330-300,Air Transat,Airbus A330-343,0,12,0,334,346,196.2,178,36,6,7
+a333_airasia_1,a333,Airbus A330-300,AirAsia,Airbus A330-343,0,12,0,365,377,196.2,178,39,7,8
+a333_airasia_2,a333,Airbus A330-300,AirAsia,Airbus A330-300,0,0,0,367,367,196.2,178,38,7,8
+a333_airasia_3,a333,Airbus A330-300,AirAsia,Airbus A330-343,0,18,0,291,309,196.2,178,32,6,6
+a333_airasia_4,a333,Airbus A330-300,AirAsia,Airbus A330-343,0,30,0,255,285,196.2,178,30,5,6
+a333_asiana_airlines_1,a333,Airbus A330-300,Asiana Airlines,Airbus A330-323,0,30,0,260,290,196.2,178,30,5,6
+a333_asiana_airlines_2,a333,Airbus A330-300,Asiana Airlines,Airbus A330-323,0,30,0,268,298,196.2,178,31,6,6
+a333_batik_air,a333,Airbus A330-300,Batik Air,Airbus A330-343,0,12,0,365,377,196.2,178,39,7,8
+a333_brussels_airlines_1,a333,Airbus A330-300,Brussels Airlines,Airbus A330-343,0,30,21,244,295,196.2,178,31,6,6
+a333_brussels_airlines_2,a333,Airbus A330-300,Brussels Airlines,Airbus A330-343 OO-SFX,0,30,21,244,295,196.2,178,31,6,6
+a333_brussels_airlines_3,a333,Airbus A330-300,Brussels Airlines,Airbus A330-343 OO-SFJ/Q,0,30,28,227,285,196.2,178,30,5,6
+a333_capital_airlines_1,a333,Airbus A330-300,Capital Airlines,Airbus A330-343,0,24,0,279,303,196.2,178,32,6,6
+a333_capital_airlines_2,a333,Airbus A330-300,Capital Airlines,Airbus A330-343,0,18,0,288,306,196.2,178,32,6,6
+a333_cathay_pacific_1,a333,Airbus A330-300,Cathay Pacific,Airbus A330-343 Regional,0,50,0,230,280,196.2,178,29,5,6
+a333_cathay_pacific_2,a333,Airbus A330-300,Cathay Pacific,Airbus A330-343 Regional,0,42,0,265,307,196.2,178,32,6,6
+a333_cathay_pacific_3,a333,Airbus A330-300,Cathay Pacific,Airbus A330-343 Cirrus II,0,39,0,223,262,196.2,178,28,5,5
+a333_cathay_pacific_4,a333,Airbus A330-300,Cathay Pacific,Airbus A330-343 Cirrus II,0,28,0,265,293,196.2,178,31,6,6
+a333_cathay_pacific_5,a333,Airbus A330-300,Cathay Pacific,Airbus A330-343 Cirrus II,0,39,21,191,251,196.2,178,26,5,5
+a333_cathay_pacific_6,a333,Airbus A330-300,Cathay Pacific,Airbus A330-343 Regional,0,24,0,293,317,196.2,178,33,6,7
+a333_china_airlines_1,a333,Airbus A330-300,China Airlines,Airbus A330-302,0,30,0,277,307,196.2,178,32,6,6
+a333_china_airlines_2,a333,Airbus A330-300,China Airlines,Airbus A330-302,0,36,0,277,313,196.2,178,33,6,6
+a333_china_eastern_1,a333,Airbus A330-300,China Eastern,Airbus A330-343,0,32,32,230,294,196.2,178,31,6,6
+a333_china_eastern_2,a333,Airbus A330-300,China Eastern,Airbus A330-343,0,36,0,264,300,196.2,178,32,6,6
+a333_china_southern_1,a333,Airbus A330-300,China Southern,Airbus A330-323 Aura Lite,0,30,0,245,275,196.2,178,29,5,6
+a333_china_southern_2,a333,Airbus A330-300,China Southern,Airbus A330-323 Solstys,0,28,0,258,286,196.2,178,30,5,6
+a333_delta_air_lines,a333,Airbus A330-300,Delta Air Lines,Airbus A330-323,0,34,21,227,282,196.2,178,30,5,6
+a333_discover_airlines_1,a333,Airbus A330-300,Discover Airlines,Airbus A330-343,0,30,28,227,285,196.2,178,30,5,6
+a333_discover_airlines_2,a333,Airbus A330-300,Discover Airlines,Airbus A330-343 D-AFYQ/R,0,27,31,244,302,196.2,178,32,6,6
+a333_discover_airlines_3,a333,Airbus A330-300,Discover Airlines,Airbus A330-343 Ocean Blue,0,30,31,227,288,196.2,178,30,5,6
+a333_egyptair,a333,Airbus A330-300,Egyptair,Airbus A330-343,0,36,0,265,301,196.2,178,32,6,6
+a333_eva_air_1,a333,Airbus A330-300,EVA Air,Airbus A330-302 Diamond,0,30,0,279,309,196.2,178,32,6,6
+a333_eva_air_2,a333,Airbus A330-300,EVA Air,Airbus A330-302,0,30,0,279,309,196.2,178,32,6,6
+a333_fiji_airways,a333,Airbus A330-300,Fiji Airways,Airbus A330-343,0,24,0,289,313,196.2,178,33,6,6
+a333_finnair,a333,Airbus A330-300,Finnair,Airbus A330-302,0,28,21,230,279,196.2,178,29,5,6
+a333_garuda_indonesia_1,a333,Airbus A330-300,Garuda Indonesia,Airbus A330-343 Super Diamond,0,24,0,263,287,196.2,178,30,5,6
+a333_garuda_indonesia_2,a333,Airbus A330-300,Garuda Indonesia,Airbus A330-343 Minipod,0,36,0,215,251,196.2,178,26,5,5
+a333_hainan_airlines_1,a333,Airbus A330-300,Hainan Airlines,Airbus A330-343 Solstys,0,32,0,260,292,196.2,178,31,6,6
+a333_hainan_airlines_2,a333,Airbus A330-300,Hainan Airlines,Airbus A330-343 Super Diamond,0,24,0,279,303,196.2,178,32,6,6
+a333_hong_kong_airlines_1,a333,Airbus A330-300,Hong Kong Airlines,Airbus A330-300 Solstys,0,32,0,260,292,196.2,178,31,6,6
+a333_hong_kong_airlines_2,a333,Airbus A330-300,Hong Kong Airlines,Airbus A330-343 Super Diamond,0,24,0,279,303,196.2,178,32,6,6
+a333_iberia,a333,Airbus A330-300,Iberia,Airbus A330-302,0,29,21,242,292,196.2,178,31,6,6
+a333_klm,a333,Airbus A330-300,KLM,Airbus A330-303,0,30,0,262,292,196.2,178,31,6,6
+a333_korean_air_1,a333,Airbus A330-300,Korean Air,Airbus A330-323 Apex,0,24,0,248,272,196.2,178,29,5,6
+a333_korean_air_2,a333,Airbus A330-300,Korean Air,Airbus A330-323,0,24,0,252,276,196.2,178,29,5,6
+a333_korean_air_3,a333,Airbus A330-300,Korean Air,Airbus A330-323,0,24,0,260,284,196.2,178,30,5,6
+a333_lucky_air,a333,Airbus A330-300,Lucky Air,Airbus A330-343,0,24,0,279,303,196.2,178,32,6,6
+a333_lufthansa,a333,Airbus A330-300,Lufthansa,Airbus A330-343,0,42,28,185,255,196.2,178,27,5,5
+a333_malaysia_airlines,a333,Airbus A330-300,Malaysia Airlines,Airbus A330-323,0,27,0,263,290,196.2,178,30,5,6
+a333_philippine_airlines_1,a333,Airbus A330-300,Philippine Airlines,Airbus A330-343,0,18,24,267,309,196.2,178,32,6,6
+a333_philippine_airlines_2,a333,Airbus A330-300,Philippine Airlines,Airbus A330-343,0,18,0,345,363,196.2,178,38,7,8
+a333_qantas,a333,Airbus A330-300,Qantas,Airbus A330-303,0,28,0,273,301,196.2,178,32,6,6
+a333_qatar_airways_1,a333,Airbus A330-300,Qatar Airways,Airbus A330-302 Diamond,0,30,0,275,305,196.2,178,32,6,6
+a333_qatar_airways_2,a333,Airbus A330-300,Qatar Airways,Airbus A330-343 Apex,0,24,0,265,289,196.2,178,30,5,6
+a333_rwandair,a333,Airbus A330-300,RwandAir,Airbus A330-342,0,30,21,223,274,196.2,178,29,5,6
+a333_sas_1,a333,Airbus A330-300,SAS,Airbus A330-343,0,32,56,174,262,196.2,178,28,5,5
+a333_sas_2,a333,Airbus A330-300,SAS,Airbus A330-343,0,32,56,182,270,196.2,178,28,5,6
+a333_saudia_1,a333,Airbus A330-300,Saudia,Airbus A330-343,0,36,0,262,298,196.2,178,31,6,6
+a333_saudia_2,a333,Airbus A330-300,Saudia,Airbus A330-343,0,36,0,252,288,196.2,178,30,5,6
+a333_saudia_3,a333,Airbus A330-300,Saudia,Airbus A330-343,0,30,0,300,330,196.2,178,35,6,7
+a333_shenzhen_airlines,a333,Airbus A330-300,Shenzhen Airlines,Airbus A330-343,0,18,24,267,309,196.2,178,32,6,6
+a333_sichuan_airlines_1,a333,Airbus A330-300,Sichuan Airlines,Airbus A330-343,0,36,0,265,301,196.2,178,32,6,6
+a333_sichuan_airlines_2,a333,Airbus A330-300,Sichuan Airlines,Airbus A330-343,0,28,0,258,286,196.2,178,30,5,6
+a333_sichuan_airlines_3,a333,Airbus A330-300,Sichuan Airlines,Airbus A330-343,0,24,0,281,305,196.2,178,32,6,6
+a333_south_african_airways,a333,Airbus A330-300,South African Airways,Airbus A330-343,0,46,0,203,249,196.2,178,26,5,5
+a333_srilankan_airlines,a333,Airbus A330-300,SriLankan Airlines,Airbus A330-343,0,28,0,269,297,196.2,178,31,6,6
+a333_swiss_1,a333,Airbus A330-300,Swiss,Airbus A330-343,8,45,0,183,236,196.2,178,25,5,5
+a333_swiss_2,a333,Airbus A330-300,Swiss,Airbus A330-343 Swiss Senses,4,43,28,151,226,196.2,178,24,4,5
+a333_thai_airways_1,a333,Airbus A330-300,Thai Airways,Airbus A330-343 HS-TEV/W/X,0,79,0,185,264,196.2,178,28,5,5
+a333_thai_airways_2,a333,Airbus A330-300,Thai Airways,Airbus A330-343 HS-TEN/O/P,0,31,0,263,294,196.2,178,31,6,6
+a333_trinity_airways,a333,Airbus A330-300,Trinity Airways,Airbus A330-343,0,12,0,335,347,196.2,178,36,6,7
+a333_turkish_airlines_1,a333,Airbus A330-300,Turkish Airlines,Airbus A330-303,0,28,0,261,289,196.2,178,30,5,6
+a333_turkish_airlines_2,a333,Airbus A330-300,Turkish Airlines,Airbus A330-343,0,40,0,265,305,196.2,178,32,6,6
+a333_vietjet_air,a333,Airbus A330-300,VietJet Air,Airbus A330-343,0,12,0,365,377,196.2,178,39,7,8
+a333_virgin_atlantic,a333,Airbus A330-300,Virgin Atlantic,Airbus A330-300,0,31,48,185,264,196.2,178,28,5,5
+a343_edelweiss_1,a343,Airbus A340-300,Edelweiss,Airbus A340-313,0,27,0,287,314,197.3,178,33,6,6
+a343_edelweiss_2,a343,Airbus A340-300,Edelweiss,Airbus A340-313 HB-JMC,0,29,0,271,300,197.3,178,32,6,6
+a343_lufthansa,a343,Airbus A340-300,Lufthansa,Airbus A340-313,0,30,28,221,279,197.3,178,29,5,6
+a343_south_african_airways,a343,Airbus A340-300,South African Airways,Airbus A340-313,0,38,0,216,254,197.3,178,27,5,5
+a343_swiss,a343,Airbus A340-300,Swiss,Airbus A340-313,8,42,21,144,215,197.3,178,23,4,4
+a359_air_caraibes,a359,Airbus A350-900,Air Caraïbes,Airbus A350-941,0,18,45,326,389,214.2,182,41,7,8
+a359_air_china_1,a359,Airbus A350-900,Air China,Airbus A350-900 CL6720,0,32,24,256,312,214.2,182,33,6,6
+a359_air_china_2,a359,Airbus A350-900,Air China,Airbus A350-900 Super Diamond,0,32,24,256,312,214.2,182,33,6,6
+a359_air_france_1,a359,Airbus A350-900,Air France,Airbus A350-941 2019 cabin iteration,0,34,24,266,324,214.2,182,34,6,7
+a359_air_france_2,a359,Airbus A350-900,Air France,Airbus A350-941 2023 cabin iteration,0,48,32,212,292,214.2,182,31,6,6
+a359_air_france_3,a359,Airbus A350-900,Air France,Airbus A350-900 2026 cabin iteration,0,48,32,210,290,214.2,182,30,5,6
+a359_air_india,a359,Airbus A350-900,Air India,Airbus A350-941 Horizon,0,28,24,264,316,214.2,182,33,6,7
+a359_air_mauritius,a359,Airbus A350-900,Air Mauritius,Airbus A350-941,0,28,0,298,326,214.2,182,34,6,7
+a359_asiana_airlines,a359,Airbus A350-900,Asiana Airlines,Airbus A350-900,0,28,0,283,311,214.2,182,33,6,6
+a359_cathay_pacific,a359,Airbus A350-900,Cathay Pacific,Airbus A350-941,0,38,28,214,280,214.2,182,29,5,6
+a359_china_airlines_1,a359,Airbus A350-900,China Airlines,Airbus A350-900,0,32,31,243,306,214.2,182,32,6,6
+a359_china_airlines_2,a359,Airbus A350-900,China Airlines,Airbus A350-941 B-18919,0,40,32,228,300,214.2,182,32,6,6
+a359_china_airlines_3,a359,Airbus A350-900,China Airlines,Airbus A350-941 B-18920,0,28,0,303,331,214.2,182,35,6,7
+a359_china_eastern,a359,Airbus A350-900,China Eastern,Airbus A350-941,0,40,32,216,288,214.2,182,30,5,6
+a359_china_southern_1,a359,Airbus A350-900,China Southern,Airbus A350-941,0,28,24,262,314,214.2,182,33,6,6
+a359_china_southern_2,a359,Airbus A350-900,China Southern,Airbus A350-941,0,28,0,307,335,214.2,182,35,6,7
+a359_delta_air_lines_1,a359,Airbus A350-900,Delta Air Lines,Airbus A350-941,0,32,48,226,306,214.2,182,32,6,6
+a359_delta_air_lines_2,a359,Airbus A350-900,Delta Air Lines,Airbus A350-941,0,40,40,195,275,214.2,182,29,5,6
+a359_edelweiss_1,a359,Airbus A350-900,Edelweiss,Airbus A350-941,0,30,0,309,339,214.2,182,36,6,7
+a359_edelweiss_2,a359,Airbus A350-900,Edelweiss,Airbus A350-941 2026 cabin iteration,0,32,28,259,319,214.2,182,33,6,7
+a359_egyptair,a359,Airbus A350-900,Egyptair,Airbus A350-941,0,30,0,310,340,214.2,182,36,6,7
+a359_emirates_1,a359,Airbus A350-900,Emirates,Airbus A350-941,0,32,21,259,312,214.2,182,33,6,6
+a359_emirates_2,a359,Airbus A350-900,Emirates,Airbus A350-941 Ultra long range,0,32,28,238,298,214.2,182,31,6,6
+a359_ethiopian_1,a359,Airbus A350-900,Ethiopian,Airbus A350-941 Diamond Parallel,0,30,0,313,343,214.2,182,36,6,7
+a359_ethiopian_2,a359,Airbus A350-900,Ethiopian,Airbus A350-941 Optima,0,30,0,313,343,214.2,182,36,6,7
+a359_ethiopian_3,a359,Airbus A350-900,Ethiopian,Airbus A350-941 ET-BCD/E,0,30,0,307,337,214.2,182,35,6,7
+a359_fiji_airways,a359,Airbus A350-900,Fiji Airways,Airbus A350-941,0,33,0,301,334,214.2,182,35,6,7
+a359_finnair_1,a359,Airbus A350-900,Finnair,Airbus A350-941,0,43,24,211,278,214.2,182,29,5,6
+a359_finnair_2,a359,Airbus A350-900,Finnair,Airbus A350-941,0,30,26,265,321,214.2,182,34,6,7
+a359_french_bee,a359,Airbus A350-900,French Bee,Airbus A350-941,0,35,0,376,411,214.2,182,43,8,9
+a359_iberia_1,a359,Airbus A350-900,Iberia,Airbus A350-941,0,31,24,293,348,214.2,182,36,6,7
+a359_iberia_2,a359,Airbus A350-900,Iberia,Airbus A350-941 Next Cabin,0,31,28,293,352,214.2,182,37,7,7
+a359_iberia_3,a359,Airbus A350-900,Iberia,Airbus A350-941 EC-OAV/X,0,33,0,301,334,214.2,182,35,6,7
+a359_ita_airways,a359,Airbus A350-900,ITA Airways,Airbus A350-941,0,33,24,262,319,214.2,182,33,6,7
+a359_japan_airlines_1,a359,Airbus A350-900,Japan Airlines,Airbus A350-941,12,94,0,263,369,214.2,182,39,7,8
+a359_japan_airlines_2,a359,Airbus A350-900,Japan Airlines,Airbus A350-941,12,56,0,323,391,214.2,182,41,7,8
+a359_klm,a359,Airbus A350-900,KLM,Airbus A350-941,0,34,26,271,331,214.2,182,35,6,7
+a359_korean_air,a359,Airbus A350-900,Korean Air,Airbus A350-941,0,28,0,283,311,214.2,182,33,6,6
+a359_lufthansa_1,a359,Airbus A350-900,Lufthansa,Airbus A350-941,0,48,21,224,293,214.2,182,31,6,6
+a359_lufthansa_2,a359,Airbus A350-900,Lufthansa,Airbus A350-941,0,30,26,262,318,214.2,182,33,6,7
+a359_lufthansa_3,a359,Airbus A350-900,Lufthansa,Airbus A350-941 Allegris,4,38,24,201,267,214.2,182,28,5,6
+a359_malaysia_airlines_1,a359,Airbus A350-900,Malaysia Airlines,Airbus A350-941,4,35,0,247,286,214.2,182,30,5,6
+a359_malaysia_airlines_2,a359,Airbus A350-900,Malaysia Airlines,Airbus A350-941,0,40,32,228,300,214.2,182,32,6,6
+a359_philippine_airlines,a359,Airbus A350-900,Philippine Airlines,Airbus A350-900,0,30,24,241,295,214.2,182,31,6,6
+a359_qatar_airways_1,a359,Airbus A350-900,Qatar Airways,Airbus A350-941 Super Diamond,0,36,0,247,283,214.2,182,30,5,6
+a359_qatar_airways_2,a359,Airbus A350-900,Qatar Airways,Airbus A350-941 Qsuites,0,36,0,247,283,214.2,182,30,5,6
+a359_sas,a359,Airbus A350-900,SAS,Airbus A350-941,0,40,32,228,300,214.2,182,32,6,6
+a359_shenzhen_airlines,a359,Airbus A350-900,Shenzhen Airlines,Airbus A350-941,0,32,24,256,312,214.2,182,33,6,6
+a359_sichuan_airlines_1,a359,Airbus A350-900,Sichuan Airlines,Airbus A350-941,0,28,0,303,331,214.2,182,35,6,7
+a359_sichuan_airlines_2,a359,Airbus A350-900,Sichuan Airlines,Airbus A350-941,0,30,0,307,337,214.2,182,35,6,7
+a359_singapore_airlines_1,a359,Airbus A350-900,Singapore Airlines,Airbus A350-900 Medium haul,0,40,0,263,303,214.2,182,32,6,6
+a359_singapore_airlines_2,a359,Airbus A350-900,Singapore Airlines,Airbus A350-941 Long haul,0,42,24,187,253,214.2,182,27,5,5
+a359_singapore_airlines_3,a359,Airbus A350-900,Singapore Airlines,Airbus A350-941 Ultra long range,0,67,0,94,161,214.2,182,17,3,3
+a359_starlux_airlines,a359,Airbus A350-900,Starlux Airlines,Airbus A350-941,4,26,36,240,306,214.2,182,32,6,6
+a359_swiss,a359,Airbus A350-900,Swiss,Airbus A350-941 Swiss Senses,4,45,38,156,243,214.2,182,26,5,5
+a359_thai_airways_1,a359,Airbus A350-900,Thai Airways,Airbus A350-941 Solstys,0,32,0,289,321,214.2,182,34,6,7
+a359_thai_airways_2,a359,Airbus A350-900,Thai Airways,Airbus A350-941 Super Diamond,0,33,0,301,334,214.2,182,35,6,7
+a359_thai_airways_3,a359,Airbus A350-900,Thai Airways,Airbus A350-941 Jamco Journey,0,30,0,309,339,214.2,182,36,6,7
+a359_thai_airways_4,a359,Airbus A350-900,Thai Airways,Airbus A350-941 Solstys,0,33,0,301,334,214.2,182,35,6,7
+a359_turkish_airlines_1,a359,Airbus A350-900,Turkish Airlines,Airbus A350-941,0,32,0,297,329,214.2,182,35,6,7
+a359_turkish_airlines_2,a359,Airbus A350-900,Turkish Airlines,Airbus A350-941,0,28,0,288,316,214.2,182,33,6,7
+a359_turkish_airlines_3,a359,Airbus A350-900,Turkish Airlines,Airbus A350-941 TC-LHH onwards,0,32,0,308,340,214.2,182,36,6,7
+a359_vietnam_airlines_1,a359,Airbus A350-900,Vietnam Airlines,Airbus A350-941 Solstys,0,29,45,231,305,214.2,182,32,6,6
+a359_vietnam_airlines_2,a359,Airbus A350-900,Vietnam Airlines,Airbus A350-941 Cirrus III,0,29,36,240,305,214.2,182,32,6,6
+a388_ana,a388,Airbus A380-800,ANA,Airbus A380-800,8,56,73,383,520,411.5,358,54,9,11
+a388_asiana_airlines,a388,Airbus A380-800,Asiana Airlines,Airbus A380-841,12,66,0,417,495,411.5,358,52,9,10
+a388_british_airways,a388,Airbus A380-800,British Airways,Airbus A380-841 2013 cabin iteration,14,97,55,303,469,411.5,358,49,9,10
+a388_emirates_1,a388,Airbus A380-800,Emirates,"Airbus A380-861 Ultra long range, 4-class",14,76,56,338,484,411.5,358,51,9,10
+a388_emirates_2,a388,Airbus A380-800,Emirates,Airbus A380-861 4-class,14,76,56,341,487,411.5,358,51,9,10
+a388_emirates_3,a388,Airbus A380-800,Emirates,"Airbus A380-861 Ultra long range, 3-class",14,76,0,399,489,411.5,358,51,9,10
+a388_emirates_4,a388,Airbus A380-800,Emirates,"Airbus A380-861 Ultra long range, 3-class",14,76,0,401,491,411.5,358,51,9,10
+a388_emirates_5,a388,Airbus A380-800,Emirates,Airbus A380-861 3-class,14,76,0,427,517,411.5,358,54,9,11
+a388_emirates_6,a388,Airbus A380-800,Emirates,Airbus A380-861 3-class,14,76,0,429,519,411.5,358,54,9,11
+a388_emirates_7,a388,Airbus A380-800,Emirates,Airbus A380-861 Two class,0,58,0,557,615,411.5,358,64,11,13
+a388_emirates_8,a388,Airbus A380-800,Emirates,Airbus A380-800 4-class,14,76,56,322,468,411.5,358,49,9,10
+a388_emirates_9,a388,Airbus A380-800,Emirates,Airbus A380-861,0,76,56,437,569,411.5,358,59,10,12
+a388_etihad_airways_1,a388,Airbus A380-800,Etihad Airways,Airbus A380-861 2015 cabin iteration,11,70,0,405,486,411.5,358,51,9,10
+a388_etihad_airways_2,a388,Airbus A380-800,Etihad Airways,Airbus A380-861 2026 cabin iteration,11,70,0,415,496,411.5,358,52,9,10
+a388_korean_air,a388,Airbus A380-800,Korean Air,Airbus A380-861 Kosmo Suites,12,94,0,301,407,411.5,358,43,8,8
+a388_lufthansa_1,a388,Airbus A380-800,Lufthansa,Airbus A380-841 2014 cabin iteration,8,78,52,371,509,411.5,358,53,9,11
+a388_lufthansa_2,a388,Airbus A380-800,Lufthansa,Airbus A380-841 2026 cabin iteration,8,68,52,371,499,411.5,358,52,9,10
+a388_qantas,a388,Airbus A380-800,Qantas,Airbus A380-842,14,70,60,341,485,411.5,358,51,9,10
+a388_qatar_airways,a388,Airbus A380-800,Qatar Airways,Airbus A380-861 Super Diamond,8,48,0,461,517,411.5,358,54,9,11
+a388_singapore_airlines_1,a388,Airbus A380-800,Singapore Airlines,Airbus A380-841 9V-SKU/V/W/Y/Z,6,78,44,342,470,411.5,358,49,9,10
+a388_singapore_airlines_2,a388,Airbus A380-800,Singapore Airlines,Airbus A380-841 9V-SKM/N/P/Q/R/S/T,6,78,44,343,471,411.5,358,49,9,10
+b734_air_north,b734,Boeing 737-400,Air North,Boeing 737-48E,0,0,0,156,156,73.2,99,10,2,3
+b734_canadian_north_1,b734,Boeing 737-400,Canadian North,Boeing 737-436,0,0,0,156,156,73.2,99,10,2,3
+b734_canadian_north_2,b734,Boeing 737-400,Canadian North,Boeing 737-400 Combi,0,0,0,78,78,73.2,99,5,1,2
+b737_aerolineas_argentinas,b737,Boeing 737-700,Aerolíneas Argentinas,Boeing 737-700,0,8,0,120,128,67.6,91,8,2,3
+b737_air_algerie,b737,Boeing 737-700,Air Algérie,Boeing 737-7D6,0,16,0,96,112,67.6,91,7,2,2
+b737_air_china,b737,Boeing 737-700,Air China,Boeing 737-79L,0,8,0,120,128,67.6,91,8,2,3
+b737_air_do,b737,Boeing 737-700,Air Do,Boeing 737-700,0,0,0,144,144,67.6,91,9,2,3
+b737_alaska_airlines,b737,Boeing 737-700,Alaska Airlines,Boeing 737-790,0,12,0,112,124,67.6,91,8,2,3
+b737_boliviana_de_aviacion,b737,Boeing 737-700,Boliviana de Aviación,Boeing 737-7Q8,0,0,0,138,138,67.6,91,9,2,3
+b737_canadian_north,b737,Boeing 737-700,Canadian North,Boeing 737-700,0,0,0,138,138,67.6,91,9,2,3
+b737_china_eastern,b737,Boeing 737-700,China Eastern,Boeing 737-7P9,0,8,0,126,134,67.6,91,8,2,3
+b737_china_southern,b737,Boeing 737-700,China Southern,Boeing 737-71B,0,4,0,124,128,67.6,91,8,2,3
+b737_copa_airlines,b737,Boeing 737-700,Copa Airlines,Boeing 737-7V3,0,12,0,112,124,67.6,91,8,2,3
+b737_ethiopian,b737,Boeing 737-700,Ethiopian,Boeing 737-760,0,16,0,102,118,67.6,91,7,2,2
+b737_gol,b737,Boeing 737-700,GOL,Boeing 737-700,0,30,0,108,138,67.6,91,9,2,3
+b737_klm,b737,Boeing 737-700,KLM,Boeing 737-700,0,0,0,142,142,67.6,91,9,2,3
+b737_kunming_airlines,b737,Boeing 737-700,Kunming Airlines,Boeing 737-7LY,0,0,0,144,144,67.6,91,9,2,3
+b737_lucky_air_1,b737,Boeing 737-700,Lucky Air,Boeing 737-74P,0,0,0,145,145,67.6,91,9,2,3
+b737_lucky_air_2,b737,Boeing 737-700,Lucky Air,Boeing 737-74P,0,8,0,120,128,67.6,91,8,2,3
+b737_lucky_air_3,b737,Boeing 737-700,Lucky Air,Boeing 737-74P,0,0,0,138,138,67.6,91,9,2,3
+b737_luxair,b737,Boeing 737-700,Luxair,Boeing 737-700,0,0,0,141,141,67.6,91,9,2,3
+b737_shanghai_airlines,b737,Boeing 737-700,Shanghai Airlines,Boeing 737-76D,0,8,0,120,128,67.6,91,8,2,3
+b737_southwest,b737,Boeing 737-700,Southwest,Boeing 737-7H4 2026 cabin iteration,0,0,0,143,143,67.6,91,9,2,3
+b737_spicejet,b737,Boeing 737-700,SpiceJet,Boeing 737-7GL,0,0,0,149,149,67.6,91,9,2,3
+b737_taag_angola_airlines,b737,Boeing 737-700,TAAG Angola Airlines,Boeing 737-7M2,0,12,0,108,120,67.6,91,7,2,2
+b737_tarom,b737,Boeing 737-700,TAROM,Boeing 737-78J,0,14,0,102,116,67.6,91,7,2,2
+b737_united_airlines,b737,Boeing 737-700,United Airlines,Boeing 737-724 36 Economy Plus seats,0,12,0,114,126,67.6,91,8,2,3
+b737_virgin_australia,b737,Boeing 737-700,Virgin Australia,Boeing 737-7K2,0,8,0,126,134,67.6,91,8,2,3
+b737_westjet,b737,Boeing 737-700,WestJet,Boeing 737-700,0,12,0,120,132,67.6,91,8,2,3
+b737_xiamenair,b737,Boeing 737-700,XiamenAir,Boeing 737-75C,0,8,0,118,126,67.6,91,8,2,3
+b738_aeroitalia,b738,Boeing 737-800,Aeroitalia,Boeing 737-800,0,0,0,189,189,79.4,107,12,2,4
+b738_aerolineas_argentinas,b738,Boeing 737-800,Aerolíneas Argentinas,Boeing 737-800,0,8,0,162,170,79.4,107,10,2,4
+b738_aeromexico_1,b738,Boeing 737-800,Aeroméxico,Boeing 737-852,0,16,0,144,160,79.4,107,10,2,3
+b738_aeromexico_2,b738,Boeing 737-800,Aeroméxico,Boeing 737-852,0,0,0,180,180,79.4,107,11,2,4
+b738_air_algerie,b738,Boeing 737-800,Air Algérie,Boeing 737-8D6,0,16,0,132,148,79.4,107,9,2,3
+b738_air_changan_1,b738,Boeing 737-800,Air Changan,Boeing 737-800,0,0,0,189,189,79.4,107,12,2,4
+b738_air_changan_2,b738,Boeing 737-800,Air Changan,Boeing 737-800,0,0,0,186,186,79.4,107,11,2,4
+b738_air_china_1,b738,Boeing 737-800,Air China,Boeing 737-89L,0,12,0,147,159,79.4,107,10,2,3
+b738_air_china_2,b738,Boeing 737-800,Air China,Boeing 737-89L,0,8,0,159,167,79.4,107,10,2,3
+b738_air_china_3,b738,Boeing 737-800,Air China,Boeing 737-89L,0,8,0,168,176,79.4,107,11,2,4
+b738_air_china_4,b738,Boeing 737-800,Air China,Boeing 737-89L,0,8,0,159,167,79.4,107,10,2,3
+b738_air_china_5,b738,Boeing 737-800,Air China,Boeing 737-89L,0,12,0,147,159,79.4,107,10,2,3
+b738_air_europa_1,b738,Boeing 737-800,Air Europa,Boeing 737-800,0,0,0,186,186,79.4,107,11,2,4
+b738_air_europa_2,b738,Boeing 737-800,Air Europa,Boeing 737-800 Air Europa Express,0,0,0,189,189,79.4,107,12,2,4
+b738_air_india_express_1,b738,Boeing 737-800,Air India Express,Boeing 737-86N,0,0,0,189,189,79.4,107,12,2,4
+b738_air_india_express_2,b738,Boeing 737-800,Air India Express,Boeing 737-8HG,0,0,0,186,186,79.4,107,11,2,4
+b738_air_north,b738,Boeing 737-800,Air North,Boeing 737-8AL,0,0,0,174,174,79.4,107,11,2,4
+b738_ajet_1,b738,Boeing 737-800,AJet,Boeing 737-800,0,0,0,189,189,79.4,107,12,2,4
+b738_ajet_2,b738,Boeing 737-800,AJet,Boeing 737-800,0,0,0,186,186,79.4,107,11,2,4
+b738_alaska_airlines_1,b738,Boeing 737-800,Alaska Airlines,Boeing 737-890,0,12,0,147,159,79.4,107,10,2,3
+b738_alaska_airlines_2,b738,Boeing 737-800,Alaska Airlines,Boeing 737-890,0,16,0,145,161,79.4,107,10,2,3
+b738_american_airlines,b738,Boeing 737-800,American Airlines,Boeing 737-823 Kodiak,0,16,0,156,172,79.4,107,11,2,4
+b738_ana,b738,Boeing 737-800,ANA,Boeing 737-881,0,8,0,158,166,79.4,107,10,2,3
+b738_batik_air_1,b738,Boeing 737-800,Batik Air,Boeing 737-8U3,0,12,0,150,162,79.4,107,10,2,3
+b738_batik_air_2,b738,Boeing 737-800,Batik Air,Boeing 737-8U3,0,12,0,150,162,79.4,107,10,2,3
+b738_biman_bangladesh_airlines,b738,Boeing 737-800,Biman Bangladesh Airlines,Boeing 737-8E9,0,12,0,150,162,79.4,107,10,2,3
+b738_boliviana_de_aviacion,b738,Boeing 737-800,Boliviana de Aviación,Boeing 737-8Q8,0,0,0,168,168,79.4,107,10,2,3
+b738_china_airlines_1,b738,Boeing 737-800,China Airlines,Boeing 737-8Q8 B-18651/2,0,8,0,150,158,79.4,107,10,2,3
+b738_china_airlines_2,b738,Boeing 737-800,China Airlines,Boeing 737-8AL,0,8,0,153,161,79.4,107,10,2,3
+b738_china_eastern_1,b738,Boeing 737-800,China Eastern,Boeing 737-89P,0,8,0,162,170,79.4,107,10,2,4
+b738_china_eastern_2,b738,Boeing 737-800,China Eastern,Boeing 737-89P,0,8,0,150,158,79.4,107,10,2,3
+b738_china_eastern_3,b738,Boeing 737-800,China Eastern,Boeing 737-89P,0,8,0,168,176,79.4,107,11,2,4
+b738_china_eastern_4,b738,Boeing 737-800,China Eastern,Boeing 737-89P,0,20,0,138,158,79.4,107,10,2,3
+b738_china_southern_1,b738,Boeing 737-800,China Southern,Boeing 737-81B,0,8,0,153,161,79.4,107,10,2,3
+b738_china_southern_2,b738,Boeing 737-800,China Southern,Boeing 737-81B,0,4,0,174,178,79.4,107,11,2,4
+b738_china_southern_3,b738,Boeing 737-800,China Southern,Boeing 737-81B,0,4,0,168,172,79.4,107,11,2,4
+b738_china_southern_4,b738,Boeing 737-800,China Southern,Boeing 737-81B,0,4,0,165,169,79.4,107,10,2,3
+b738_china_southern_5,b738,Boeing 737-800,China Southern,Boeing 737-81B,0,0,0,186,186,79.4,107,11,2,4
+b738_copa_airlines_1,b738,Boeing 737-800,Copa Airlines,Boeing 737-8V3,0,16,0,144,160,79.4,107,10,2,3
+b738_copa_airlines_2,b738,Boeing 737-800,Copa Airlines,Boeing 737-8V3,0,16,0,150,166,79.4,107,10,2,3
+b738_copa_airlines_3,b738,Boeing 737-800,Copa Airlines,Boeing 737-8V3,0,16,0,144,160,79.4,107,10,2,3
+b738_delta_air_lines,b738,Boeing 737-800,Delta Air Lines,Boeing 737-832,0,16,0,144,160,79.4,107,10,2,3
+b738_donghai_airlines_1,b738,Boeing 737-800,Donghai Airlines,Boeing 737-83Z,0,8,0,162,170,79.4,107,10,2,4
+b738_donghai_airlines_2,b738,Boeing 737-800,Donghai Airlines,Boeing 737-83Z,0,0,0,186,186,79.4,107,11,2,4
+b738_egyptair_1,b738,Boeing 737-800,Egyptair,Boeing 737-866,0,24,0,120,144,79.4,107,9,2,3
+b738_egyptair_2,b738,Boeing 737-800,Egyptair,Boeing 737-866,0,16,0,138,154,79.4,107,9,2,3
+b738_el_al,b738,Boeing 737-800,El Al,Boeing 737-800,0,16,0,150,166,79.4,107,10,2,3
+b738_ethiopian,b738,Boeing 737-800,Ethiopian,Boeing 737-860,0,16,0,138,154,79.4,107,9,2,3
+b738_fiji_airways,b738,Boeing 737-800,Fiji Airways,Boeing 737-808,0,8,0,162,170,79.4,107,10,2,4
+b738_flair_airlines,b738,Boeing 737-800,Flair Airlines,Boeing 737-800,0,0,0,189,189,79.4,107,12,2,4
+b738_flydubai,b738,Boeing 737-800,flydubai,Boeing 737-8KN,0,10,0,156,166,79.4,107,10,2,3
+b738_flysafair,b738,Boeing 737-800,FlySafair,Boeing 737-800,0,0,0,189,189,79.4,107,12,2,4
+b738_fuzhou_airlines_1,b738,Boeing 737-800,Fuzhou Airlines,Boeing 737-86J,0,0,0,186,186,79.4,107,11,2,4
+b738_fuzhou_airlines_2,b738,Boeing 737-800,Fuzhou Airlines,Boeing 737-800,0,0,0,189,189,79.4,107,12,2,4
+b738_fuzhou_airlines_3,b738,Boeing 737-800,Fuzhou Airlines,Boeing 737-84P,0,8,0,156,164,79.4,107,10,2,3
+b738_garuda_indonesia_1,b738,Boeing 737-800,Garuda Indonesia,Boeing 737-8U3,0,12,0,150,162,79.4,107,10,2,3
+b738_garuda_indonesia_2,b738,Boeing 737-800,Garuda Indonesia,Boeing 737-8U3,0,8,0,162,170,79.4,107,10,2,4
+b738_gol,b738,Boeing 737-800,GOL,Boeing 737-800,0,30,0,156,186,79.4,107,11,2,4
+b738_grand_china_air,b738,Boeing 737-800,Grand China Air,Boeing 737-84P,0,8,0,156,164,79.4,107,10,2,3
+b738_hainan_airlines,b738,Boeing 737-800,Hainan Airlines,Boeing 737-800,0,8,0,162,170,79.4,107,10,2,4
+b738_hebei_airlines_1,b738,Boeing 737-800,Hebei Airlines,Boeing 737-85C,0,0,0,184,184,79.4,107,11,2,4
+b738_hebei_airlines_2,b738,Boeing 737-800,Hebei Airlines,Boeing 737-85C,0,8,0,162,170,79.4,107,10,2,4
+b738_japan_airlines_1,b738,Boeing 737-800,Japan Airlines,Boeing 737-846 Domestic,0,20,0,145,165,79.4,107,10,2,3
+b738_japan_airlines_2,b738,Boeing 737-800,Japan Airlines,Boeing 737-846 Domestic,0,20,0,145,165,79.4,107,10,2,3
+b738_japan_airlines_3,b738,Boeing 737-800,Japan Airlines,Boeing 737-846 International,0,12,0,132,144,79.4,107,9,2,3
+b738_jeju_air_1,b738,Boeing 737-800,Jeju Air,Boeing 737-800,0,0,0,189,189,79.4,107,12,2,4
+b738_jeju_air_2,b738,Boeing 737-800,Jeju Air,Boeing 737-800,0,12,0,162,174,79.4,107,11,2,4
+b738_jet2,b738,Boeing 737-800,Jet2,Boeing 737-800,0,0,0,189,189,79.4,107,12,2,4
+b738_jin_air,b738,Boeing 737-800,Jin Air,Boeing 737-800,0,0,0,189,189,79.4,107,12,2,4
+b738_kenya_airways,b738,Boeing 737-800,Kenya Airways,Boeing 737-800,0,16,0,129,145,79.4,107,9,2,3
+b738_klm,b738,Boeing 737-800,KLM,Boeing 737-800,0,0,0,186,186,79.4,107,11,2,4
+b738_korean_air,b738,Boeing 737-800,Korean Air,Boeing 737-8BK,0,12,0,126,138,79.4,107,9,2,3
+b738_kunming_airlines_1,b738,Boeing 737-800,Kunming Airlines,Boeing 737-8LY,0,8,0,168,176,79.4,107,11,2,4
+b738_kunming_airlines_2,b738,Boeing 737-800,Kunming Airlines,Boeing 737-8LY,0,0,0,186,186,79.4,107,11,2,4
+b738_lion_air,b738,Boeing 737-800,Lion Air,Boeing 737-8GP,0,0,0,189,189,79.4,107,12,2,4
+b738_lot_polish_airlines,b738,Boeing 737-800,LOT Polish Airlines,Boeing 737-86N/89P,0,0,0,186,186,79.4,107,11,2,4
+b738_lucky_air_1,b738,Boeing 737-800,Lucky Air,Boeing 737-800,0,0,0,186,186,79.4,107,11,2,4
+b738_lucky_air_2,b738,Boeing 737-800,Lucky Air,Boeing 737-800,0,0,0,189,189,79.4,107,12,2,4
+b738_luxair,b738,Boeing 737-800,Luxair,Boeing 737-800,0,0,0,186,186,79.4,107,11,2,4
+b738_malaysia_airlines,b738,Boeing 737-800,Malaysia Airlines,Boeing 737-8H6,0,12,0,162,174,79.4,107,11,2,4
+b738_mongolian_airlines_1,b738,Boeing 737-800,Mongolian Airlines,Boeing 737-8CX EI-CXV,0,12,0,162,174,79.4,107,11,2,4
+b738_mongolian_airlines_2,b738,Boeing 737-800,Mongolian Airlines,Boeing 737-8SH JU-1015,0,12,0,150,162,79.4,107,10,2,3
+b738_mongolian_airlines_3,b738,Boeing 737-800,Mongolian Airlines,Boeing 737-800 JU-1088,0,12,0,156,168,79.4,107,10,2,3
+b738_neos,b738,Boeing 737-800,Neos,Boeing 737-86N,0,0,0,186,186,79.4,107,11,2,4
+b738_norwegian_air_shuttle_1,b738,Boeing 737-800,Norwegian Air Shuttle,Boeing 737-8JP,0,0,0,186,186,79.4,107,11,2,4
+b738_norwegian_air_shuttle_2,b738,Boeing 737-800,Norwegian Air Shuttle,Boeing 737-8JP,0,0,0,189,189,79.4,107,12,2,4
+b738_oman_air,b738,Boeing 737-800,Oman Air,Boeing 737-81M,0,12,0,150,162,79.4,107,10,2,3
+b738_pegasus_airlines,b738,Boeing 737-800,Pegasus Airlines,Boeing 737-82R,0,0,0,189,189,79.4,107,12,2,4
+b738_qantas_1,b738,Boeing 737-800,Qantas,Boeing 737-838,0,12,0,162,174,79.4,107,11,2,4
+b738_qantas_2,b738,Boeing 737-800,Qantas,Boeing 737-838 2025 refit,0,12,0,156,168,79.4,107,10,2,3
+b738_royal_air_maroc,b738,Boeing 737-800,Royal Air Maroc,Boeing 737-8B6,0,12,0,147,159,79.4,107,10,2,3
+b738_rwandair,b738,Boeing 737-800,RwandAir,Boeing 737-800,0,16,0,138,154,79.4,107,9,2,3
+b738_ryanair,b738,Boeing 737-800,Ryanair,Boeing 737-8AS,0,0,0,189,189,79.4,107,12,2,4
+b738_sas,b738,Boeing 737-800,SAS,Boeing 737-800 Jettime,0,0,0,189,189,79.4,107,12,2,4
+b738_shandong_airlines_1,b738,Boeing 737-800,Shandong Airlines,Boeing 737-800,0,8,0,168,176,79.4,107,11,2,4
+b738_shandong_airlines_2,b738,Boeing 737-800,Shandong Airlines,Boeing 737-86N,0,8,0,156,164,79.4,107,10,2,3
+b738_shanghai_airlines_1,b738,Boeing 737-800,Shanghai Airlines,Boeing 737-86D,0,8,0,156,164,79.4,107,10,2,3
+b738_shanghai_airlines_2,b738,Boeing 737-800,Shanghai Airlines,Boeing 737-89P,0,8,0,162,170,79.4,107,10,2,4
+b738_shanghai_airlines_3,b738,Boeing 737-800,Shanghai Airlines,Boeing 737-800,0,12,0,150,162,79.4,107,10,2,3
+b738_shanghai_airlines_4,b738,Boeing 737-800,Shanghai Airlines,Boeing 737-89P,0,8,0,168,176,79.4,107,11,2,4
+b738_shenzhen_airlines_1,b738,Boeing 737-800,Shenzhen Airlines,Boeing 737-87L,0,8,0,160,168,79.4,107,10,2,3
+b738_shenzhen_airlines_2,b738,Boeing 737-800,Shenzhen Airlines,Boeing 737-87L,0,8,0,154,162,79.4,107,10,2,3
+b738_shenzhen_airlines_3,b738,Boeing 737-800,Shenzhen Airlines,Boeing 737-87L,0,8,0,168,176,79.4,107,11,2,4
+b738_skymark_airlines,b738,Boeing 737-800,Skymark Airlines,Boeing 737-800,0,0,0,177,177,79.4,107,11,2,4
+b738_smartwings,b738,Boeing 737-800,Smartwings,Boeing 737-800,0,0,0,189,189,79.4,107,12,2,4
+b738_solaseed_air_1,b738,Boeing 737-800,Solaseed Air,Boeing 737-86N JA67AN,0,0,0,176,176,79.4,107,11,2,4
+b738_solaseed_air_2,b738,Boeing 737-800,Solaseed Air,Boeing 737-800,0,0,0,174,174,79.4,107,11,2,4
+b738_south_african_airways,b738,Boeing 737-800,South African Airways,Boeing 737-8HC,0,0,0,189,189,79.4,107,12,2,4
+b738_southwest_1,b738,Boeing 737-800,Southwest,Boeing 737-8H4,0,0,0,175,175,79.4,107,11,2,4
+b738_southwest_2,b738,Boeing 737-800,Southwest,Boeing 737-8H4 2025 Elevated cabin,0,0,0,175,175,79.4,107,11,2,4
+b738_spicejet_1,b738,Boeing 737-800,SpiceJet,Boeing 737-800,0,0,0,189,189,79.4,107,12,2,4
+b738_spicejet_2,b738,Boeing 737-800,SpiceJet,Boeing 737-800,0,0,0,186,186,79.4,107,11,2,4
+b738_spring_airlines,b738,Boeing 737-800,Spring Airlines,Boeing 737-800,0,0,0,189,189,79.4,107,12,2,4
+b738_sun_country_airlines,b738,Boeing 737-800,Sun Country Airlines,Boeing 737-800,0,0,0,186,186,79.4,107,11,2,4
+b738_sunexpress,b738,Boeing 737-800,SunExpress,Boeing 737-800,0,0,0,189,189,79.4,107,12,2,4
+b738_suparna_airlines_1,b738,Boeing 737-800,Suparna Airlines,Boeing 737-84P,0,8,0,162,170,79.4,107,10,2,4
+b738_suparna_airlines_2,b738,Boeing 737-800,Suparna Airlines,Boeing 737-84P,0,0,0,186,186,79.4,107,11,2,4
+b738_tarom_1,b738,Boeing 737-800,TAROM,Boeing 737-82R,0,0,0,189,189,79.4,107,12,2,4
+b738_tarom_2,b738,Boeing 737-800,TAROM,Boeing 737-8H6,0,16,0,144,160,79.4,107,10,2,3
+b738_thai_lion_air,b738,Boeing 737-800,Thai Lion Air,Boeing 737-8GP,0,0,0,189,189,79.4,107,12,2,4
+b738_transavia_1,b738,Boeing 737-800,Transavia,Boeing 737-8K2 NL,0,0,0,189,189,79.4,107,12,2,4
+b738_transavia_2,b738,Boeing 737-800,Transavia,Boeing 737-8K2 FR,0,0,0,189,189,79.4,107,12,2,4
+b738_trinity_airways,b738,Boeing 737-800,Trinity Airways,Boeing 737-800,0,0,0,189,189,79.4,107,12,2,4
+b738_tui_airways,b738,Boeing 737-800,TUI Airways,Boeing 737-8K5 BE / DE / UK,0,0,0,189,189,79.4,107,12,2,4
+b738_turkish_airlines_1,b738,Boeing 737-800,Turkish Airlines,Boeing 737-8F2,0,16,0,135,151,79.4,107,9,2,3
+b738_turkish_airlines_2,b738,Boeing 737-800,Turkish Airlines,Boeing 737-8F2,0,16,0,138,154,79.4,107,9,2,3
+b738_uganda_airlines,b738,Boeing 737-800,Uganda Airlines,Boeing 737-860,0,16,0,138,154,79.4,107,9,2,3
+b738_united_airlines_1,b738,Boeing 737-800,United Airlines,Boeing 737-824 48 Economy Plus seats,0,16,0,150,166,79.4,107,10,2,3
+b738_united_airlines_2,b738,Boeing 737-800,United Airlines,Boeing 737-824 54 Economy Plus seats,0,16,0,150,166,79.4,107,10,2,3
+b738_united_airlines_3,b738,Boeing 737-800,United Airlines,Boeing 737-824 Guam and Micronesia,0,16,0,150,166,79.4,107,10,2,3
+b738_urumqi_air_1,b738,Boeing 737-800,Urumqi Air,Boeing 737-800,0,0,0,189,189,79.4,107,12,2,4
+b738_urumqi_air_2,b738,Boeing 737-800,Urumqi Air,Boeing 737-800,0,8,0,162,170,79.4,107,10,2,4
+b738_virgin_australia_1,b738,Boeing 737-800,Virgin Australia,Boeing 737-8FE,0,8,0,168,176,79.4,107,11,2,4
+b738_virgin_australia_2,b738,Boeing 737-800,Virgin Australia,Boeing 737-8SA,0,8,0,162,170,79.4,107,10,2,4
+b738_virgin_australia_3,b738,Boeing 737-800,Virgin Australia,Boeing 737-8FE Refreshed,0,8,0,174,182,79.4,107,11,2,4
+b738_westjet_1,b738,Boeing 737-800,WestJet,Boeing 737-800,0,12,0,162,174,79.4,107,11,2,4
+b738_westjet_2,b738,Boeing 737-800,WestJet,Boeing 737-8CT,0,0,0,189,189,79.4,107,12,2,4
+b738_westjet_3,b738,Boeing 737-800,WestJet,Boeing 737-8CT 2026 iteration,0,12,0,162,174,79.4,107,11,2,4
+b738_wingo,b738,Boeing 737-800,Wingo,Boeing 737-8V3,0,0,0,186,186,79.4,107,11,2,4
+b738_xiamenair_1,b738,Boeing 737-800,XiamenAir,Boeing 737-85C,0,8,0,162,170,79.4,107,10,2,4
+b738_xiamenair_2,b738,Boeing 737-800,XiamenAir,Boeing 737-85C,0,0,0,184,184,79.4,107,11,2,4
+b739_alaska_airlines,b739,Boeing 737-900,Alaska Airlines,Boeing 737-990ER,0,16,0,162,178,84.7,114,11,2,4
+b739_delta_air_lines_1,b739,Boeing 737-900,Delta Air Lines,Boeing 737-932ER,0,20,0,160,180,84.7,114,11,2,4
+b739_delta_air_lines_2,b739,Boeing 737-900,Delta Air Lines,Boeing 737-9GPER,0,12,0,168,180,84.7,114,11,2,4
+b739_delta_air_lines_3,b739,Boeing 737-900,Delta Air Lines,Boeing 737-9GPER,0,12,0,161,173,84.7,114,11,2,4
+b739_el_al,b739,Boeing 737-900,El Al,Boeing 737-958ER,0,16,0,159,175,84.7,114,11,2,4
+b739_jin_air,b739,Boeing 737-900,Jin Air,Boeing 737-9B5,0,8,0,180,188,84.7,114,11,2,4
+b739_klm,b739,Boeing 737-900,KLM,Boeing 737-900,0,0,0,192,192,84.7,114,12,2,4
+b739_korean_air_1,b739,Boeing 737-900,Korean Air,Boeing 737-9B5,0,8,0,180,188,84.7,114,11,2,4
+b739_korean_air_2,b739,Boeing 737-900,Korean Air,Boeing 737-9B5ER,0,8,0,165,173,84.7,114,11,2,4
+b739_lion_air,b739,Boeing 737-900,Lion Air,Boeing 737-9GPER,0,0,0,215,215,84.7,114,13,3,4
+b739_oman_air,b739,Boeing 737-900,Oman Air,Boeing 737-91MER,0,12,0,171,183,84.7,114,11,2,4
+b739_smartwings,b739,Boeing 737-900,Smartwings,Boeing 737-9GJER,0,0,0,212,212,84.7,114,13,3,4
+b739_spicejet,b739,Boeing 737-900,SpiceJet,Boeing 737-9GJER,0,0,0,212,212,84.7,114,13,3,4
+b739_thai_lion_air,b739,Boeing 737-900,Thai Lion Air,Boeing 737-9GPER,0,0,0,215,215,84.7,114,13,3,4
+b739_turkish_airlines_1,b739,Boeing 737-900,Turkish Airlines,Boeing 737-9F2ER,0,16,0,135,151,84.7,114,9,2,3
+b739_turkish_airlines_2,b739,Boeing 737-900,Turkish Airlines,Boeing 737-9F2ER,0,16,0,153,169,84.7,114,10,2,3
+b739_turkish_airlines_3,b739,Boeing 737-900,Turkish Airlines,Boeing 737-9F2ER,0,16,0,156,172,84.7,114,11,2,4
+b739_united_airlines_1,b739,Boeing 737-900,United Airlines,Boeing 737-924 42 Economy Plus seats,0,20,0,159,179,84.7,114,11,2,4
+b739_united_airlines_2,b739,Boeing 737-900,United Airlines,Boeing 737-924 45 Economy Plus seats,0,20,0,159,179,84.7,114,11,2,4
+b739_united_airlines_3,b739,Boeing 737-900,United Airlines,Boeing 737-924ER 45 Economy Plus seats,0,20,0,159,179,84.7,114,11,2,4
+b739_united_airlines_4,b739,Boeing 737-900,United Airlines,Boeing 737-924ER 42 Economy Plus seats,0,20,0,159,179,84.7,114,11,2,4
+b38m_aerolineas_argentinas_1,b38m,Boeing 737 MAX 8,Aerolíneas Argentinas,Boeing 737 MAX 8,0,8,0,162,170,79.4,107,10,2,4
+b38m_aerolineas_argentinas_2,b38m,Boeing 737 MAX 8,Aerolíneas Argentinas,Boeing 737 MAX 8,0,12,0,162,174,79.4,107,11,2,4
+b38m_aerolineas_argentinas_3,b38m,Boeing 737 MAX 8,Aerolíneas Argentinas,Boeing 737 MAX 8,0,0,0,189,189,79.4,107,12,2,4
+b38m_aeromexico,b38m,Boeing 737 MAX 8,Aeroméxico,Boeing 737 MAX 8,0,16,0,150,166,79.4,107,10,2,3
+b38m_air_algerie,b38m,Boeing 737 MAX 8,Air Algérie,Boeing 737 MAX 8,0,0,0,186,186,79.4,107,11,2,4
+b38m_air_canada_1,b38m,Boeing 737 MAX 8,Air Canada,Boeing 737 MAX 8,0,16,0,153,169,79.4,107,10,2,3
+b38m_air_canada_2,b38m,Boeing 737 MAX 8,Air Canada,Boeing 737 MAX 8,0,0,0,189,189,79.4,107,12,2,4
+b38m_air_canada_3,b38m,Boeing 737 MAX 8,Air Canada,Boeing 737 MAX 8,0,12,0,165,177,79.4,107,11,2,4
+b38m_air_canada_4,b38m,Boeing 737 MAX 8,Air Canada,Boeing 737 MAX 8,0,12,0,165,177,79.4,107,11,2,4
+b38m_air_canada_5,b38m,Boeing 737 MAX 8,Air Canada,Boeing 737 MAX 8,0,0,0,180,180,79.4,107,11,2,4
+b38m_air_china,b38m,Boeing 737 MAX 8,Air China,Boeing 737 MAX 8,0,8,0,168,176,79.4,107,11,2,4
+b38m_air_europa,b38m,Boeing 737 MAX 8,Air Europa,Boeing 737 MAX 8,0,0,0,189,189,79.4,107,12,2,4
+b38m_air_india_express_1,b38m,Boeing 737 MAX 8,Air India Express,Boeing 737 MAX 8,0,8,0,168,176,79.4,107,11,2,4
+b38m_air_india_express_2,b38m,Boeing 737 MAX 8,Air India Express,Boeing 737 MAX 8,0,0,0,189,189,79.4,107,12,2,4
+b38m_ajet_1,b38m,Boeing 737 MAX 8,AJet,Boeing 737 MAX 8,0,0,0,189,189,79.4,107,12,2,4
+b38m_ajet_2,b38m,Boeing 737 MAX 8,AJet,Boeing 737 MAX 8,0,8,0,168,176,79.4,107,11,2,4
+b38m_akasa_air_1,b38m,Boeing 737 MAX 8,Akasa Air,Boeing 737 MAX 8,0,0,0,189,189,79.4,107,12,2,4
+b38m_akasa_air_2,b38m,Boeing 737 MAX 8,Akasa Air,Boeing 737 MAX 8,0,0,0,186,186,79.4,107,11,2,4
+b38m_akasa_air_3,b38m,Boeing 737 MAX 8,Akasa Air,Boeing 737 MAX 8-200,0,0,0,197,197,79.4,107,12,2,4
+b38m_alaska_airlines_1,b38m,Boeing 737 MAX 8,Alaska Airlines,Boeing 737 MAX 8,0,12,0,147,159,79.4,107,10,2,3
+b38m_alaska_airlines_2,b38m,Boeing 737 MAX 8,Alaska Airlines,Boeing 737 MAX 8,0,16,0,145,161,79.4,107,10,2,3
+b38m_allegiant,b38m,Boeing 737 MAX 8,Allegiant,Boeing 737 MAX 8,0,0,0,190,190,79.4,107,12,2,4
+b38m_american_airlines,b38m,Boeing 737 MAX 8,American Airlines,Boeing 737 MAX 8 Oasis / Kodiak,0,16,0,156,172,79.4,107,11,2,4
+b38m_arajet_1,b38m,Boeing 737 MAX 8,Arajet,Boeing 737 MAX 8,0,8,0,177,185,79.4,107,11,2,4
+b38m_arajet_2,b38m,Boeing 737 MAX 8,Arajet,Boeing 737 MAX 8,0,8,0,177,185,79.4,107,11,2,4
+b38m_arajet_3,b38m,Boeing 737 MAX 8,Arajet,Boeing 737 MAX 8,0,0,0,189,189,79.4,107,12,2,4
+b38m_arajet_4,b38m,Boeing 737 MAX 8,Arajet,Boeing 737 MAX 8,0,0,0,189,189,79.4,107,12,2,4
+b38m_batik_air_1,b38m,Boeing 737 MAX 8,Batik Air,Boeing 737 MAX 8,0,12,0,150,162,79.4,107,10,2,3
+b38m_batik_air_2,b38m,Boeing 737 MAX 8,Batik Air,Boeing 737 MAX 8,0,0,0,189,189,79.4,107,12,2,4
+b38m_batik_air_3,b38m,Boeing 737 MAX 8,Batik Air,Boeing 737 MAX 8,0,0,0,180,180,79.4,107,11,2,4
+b38m_caribbean_airlines,b38m,Boeing 737 MAX 8,Caribbean Airlines,Boeing 737 MAX 8,0,16,0,144,160,79.4,107,10,2,3
+b38m_cayman_airways,b38m,Boeing 737 MAX 8,Cayman Airways,Boeing 737 MAX 8,0,16,0,144,160,79.4,107,10,2,3
+b38m_china_eastern,b38m,Boeing 737 MAX 8,China Eastern,Boeing 737 MAX 8,0,8,0,168,176,79.4,107,11,2,4
+b38m_china_southern,b38m,Boeing 737 MAX 8,China Southern,Boeing 737 MAX 8,0,4,0,174,178,79.4,107,11,2,4
+b38m_copa_airlines,b38m,Boeing 737 MAX 8,Copa Airlines,Boeing 737 MAX 8,0,16,0,150,166,79.4,107,10,2,3
+b38m_donghai_airlines,b38m,Boeing 737 MAX 8,Donghai Airlines,Boeing 737 MAX 8,0,0,0,186,186,79.4,107,11,2,4
+b38m_egyptair,b38m,Boeing 737 MAX 8,Egyptair,Boeing 737 MAX 8,0,16,0,144,160,79.4,107,10,2,3
+b38m_ethiopian_1,b38m,Boeing 737 MAX 8,Ethiopian,Boeing 737 MAX 8,0,16,0,144,160,79.4,107,10,2,3
+b38m_ethiopian_2,b38m,Boeing 737 MAX 8,Ethiopian,Boeing 737 MAX 8 ET-BBA/C,0,8,0,177,185,79.4,107,11,2,4
+b38m_fiji_airways,b38m,Boeing 737 MAX 8,Fiji Airways,Boeing 737 MAX 8,0,8,0,162,170,79.4,107,10,2,4
+b38m_flair_airlines,b38m,Boeing 737 MAX 8,Flair Airlines,Boeing 737 MAX 8,0,0,0,189,189,79.4,107,12,2,4
+b38m_flydubai_1,b38m,Boeing 737 MAX 8,flydubai,Boeing 737 MAX 8,0,12,0,162,174,79.4,107,11,2,4
+b38m_flydubai_2,b38m,Boeing 737 MAX 8,flydubai,Boeing 737 MAX 8,0,10,0,156,166,79.4,107,10,2,3
+b38m_flydubai_3,b38m,Boeing 737 MAX 8,flydubai,Boeing 737 MAX 8 A6-FQA to FQL,0,0,0,186,186,79.4,107,11,2,4
+b38m_flynas_1,b38m,Boeing 737 MAX 8,Flynas,Boeing 737 MAX 8,0,0,0,180,180,79.4,107,11,2,4
+b38m_flynas_2,b38m,Boeing 737 MAX 8,Flynas,Boeing 737 MAX 8,0,0,0,189,189,79.4,107,12,2,4
+b38m_fuzhou_airlines,b38m,Boeing 737 MAX 8,Fuzhou Airlines,Boeing 737 MAX 8,0,0,0,189,189,79.4,107,12,2,4
+b38m_gol,b38m,Boeing 737 MAX 8,GOL,Boeing 737 MAX 8,0,30,0,156,186,79.4,107,11,2,4
+b38m_hainan_airlines_1,b38m,Boeing 737 MAX 8,Hainan Airlines,Boeing 737 MAX 8,0,8,0,168,176,79.4,107,11,2,4
+b38m_hainan_airlines_2,b38m,Boeing 737 MAX 8,Hainan Airlines,Boeing 737 MAX 8,0,0,0,189,189,79.4,107,12,2,4
+b38m_icelandair,b38m,Boeing 737 MAX 8,Icelandair,Boeing 737 MAX 8,0,16,0,144,160,79.4,107,10,2,3
+b38m_jeju_air_1,b38m,Boeing 737 MAX 8,Jeju Air,Boeing 737 MAX 8,0,0,0,189,189,79.4,107,12,2,4
+b38m_jeju_air_2,b38m,Boeing 737 MAX 8,Jeju Air,Boeing 737 MAX 8,0,12,0,162,174,79.4,107,11,2,4
+b38m_jin_air,b38m,Boeing 737 MAX 8,Jin Air,Boeing 737 MAX 8,0,0,0,189,189,79.4,107,12,2,4
+b38m_korean_air,b38m,Boeing 737 MAX 8,Korean Air,Boeing 737 MAX 8,0,8,0,150,158,79.4,107,10,2,3
+b38m_kunming_airlines,b38m,Boeing 737 MAX 8,Kunming Airlines,Boeing 737 MAX 8,0,8,0,168,176,79.4,107,11,2,4
+b38m_lot_polish_airlines_1,b38m,Boeing 737 MAX 8,LOT Polish Airlines,Boeing 737 MAX 8,0,0,0,186,186,79.4,107,11,2,4
+b38m_lot_polish_airlines_2,b38m,Boeing 737 MAX 8,LOT Polish Airlines,Boeing 737 MAX 8,0,0,0,189,189,79.4,107,12,2,4
+b38m_lot_polish_airlines_3,b38m,Boeing 737 MAX 8,LOT Polish Airlines,Boeing 737 MAX 8 SP-LVG/H,0,0,0,189,189,79.4,107,12,2,4
+b38m_lucky_air,b38m,Boeing 737 MAX 8,Lucky Air,Boeing 737 MAX 8,0,0,0,189,189,79.4,107,12,2,4
+b38m_luxair_1,b38m,Boeing 737 MAX 8,Luxair,Boeing 737 MAX 8 LX-LBL,0,12,0,156,168,79.4,107,10,2,3
+b38m_luxair_2,b38m,Boeing 737 MAX 8,Luxair,Boeing 737 MAX 8 LX-LBK,0,0,0,186,186,79.4,107,11,2,4
+b38m_malaysia_airlines,b38m,Boeing 737 MAX 8,Malaysia Airlines,Boeing 737 MAX 8,0,12,0,162,174,79.4,107,11,2,4
+b38m_mongolian_airlines,b38m,Boeing 737 MAX 8,Mongolian Airlines,Boeing 737 MAX 8 EI-MNG,0,12,0,150,162,79.4,107,10,2,3
+b38m_neos,b38m,Boeing 737 MAX 8,Neos,Boeing 737 MAX 8,0,0,0,186,186,79.4,107,11,2,4
+b38m_norwegian_air_shuttle,b38m,Boeing 737 MAX 8,Norwegian Air Shuttle,Boeing 737 MAX 8,0,0,0,189,189,79.4,107,12,2,4
+b38m_oman_air_1,b38m,Boeing 737 MAX 8,Oman Air,Boeing 737 MAX 8,0,12,0,150,162,79.4,107,10,2,3
+b38m_oman_air_2,b38m,Boeing 737 MAX 8,Oman Air,Boeing 737 MAX 8 Connect,0,0,0,189,189,79.4,107,12,2,4
+b38m_royal_air_maroc_1,b38m,Boeing 737 MAX 8,Royal Air Maroc,Boeing 737 MAX 8,0,12,0,144,156,79.4,107,10,2,3
+b38m_royal_air_maroc_2,b38m,Boeing 737 MAX 8,Royal Air Maroc,Boeing 737 MAX 8,0,8,0,168,176,79.4,107,11,2,4
+b38m_royal_air_maroc_3,b38m,Boeing 737 MAX 8,Royal Air Maroc,Boeing 737 MAX 8,0,0,0,189,189,79.4,107,12,2,4
+b38m_ryanair,b38m,Boeing 737 MAX 8,Ryanair,Boeing 737 MAX 8-200,0,0,0,197,197,79.4,107,12,2,4
+b38m_shandong_airlines,b38m,Boeing 737 MAX 8,Shandong Airlines,Boeing 737 MAX 8,0,8,0,168,176,79.4,107,11,2,4
+b38m_shanghai_airlines,b38m,Boeing 737 MAX 8,Shanghai Airlines,Boeing 737 MAX 8,0,8,0,168,176,79.4,107,11,2,4
+b38m_shenzhen_airlines,b38m,Boeing 737 MAX 8,Shenzhen Airlines,Boeing 737 MAX 8,0,8,0,154,162,79.4,107,10,2,3
+b38m_singapore_airlines,b38m,Boeing 737 MAX 8,Singapore Airlines,Boeing 737 MAX 8,0,10,0,144,154,79.4,107,9,2,3
+b38m_smartwings_1,b38m,Boeing 737 MAX 8,Smartwings,Boeing 737 MAX 8,0,0,0,189,189,79.4,107,12,2,4
+b38m_smartwings_2,b38m,Boeing 737 MAX 8,Smartwings,Boeing 737 MAX 8,0,8,0,168,176,79.4,107,11,2,4
+b38m_southwest_1,b38m,Boeing 737 MAX 8,Southwest,Boeing 737 MAX 8,0,0,0,175,175,79.4,107,11,2,4
+b38m_southwest_2,b38m,Boeing 737 MAX 8,Southwest,Boeing 737 MAX 8 2025 Elevated cabin,0,0,0,175,175,79.4,107,11,2,4
+b38m_spicejet,b38m,Boeing 737 MAX 8,SpiceJet,Boeing 737 MAX 8,0,0,0,189,189,79.4,107,12,2,4
+b38m_sunexpress,b38m,Boeing 737 MAX 8,SunExpress,Boeing 737 MAX 8,0,0,0,189,189,79.4,107,12,2,4
+b38m_tarom,b38m,Boeing 737 MAX 8,TAROM,Boeing 737 MAX 8,0,0,0,186,186,79.4,107,11,2,4
+b38m_trinity_airways,b38m,Boeing 737 MAX 8,Trinity Airways,Boeing 737 MAX 8,0,0,0,189,189,79.4,107,12,2,4
+b38m_tui_airways,b38m,Boeing 737 MAX 8,TUI Airways,Boeing 737 MAX 8 BE / DE / NL / SE / UK,0,0,0,189,189,79.4,107,12,2,4
+b38m_turkish_airlines,b38m,Boeing 737 MAX 8,Turkish Airlines,Boeing 737 MAX 8,0,16,0,135,151,79.4,107,9,2,3
+b38m_united_airlines,b38m,Boeing 737 MAX 8,United Airlines,Boeing 737 MAX 8 54 Economy Plus seats,0,16,0,150,166,79.4,107,10,2,3
+b38m_virgin_australia,b38m,Boeing 737 MAX 8,Virgin Australia,Boeing 737 MAX 8,0,8,0,174,182,79.4,107,11,2,4
+b38m_westjet_1,b38m,Boeing 737 MAX 8,WestJet,Boeing 737 MAX 8,0,12,0,162,174,79.4,107,11,2,4
+b38m_westjet_2,b38m,Boeing 737 MAX 8,WestJet,Boeing 737 MAX 8,0,0,0,189,189,79.4,107,12,2,4
+b38m_westjet_3,b38m,Boeing 737 MAX 8,WestJet,Boeing 737 MAX 8 2026 iteration,0,12,0,162,174,79.4,107,11,2,4
+b38m_xiamenair,b38m,Boeing 737 MAX 8,XiamenAir,Boeing 737 MAX 8,0,0,0,184,184,79.4,107,11,2,4
+b39m_aeromexico,b39m,Boeing 737 MAX 9,Aeroméxico,Boeing 737 MAX 9,0,16,0,165,181,84.8,114,11,2,4
+b39m_air_tanzania,b39m,Boeing 737 MAX 9,Air Tanzania,Boeing 737 MAX 9,0,16,0,165,181,84.8,114,11,2,4
+b39m_alaska_airlines,b39m,Boeing 737 MAX 9,Alaska Airlines,Boeing 737 MAX 9,0,16,0,162,178,84.8,114,11,2,4
+b39m_copa_airlines_1,b39m,Boeing 737 MAX 9,Copa Airlines,Boeing 737 MAX 9,0,16,0,150,166,84.8,114,10,2,3
+b39m_copa_airlines_2,b39m,Boeing 737 MAX 9,Copa Airlines,Boeing 737 MAX 9,0,12,0,162,174,84.8,114,11,2,4
+b39m_flydubai,b39m,Boeing 737 MAX 9,flydubai,Boeing 737 MAX 9,0,16,0,156,172,84.8,114,11,2,4
+b39m_icelandair_1,b39m,Boeing 737 MAX 9,Icelandair,Boeing 737 MAX 9,0,16,0,162,178,84.8,114,11,2,4
+b39m_icelandair_2,b39m,Boeing 737 MAX 9,Icelandair,Boeing 737 MAX 9,0,20,0,156,176,84.8,114,11,2,4
+b39m_turkish_airlines,b39m,Boeing 737 MAX 9,Turkish Airlines,Boeing 737 MAX 9,0,16,0,153,169,84.8,114,10,2,3
+b39m_united_airlines_1,b39m,Boeing 737 MAX 9,United Airlines,Boeing 737 MAX 9 45 Economy Plus seats,0,20,0,159,179,84.8,114,11,2,4
+b39m_united_airlines_2,b39m,Boeing 737 MAX 9,United Airlines,Boeing 737 MAX 9 48 Economy Plus seats,0,20,0,159,179,84.8,114,11,2,4
+b744_air_china,b744,Boeing 747-400,Air China,Boeing 747-4J6,10,42,0,292,344,291.9,252,36,6,7
+b744_lufthansa,b744,Boeing 747-400,Lufthansa,Boeing 747-430,0,67,32,272,371,291.9,252,39,7,8
+b748_air_china,b748,Boeing 747-8,Air China,Boeing 747-8,12,54,66,233,365,311.9,268,38,7,8
+b748_korean_air,b748,Boeing 747-8,Korean Air,Boeing 747-8 Kosmo Suites 2,6,48,0,314,368,311.9,268,39,7,8
+b748_lufthansa_1,b748,Boeing 747-8,Lufthansa,Boeing 747-830,8,80,32,244,364,311.9,268,38,7,8
+b748_lufthansa_2,b748,Boeing 747-8,Lufthansa,Boeing 747-8 Allegris,8,80,40,220,348,311.9,268,36,6,7
+b752_delta_air_lines_1,b752,Boeing 757-200,Delta Air Lines,Boeing 757-232/251,0,20,0,179,199,95.1,128,12,2,4
+b752_delta_air_lines_2,b752,Boeing 757-200,Delta Air Lines,Boeing 757-26D,0,20,0,173,193,95.1,128,12,2,4
+b752_delta_air_lines_3,b752,Boeing 757-200,Delta Air Lines,Boeing 757-232/251,0,20,0,179,199,95.1,128,12,2,4
+b752_delta_air_lines_4,b752,Boeing 757-200,Delta Air Lines,Boeing 757-2Q8,0,16,0,152,168,95.1,128,10,2,3
+b752_icelandair_1,b752,Boeing 757-200,Icelandair,Boeing 757-208,0,22,0,161,183,95.1,128,11,2,4
+b752_icelandair_2,b752,Boeing 757-200,Icelandair,Boeing 757-256,0,20,0,164,184,95.1,128,11,2,4
+b752_united_airlines,b752,Boeing 757-200,United Airlines,Boeing 757-224 Polaris,0,16,0,160,176,95.1,128,11,2,4
+b763_air_astana,b763,Boeing 767-300,Air Astana,Boeing 767-300ER,0,30,0,193,223,151.9,154,24,4,5
+b763_air_do,b763,Boeing 767-300,Air Do,Boeing 767-300ER,0,0,0,288,288,151.9,154,30,5,6
+b763_ana_1,b763,Boeing 767-300,ANA,Boeing 767-381ER International,0,35,0,167,202,151.9,154,21,4,4
+b763_ana_2,b763,Boeing 767-300,ANA,Boeing 767-381ER Domestic,0,10,0,260,270,151.9,154,28,5,6
+b763_austrian_airlines,b763,Boeing 767-300,Austrian Airlines,Boeing 767-3Z9ER,0,24,30,157,211,151.9,154,22,4,4
+b763_azerbaijan_airlines,b763,Boeing 767-300,Azerbaijan Airlines,Boeing 767-32LER,0,22,0,176,198,151.9,154,21,4,4
+b763_delta_air_lines_1,b763,Boeing 767-300,Delta Air Lines,Boeing 767-332ER dl-76k,0,26,18,172,216,151.9,154,23,4,4
+b763_delta_air_lines_2,b763,Boeing 767-300,Delta Air Lines,Boeing 767-332ER dl-76l,0,36,0,175,211,151.9,154,22,4,4
+b763_icelandair,b763,Boeing 767-300,Icelandair,Boeing 767-319ER,0,25,0,237,262,151.9,154,28,5,5
+b763_japan_airlines_1,b763,Boeing 767-300,Japan Airlines,Boeing 767-346ER Domestic jl-763-a25,5,42,0,205,252,151.9,154,27,5,5
+b763_japan_airlines_2,b763,Boeing 767-300,Japan Airlines,Boeing 767-346ER Domestic jl-763-a27,0,42,0,219,261,151.9,154,27,5,5
+b763_japan_airlines_3,b763,Boeing 767-300,Japan Airlines,Boeing 767-346ER International Sky Suite II,0,24,0,175,199,151.9,154,21,4,4
+b763_latam,b763,Boeing 767-300,LATAM,Boeing 767-316ER 2018 cabin iteration,0,20,0,213,233,151.9,154,25,5,5
+b763_mongolian_airlines,b763,Boeing 767-300,Mongolian Airlines,Boeing 767-300ER,0,15,0,237,252,151.9,154,27,5,5
+b763_united_airlines_1,b763,Boeing 767-300,United Airlines,Boeing 767-322ER Polaris ua-76l,0,46,22,99,167,151.9,154,18,3,3
+b763_united_airlines_2,b763,Boeing 767-300,United Airlines,Boeing 767-322ER Polaris ua-76q,0,30,24,149,203,151.9,154,21,4,4
+b763_uzbekistan_airways,b763,Boeing 767-300,Uzbekistan Airways,Boeing 767-33PER,0,15,0,232,247,151.9,154,26,5,5
+b772_air_france,b772,Boeing 777-200/200ER,Air France,Boeing 777-228ER,0,28,32,268,328,224.1,183,34,6,7
+b772_air_peace_1,b772,Boeing 777-200/200ER,Air Peace,Boeing 777-21HER 5N-BVE,0,54,0,220,274,224.1,183,29,5,6
+b772_air_peace_2,b772,Boeing 777-200/200ER,Air Peace,Boeing 777-246ER 5N-CEG,0,26,0,286,312,224.1,183,33,6,6
+b772_american_airlines_1,b772,Boeing 777-200/200ER,American Airlines,Boeing 777-223ER Concept D,0,37,24,212,273,224.1,183,29,5,6
+b772_american_airlines_2,b772,Boeing 777-200/200ER,American Airlines,Boeing 777-223ER Super Diamond,0,37,24,212,273,224.1,183,29,5,6
+b772_ana_1,b772,Boeing 777-200/200ER,ANA,Boeing 777-281ER Domestic,0,28,0,364,392,224.1,183,41,7,8
+b772_ana_2,b772,Boeing 777-200/200ER,ANA,Boeing 777-281 Domestic,0,21,0,384,405,224.1,183,42,7,8
+b772_asiana_airlines_1,b772,Boeing 777-200/200ER,Asiana Airlines,Boeing 777-200ER HL7700/32,0,22,0,278,300,224.1,183,32,6,6
+b772_asiana_airlines_2,b772,Boeing 777-200/200ER,Asiana Airlines,Boeing 777-28EER HL7755/56/75/91,0,24,0,278,302,224.1,183,32,6,6
+b772_asiana_airlines_3,b772,Boeing 777-200/200ER,Asiana Airlines,Boeing 777-28EER HL8254/84,0,24,0,278,302,224.1,183,32,6,6
+b772_austrian_airlines,b772,Boeing 777-200/200ER,Austrian Airlines,Boeing 777-2Z9ER,0,32,40,258,330,224.1,183,35,6,7
+b772_british_airways_1,b772,Boeing 777-200/200ER,British Airways,Boeing 777-236ER 2020 cabin iteration,0,48,40,184,272,224.1,183,29,5,6
+b772_british_airways_2,b772,Boeing 777-200/200ER,British Airways,Boeing 777-236ER 2019 cabin iteration,8,49,40,140,237,224.1,183,25,5,5
+b772_british_airways_3,b772,Boeing 777-200/200ER,British Airways,Boeing 777-236ER London Gatwick based,0,32,48,252,332,224.1,183,35,6,7
+b772_british_airways_4,b772,Boeing 777-200/200ER,British Airways,Boeing 777-236ER London Gatwick based,0,32,52,252,336,224.1,183,35,6,7
+b772_el_al,b772,Boeing 777-200/200ER,El Al,Boeing 777-258ER,0,28,32,253,313,224.1,183,33,6,6
+b772_jin_air,b772,Boeing 777-200/200ER,Jin Air,Boeing 777-2B5ER,0,48,0,345,393,224.1,183,41,7,8
+b772_klm,b772,Boeing 777-200/200ER,KLM,Boeing 777-206ER 2026 cabin iteration,0,35,32,219,286,224.1,183,30,5,6
+b772_lot_polish_airlines_1,b772,Boeing 777-200/200ER,LOT Polish Airlines,Boeing 777-243ER,0,30,24,239,293,224.1,183,31,6,6
+b772_lot_polish_airlines_2,b772,Boeing 777-200/200ER,LOT Polish Airlines,Boeing 777-219ER,0,26,40,242,308,224.1,183,32,6,6
+b772_pia,b772,Boeing 777-200/200ER,PIA,Boeing 777-240ER,0,35,0,294,329,224.1,183,35,6,7
+b772_thai_airways,b772,Boeing 777-200/200ER,Thai Airways,Boeing 777-2D7ER,0,30,0,262,292,224.1,183,31,6,6
+b772_united_airlines_1,b772,Boeing 777-200/200ER,United Airlines,Boeing 777-222ER/224ER Polaris,0,50,24,202,276,224.1,183,29,5,6
+b772_united_airlines_2,b772,Boeing 777-200/200ER,United Airlines,Boeing 777-222,0,28,0,336,364,224.1,183,38,7,8
+b772_united_airlines_3,b772,Boeing 777-200/200ER,United Airlines,Boeing 777-222,0,28,0,336,364,224.1,183,38,7,8
+b772_united_airlines_4,b772,Boeing 777-200/200ER,United Airlines,Boeing 777-222ER,0,32,0,330,362,224.1,183,38,7,7
+b773_air_peace,b773,Boeing 777-300,Air Peace,Boeing 777-312 5N-BWI,0,50,0,269,319,259.7,212,33,6,7
+b773_ana,b773,Boeing 777-300,ANA,Boeing 777-300 Domestic,0,21,0,493,514,259.7,212,54,9,11
+b773_cathay_pacific,b773,Boeing 777-300,Cathay Pacific,Boeing 777-367,0,42,0,396,438,259.7,212,46,8,9
+b773_korean_air,b773,Boeing 777-300,Korean Air,Boeing 777-3B5,0,41,0,297,338,259.7,212,35,6,7
+b77w_air_austral,b77w,Boeing 777-300ER,Air Austral,Boeing 777-39MER,0,14,40,384,438,259.7,212,46,8,9
+b77w_air_canada_1,b77w,Boeing 777-300ER,Air Canada,Boeing 777-333ER,0,40,24,336,400,259.7,212,42,7,8
+b77w_air_canada_2,b77w,Boeing 777-300ER,Air Canada,Boeing 777-333ER,0,28,24,398,450,259.7,212,47,8,9
+b77w_air_canada_3,b77w,Boeing 777-300ER,Air Canada,Boeing 777-333ER 2025 cabin iteration,0,28,24,388,440,259.7,212,46,8,9
+b77w_air_china_1,b77w,Boeing 777-300ER,Air China,Boeing 777-300ER,8,42,0,261,311,259.7,212,33,6,6
+b77w_air_china_2,b77w,Boeing 777-300ER,Air China,Boeing 777-300ER,0,36,0,356,392,259.7,212,41,7,8
+b77w_air_france_1,b77w,Boeing 777-300ER,Air France,Boeing 777-328ER Old La Premiere,4,58,28,206,296,259.7,212,31,6,6
+b77w_air_france_2,b77w,Boeing 777-300ER,Air France,Boeing 777-328ER New La Premiere,4,60,44,204,312,259.7,212,33,6,6
+b77w_air_france_3,b77w,Boeing 777-300ER,Air France,Boeing 777-328ER,0,48,48,273,369,259.7,212,39,7,8
+b77w_air_france_4,b77w,Boeing 777-300ER,Air France,Boeing 777-328ER Leisure,0,14,28,430,472,259.7,212,49,9,10
+b77w_air_india_1,b77w,Boeing 777-300ER,Air India,Boeing 777-337ER,4,35,0,308,347,259.7,212,36,6,7
+b77w_air_india_2,b77w,Boeing 777-300ER,Air India,Boeing 777-3FXER,8,40,0,280,328,259.7,212,34,6,7
+b77w_air_new_zealand_1,b77w,Boeing 777-300ER,Air New Zealand,Boeing 777-319ER,0,44,54,244,342,259.7,212,36,6,7
+b77w_air_new_zealand_2,b77w,Boeing 777-300ER,Air New Zealand,Boeing 777-367ER,6,53,34,201,294,259.7,212,31,6,6
+b77w_air_new_zealand_3,b77w,Boeing 777-300ER,Air New Zealand,Boeing 777-367ER,0,40,32,296,368,259.7,212,39,7,8
+b77w_american_airlines_1,b77w,Boeing 777-300ER,American Airlines,Boeing 777-323ER,8,52,28,216,304,259.7,212,32,6,6
+b77w_american_airlines_2,b77w,Boeing 777-300ER,American Airlines,Boeing 777-323ER Olympus with Flagship Suites,0,70,44,216,330,259.7,212,35,6,7
+b77w_ana_1,b77w,Boeing 777-300ER,ANA,Boeing 777-381ER The Suite / The Room,8,64,24,116,212,259.7,212,22,4,4
+b77w_ana_2,b77w,Boeing 777-300ER,ANA,Boeing 777-381ER,8,68,24,112,212,259.7,212,22,4,4
+b77w_biman_bangladesh_airlines,b77w,Boeing 777-300ER,Biman Bangladesh Airlines,Boeing 777-3E9ER,0,35,0,381,416,259.7,212,44,8,9
+b77w_british_airways,b77w,Boeing 777-300ER,British Airways,Boeing 777-336ER 2020 cabin iteration,8,76,40,132,256,259.7,212,27,5,5
+b77w_cathay_pacific_1,b77w,Boeing 777-300ER,Cathay Pacific,Boeing 777-367ER,6,53,34,201,294,259.7,212,31,6,6
+b77w_cathay_pacific_2,b77w,Boeing 777-300ER,Cathay Pacific,Boeing 777-300ER Aria Suites,0,45,48,268,361,259.7,212,38,7,7
+b77w_cathay_pacific_3,b77w,Boeing 777-300ER,Cathay Pacific,Boeing 777-367ER,0,40,32,296,368,259.7,212,39,7,8
+b77w_china_airlines,b77w,Boeing 777-300ER,China Airlines,Boeing 777-309ER,0,40,62,256,358,259.7,212,38,7,7
+b77w_china_eastern,b77w,Boeing 777-300ER,China Eastern,Boeing 777-39PER,6,52,0,258,316,259.7,212,33,6,7
+b77w_china_southern,b77w,Boeing 777-300ER,China Southern,Boeing 777-31BER Solstys,0,28,28,305,361,259.7,212,38,7,7
+b77w_egyptair,b77w,Boeing 777-300ER,Egyptair,Boeing 777-36NER,0,49,0,297,346,259.7,212,36,6,7
+b77w_emirates_1,b77w,Boeing 777-300ER,Emirates,Boeing 777-31HER,0,35,0,386,421,259.7,212,44,8,9
+b77w_emirates_2,b77w,Boeing 777-300ER,Emirates,Boeing 777-31HER Ultra long range,8,42,0,304,354,259.7,212,37,7,7
+b77w_emirates_3,b77w,Boeing 777-300ER,Emirates,Boeing 777-31HER,8,42,0,310,360,259.7,212,38,7,7
+b77w_emirates_4,b77w,Boeing 777-300ER,Emirates,Boeing 777-31HER Ultra long range,6,38,24,256,324,259.7,212,34,6,7
+b77w_emirates_5,b77w,Boeing 777-300ER,Emirates,Boeing 777-31HER Ultra long range,8,40,24,256,328,259.7,212,34,6,7
+b77w_emirates_6,b77w,Boeing 777-300ER,Emirates,Boeing 777-31HER,8,40,24,260,332,259.7,212,35,6,7
+b77w_ethiopian_1,b77w,Boeing 777-300ER,Ethiopian,Boeing 777-360ER Aura Lite,0,28,0,365,393,259.7,212,41,7,8
+b77w_ethiopian_2,b77w,Boeing 777-300ER,Ethiopian,Boeing 777-31BER ET-BBG,0,28,28,305,361,259.7,212,38,7,7
+b77w_etihad_airways_1,b77w,Boeing 777-300ER,Etihad Airways,Boeing 777-3FXER A6-ETA/E,0,28,0,374,402,259.7,212,42,7,8
+b77w_etihad_airways_2,b77w,Boeing 777-300ER,Etihad Airways,Boeing 777-3FXER A6-ETG/H/I/J/P/Q,0,40,0,330,370,259.7,212,39,7,8
+b77w_etihad_airways_3,b77w,Boeing 777-300ER,Etihad Airways,Boeing 777-3FXER A6-ETS,8,40,0,280,328,259.7,212,34,6,7
+b77w_eva_air_1,b77w,Boeing 777-300ER,EVA Air,Boeing 777-35EER,0,39,56,238,333,259.7,212,35,6,7
+b77w_eva_air_2,b77w,Boeing 777-300ER,EVA Air,Boeing 777-35EER,0,39,56,258,353,259.7,212,37,7,7
+b77w_eva_air_3,b77w,Boeing 777-300ER,EVA Air,Boeing 777-35EER,0,38,0,288,326,259.7,212,34,6,7
+b77w_garuda_indonesia_1,b77w,Boeing 777-300ER,Garuda Indonesia,Boeing 777-3U3ER,0,26,0,367,393,259.7,212,41,7,8
+b77w_garuda_indonesia_2,b77w,Boeing 777-300ER,Garuda Indonesia,Boeing 777-3U3ER,8,38,0,268,314,259.7,212,33,6,6
+b77w_japan_airlines,b77w,Boeing 777-300ER,Japan Airlines,Boeing 777-346ER International Apex,8,49,40,147,244,259.7,212,26,5,5
+b77w_kenya_airways,b77w,Boeing 777-300ER,Kenya Airways,Boeing 777-3U8ER,0,28,0,372,400,259.7,212,42,7,8
+b77w_klm,b77w,Boeing 777-300ER,KLM,Boeing 777-306ER,0,35,24,322,381,259.7,212,40,7,8
+b77w_korean_air_1,b77w,Boeing 777-300ER,Korean Air,Boeing 777-3B5ER HL8216,0,40,40,248,328,259.7,212,34,6,7
+b77w_korean_air_2,b77w,Boeing 777-300ER,Korean Air,Boeing 777-3B5ER Kosmo Suites 2,8,42,0,227,277,259.7,212,29,5,6
+b77w_korean_air_3,b77w,Boeing 777-300ER,Korean Air,Boeing 777-3B5ER Kosmo Suites,8,56,0,227,291,259.7,212,31,6,6
+b77w_kuwait_airways,b77w,Boeing 777-300ER,Kuwait Airways,Boeing 777-369ER,8,36,54,236,334,259.7,212,35,6,7
+b77w_latam,b77w,Boeing 777-300ER,LATAM,Boeing 777-32WER 2019 cabin iteration,0,38,0,372,410,259.7,212,43,8,8
+b77w_philippine_airlines_1,b77w,Boeing 777-300ER,Philippine Airlines,Boeing 777-3F6ER,0,42,0,328,370,259.7,212,39,7,8
+b77w_philippine_airlines_2,b77w,Boeing 777-300ER,Philippine Airlines,Boeing 777-3U3ER,0,26,0,367,393,259.7,212,41,7,8
+b77w_pia_1,b77w,Boeing 777-300ER,PIA,Boeing 777-340ER,0,35,0,358,393,259.7,212,41,7,8
+b77w_pia_2,b77w,Boeing 777-300ER,PIA,Boeing 777-3Q8ER,0,18,40,384,442,259.7,212,46,8,9
+b77w_qatar_airways_1,b77w,Boeing 777-300ER,Qatar Airways,Boeing 777-300ER Qsuites,0,24,0,388,412,259.7,212,43,8,9
+b77w_qatar_airways_2,b77w,Boeing 777-300ER,Qatar Airways,Boeing 777-3DZER MiniPods,0,24,0,388,412,259.7,212,43,8,9
+b77w_qatar_airways_3,b77w,Boeing 777-300ER,Qatar Airways,Boeing 777-3DZER Qsuites,0,42,0,312,354,259.7,212,37,7,7
+b77w_qatar_airways_4,b77w,Boeing 777-300ER,Qatar Airways,Boeing 777-3DZER MiniPods,0,42,0,316,358,259.7,212,38,7,7
+b77w_qatar_airways_5,b77w,Boeing 777-300ER,Qatar Airways,Boeing 777-3ZGER Super Diamond,0,37,24,278,339,259.7,212,36,6,7
+b77w_qatar_airways_6,b77w,Boeing 777-300ER,Qatar Airways,Boeing 777-367ER Cirrus II,6,53,34,201,294,259.7,212,31,6,6
+b77w_saudia_1,b77w,Boeing 777-300ER,Saudia,Boeing 777-368ER,0,30,0,383,413,259.7,212,43,8,9
+b77w_saudia_2,b77w,Boeing 777-300ER,Saudia,Boeing 777-368ER,0,12,0,393,405,259.7,212,42,7,8
+b77w_saudia_3,b77w,Boeing 777-300ER,Saudia,Boeing 777-368ER,0,30,0,351,381,259.7,212,40,7,8
+b77w_saudia_4,b77w,Boeing 777-300ER,Saudia,Boeing 777-368ER,12,36,0,242,290,259.7,212,30,5,6
+b77w_saudia_5,b77w,Boeing 777-300ER,Saudia,Boeing 777-368ER,0,30,0,383,413,259.7,212,43,8,9
+b77w_saudia_6,b77w,Boeing 777-300ER,Saudia,Boeing 777-300ER Air Atlanta Europe,0,14,0,478,492,259.7,212,51,9,10
+b77w_saudia_7,b77w,Boeing 777-300ER,Saudia,Boeing 777-368ER,0,12,0,433,445,259.7,212,47,8,9
+b77w_singapore_airlines,b77w,Boeing 777-300ER,Singapore Airlines,Boeing 777-312ER,4,48,28,184,264,259.7,212,28,5,5
+b77w_swiss,b77w,Boeing 777-300ER,Swiss,Boeing 777-3DEER,8,62,24,226,320,259.7,212,34,6,7
+b77w_taag_angola_airlines_1,b77w,Boeing 777-300ER,TAAG Angola Airlines,Boeing 777-3M2ER,12,56,0,224,292,259.7,212,31,6,6
+b77w_taag_angola_airlines_2,b77w,Boeing 777-300ER,TAAG Angola Airlines,Boeing 777-3M2ER,8,53,0,229,290,259.7,212,30,5,6
+b77w_thai_airways_1,b77w,Boeing 777-300ER,Thai Airways,Boeing 777-3ALER,0,42,0,306,348,259.7,212,36,6,7
+b77w_thai_airways_2,b77w,Boeing 777-300ER,Thai Airways,Boeing 777-300ER,8,40,0,255,303,259.7,212,32,6,6
+b77w_trinity_airways_1,b77w,Boeing 777-300ER,Trinity Airways,Boeing 777-367ER HL8706,6,53,34,201,294,259.7,212,31,6,6
+b77w_trinity_airways_2,b77w,Boeing 777-300ER,Trinity Airways,Boeing 777-367ER HL8707,0,40,32,296,368,259.7,212,39,7,8
+b77w_turkish_airlines_1,b77w,Boeing 777-300ER,Turkish Airlines,Boeing 777-3F2ER,0,49,0,300,349,259.7,212,37,7,7
+b77w_turkish_airlines_2,b77w,Boeing 777-300ER,Turkish Airlines,Boeing 777-36NER,0,28,0,372,400,259.7,212,42,7,8
+b77w_turkmenistan_airlines,b77w,Boeing 777-300ER,Turkmenistan Airlines,Boeing 777-367ER,0,40,32,296,368,259.7,212,39,7,8
+b77w_united_airlines,b77w,Boeing 777-300ER,United Airlines,Boeing 777-322ER Polaris,0,60,24,266,350,259.7,212,37,7,7
+b788_aeromexico,b788,Boeing 787-8,Aeroméxico,Boeing 787-8,0,32,0,211,243,207.7,181,26,5,5
+b788_air_austral,b788,Boeing 787-8,Air Austral,Boeing 787-8,0,18,0,244,262,207.7,181,28,5,5
+b788_air_canada,b788,Boeing 787-8,Air Canada,Boeing 787-8,0,20,21,214,255,207.7,181,27,5,5
+b788_air_europa_1,b788,Boeing 787-8,Air Europa,Boeing 787-8,0,22,0,271,293,207.7,181,31,6,6
+b788_air_europa_2,b788,Boeing 787-8,Air Europa,Boeing 787-8 EC-NVZ/NXA/NZG,0,32,0,259,291,207.7,181,31,6,6
+b788_air_india_1,b788,Boeing 787-8,Air India,Boeing 787-8,0,18,0,238,256,207.7,181,27,5,5
+b788_air_india_2,b788,Boeing 787-8,Air India,Boeing 787-8,0,18,0,241,259,207.7,181,27,5,5
+b788_air_india_3,b788,Boeing 787-8,Air India,Boeing 787-8 2026 cabin iteration,0,20,25,205,250,207.7,181,26,5,5
+b788_air_tanzania,b788,Boeing 787-8,Air Tanzania,Boeing 787-8,0,22,0,240,262,207.7,181,28,5,5
+b788_american_airlines_1,b788,Boeing 787-8,American Airlines,Boeing 787-8 Concept D,0,20,28,186,234,207.7,181,25,5,5
+b788_american_airlines_2,b788,Boeing 787-8,American Airlines,Boeing 787-8 Super Diamond,0,20,28,186,234,207.7,181,25,5,5
+b788_ana_1,b788,Boeing 787-8,ANA,Boeing 787-8 International,0,32,14,138,184,207.7,181,20,4,4
+b788_ana_2,b788,Boeing 787-8,ANA,Boeing 787-8 International,0,42,0,198,240,207.7,181,25,5,5
+b788_ana_3,b788,Boeing 787-8,ANA,Boeing 787-8 Domestic,0,12,0,323,335,207.7,181,35,6,7
+b788_avianca,b788,Boeing 787-8,Avianca,Boeing 787-8,0,20,0,271,291,207.7,181,31,6,6
+b788_azerbaijan_airlines,b788,Boeing 787-8,Azerbaijan Airlines,Boeing 787-8,0,18,35,157,210,207.7,181,22,4,4
+b788_biman_bangladesh_airlines,b788,Boeing 787-8,Biman Bangladesh Airlines,Boeing 787-8,0,24,0,247,271,207.7,181,29,5,6
+b788_british_airways,b788,Boeing 787-8,British Airways,Boeing 787-8 2024 cabin iteration,0,31,37,136,204,207.7,181,22,4,4
+b788_el_al,b788,Boeing 787-8,El Al,Boeing 787-8,0,20,35,183,238,207.7,181,25,5,5
+b788_ethiopian_1,b788,Boeing 787-8,Ethiopian,Boeing 787-8 Aura Lite,0,24,0,246,270,207.7,181,28,5,6
+b788_ethiopian_2,b788,Boeing 787-8,Ethiopian,Boeing 787-8 Diamond Parallel,0,24,0,246,270,207.7,181,28,5,6
+b788_hainan_airlines,b788,Boeing 787-8,Hainan Airlines,Boeing 787-8 Aura Lite,0,36,0,177,213,207.7,181,23,4,4
+b788_japan_airlines_1,b788,Boeing 787-8,Japan Airlines,Boeing 787-8 International Shell Flat Neo,0,30,0,176,206,207.7,181,22,4,4
+b788_japan_airlines_2,b788,Boeing 787-8,Japan Airlines,Boeing 787-8 International Apex,0,30,0,156,186,207.7,181,20,4,4
+b788_japan_airlines_3,b788,Boeing 787-8,Japan Airlines,Boeing 787-8 Domestic,6,58,0,227,291,207.7,181,31,6,6
+b788_jetstar_1,b788,Boeing 787-8,Jetstar,Boeing 787-8,0,21,0,314,335,207.7,181,35,6,7
+b788_jetstar_2,b788,Boeing 787-8,Jetstar,Boeing 787-8 2026 iteration,0,44,0,281,325,207.7,181,34,6,7
+b788_kenya_airways,b788,Boeing 787-8,Kenya Airways,Boeing 787-8,0,30,0,204,234,207.7,181,25,5,5
+b788_latam_1,b788,Boeing 787-8,LATAM,Boeing 787-8 2012 cabin iteration,0,30,0,217,247,207.7,181,26,5,5
+b788_latam_2,b788,Boeing 787-8,LATAM,Boeing 787-8 2025 cabin iteration,0,20,0,251,271,207.7,181,29,5,6
+b788_lot_polish_airlines,b788,Boeing 787-8,LOT Polish Airlines,Boeing 787-8,0,18,21,213,252,207.7,181,27,5,5
+b788_qatar_airways_1,b788,Boeing 787-8,Qatar Airways,Boeing 787-8 Super Diamond,0,22,0,232,254,207.7,181,27,5,5
+b788_qatar_airways_2,b788,Boeing 787-8,Qatar Airways,Boeing 787-8 Apex,0,18,0,249,267,207.7,181,28,5,6
+b788_royal_air_maroc_1,b788,Boeing 787-8,Royal Air Maroc,Boeing 787-8,0,18,0,256,274,207.7,181,29,5,6
+b788_royal_air_maroc_2,b788,Boeing 787-8,Royal Air Maroc,Boeing 787-8 CN-RHU,4,18,0,215,237,207.7,181,25,5,5
+b788_royal_brunei_airlines,b788,Boeing 787-8,Royal Brunei Airlines,Boeing 787-8,0,18,0,236,254,207.7,181,27,5,5
+b788_royal_jordanian,b788,Boeing 787-8,Royal Jordanian,Boeing 787-8,0,24,0,246,270,207.7,181,28,5,6
+b788_scoot_1,b788,Boeing 787-8,Scoot,Boeing 787-8,0,21,0,314,335,207.7,181,35,6,7
+b788_scoot_2,b788,Boeing 787-8,Scoot,Boeing 787-8,0,18,0,311,329,207.7,181,35,6,7
+b788_thai_airways_1,b788,Boeing 787-8,Thai Airways,Boeing 787-8,0,22,0,234,256,207.7,181,27,5,5
+b788_thai_airways_2,b788,Boeing 787-8,Thai Airways,Boeing 787-8,0,18,0,248,266,207.7,181,28,5,6
+b788_tui_airways_1,b788,Boeing 787-8,TUI Airways,Boeing 787-8 UK,0,47,0,253,300,207.7,181,32,6,6
+b788_tui_airways_2,b788,Boeing 787-8,TUI Airways,Boeing 787-8 NL,0,25,0,280,305,207.7,181,32,6,6
+b788_united_airlines,b788,Boeing 787-8,United Airlines,Boeing 787-8 Polaris,0,28,21,194,243,207.7,181,26,5,5
+b788_uzbekistan_airways_1,b788,Boeing 787-8,Uzbekistan Airways,Boeing 787-8,0,24,0,222,246,207.7,181,26,5,5
+b788_uzbekistan_airways_2,b788,Boeing 787-8,Uzbekistan Airways,Boeing 787-8 Diamond,0,24,0,246,270,207.7,181,28,5,6
+b788_xiamenair,b788,Boeing 787-8,XiamenAir,Boeing 787-8 Aura Lite,4,18,0,215,237,207.7,181,25,5,5
+b788_zipair,b788,Boeing 787-8,Zipair,Boeing 787-8,0,18,0,272,290,207.7,181,30,5,6
+b789_aeromexico,b789,Boeing 787-9,Aeroméxico,Boeing 787-9,0,36,0,238,274,230,200,29,5,6
+b789_air_canada,b789,Boeing 787-9,Air Canada,Boeing 787-9,0,30,21,247,298,230,200,31,6,6
+b789_air_china,b789,Boeing 787-9,Air China,Boeing 787-9,0,30,34,229,293,230,200,31,6,6
+b789_air_europa_1,b789,Boeing 787-9,Air Europa,Boeing 787-9,0,30,0,303,333,230,200,35,6,7
+b789_air_europa_2,b789,Boeing 787-9,Air Europa,Boeing 787-9,0,32,0,307,339,230,200,36,6,7
+b789_air_europa_3,b789,Boeing 787-9,Air Europa,Boeing 787-9 EC-OGY,0,28,0,287,315,230,200,33,6,7
+b789_air_france,b789,Boeing 787-9,Air France,Boeing 787-9,0,30,21,228,279,230,200,29,5,6
+b789_air_india_1,b789,Boeing 787-9,Air India,Boeing 787-9 Former Vistara,0,30,21,248,299,230,200,31,6,6
+b789_air_india_2,b789,Boeing 787-9,Air India,Boeing 787-9 2026 cabin iteration,0,30,28,238,296,230,200,31,6,6
+b789_air_new_zealand_1,b789,Boeing 787-9,Air New Zealand,Boeing 787-9,0,18,21,263,302,230,200,32,6,6
+b789_air_new_zealand_2,b789,Boeing 787-9,Air New Zealand,Boeing 787-9,0,27,33,215,275,230,200,29,5,6
+b789_air_new_zealand_3,b789,Boeing 787-9,Air New Zealand,Boeing 787-9,0,26,33,213,272,230,200,29,5,6
+b789_air_new_zealand_4,b789,Boeing 787-9,Air New Zealand,Boeing 787-9,0,42,52,120,214,230,200,23,4,4
+b789_air_new_zealand_5,b789,Boeing 787-9,Air New Zealand,Boeing 787-9,0,42,52,125,219,230,200,23,4,5
+b789_air_premia_1,b789,Boeing 787-9,Air Premia,Boeing 787-9,0,0,56,253,309,230,200,32,6,6
+b789_air_premia_2,b789,Boeing 787-9,Air Premia,Boeing 787-9,0,0,56,264,320,230,200,34,6,7
+b789_air_premia_3,b789,Boeing 787-9,Air Premia,Boeing 787-9,0,35,0,309,344,230,200,36,6,7
+b789_air_tahiti_nui,b789,Boeing 787-9,Air Tahiti Nui,Boeing 787-9,0,30,32,232,294,230,200,31,6,6
+b789_alaska_airlines,b789,Boeing 787-9,Alaska Airlines,Boeing 787-9,0,34,0,266,300,230,200,32,6,6
+b789_american_airlines_1,b789,Boeing 787-9,American Airlines,Boeing 787-9 Super Diamond,0,30,21,234,285,230,200,30,5,6
+b789_american_airlines_2,b789,Boeing 787-9,American Airlines,Boeing 787-9 Flagship Suites,0,51,32,161,244,230,200,26,5,5
+b789_ana_1,b789,Boeing 787-9,ANA,Boeing 787-9 International,0,48,21,146,215,230,200,23,4,4
+b789_ana_2,b789,Boeing 787-9,ANA,Boeing 787-9 International,0,40,14,192,246,230,200,26,5,5
+b789_ana_3,b789,Boeing 787-9,ANA,Boeing 787-9 Domestic,0,18,0,377,395,230,200,41,7,8
+b789_ana_4,b789,Boeing 787-9,ANA,Boeing 787-9 Domestic,0,28,0,347,375,230,200,39,7,8
+b789_ana_5,b789,Boeing 787-9,ANA,Boeing 787-9 The Room FX,0,48,21,137,206,230,200,22,4,4
+b789_austrian_airlines,b789,Boeing 787-9,Austrian Airlines,Boeing 787-9,0,26,21,247,294,230,200,31,6,6
+b789_biman_bangladesh_airlines,b789,Boeing 787-9,Biman Bangladesh Airlines,Boeing 787-9,0,30,21,247,298,230,200,31,6,6
+b789_british_airways_1,b789,Boeing 787-9,British Airways,Boeing 787-9 2015 cabin iteration,8,42,39,127,216,230,200,23,4,4
+b789_british_airways_2,b789,Boeing 787-9,British Airways,Boeing 787-9 2026 cabin iteration,8,38,39,130,215,230,200,23,4,4
+b789_china_eastern,b789,Boeing 787-9,China Eastern,Boeing 787-9,0,30,28,227,285,230,200,30,5,6
+b789_china_southern_1,b789,Boeing 787-9,China Southern,Boeing 787-9 Vantage XL,0,28,0,269,297,230,200,31,6,6
+b789_china_southern_2,b789,Boeing 787-9,China Southern,Boeing 787-9 Vantage XL,0,28,0,269,297,230,200,31,6,6
+b789_china_southern_3,b789,Boeing 787-9,China Southern,Boeing 787-9 Vantage XL,0,28,28,220,276,230,200,29,5,6
+b789_egyptair,b789,Boeing 787-9,Egyptair,Boeing 787-9,0,30,0,279,309,230,200,32,6,6
+b789_el_al_1,b789,Boeing 787-9,El Al,Boeing 787-9,0,32,35,204,271,230,200,29,5,6
+b789_el_al_2,b789,Boeing 787-9,El Al,Boeing 787-9 4X-EDN,0,30,34,229,293,230,200,31,6,6
+b789_ethiopian_1,b789,Boeing 787-9,Ethiopian,Boeing 787-9 Diamond Parallel,0,30,0,285,315,230,200,33,6,7
+b789_ethiopian_2,b789,Boeing 787-9,Ethiopian,Boeing 787-9 Super Diamond,0,30,0,285,315,230,200,33,6,7
+b789_etihad_airways_1,b789,Boeing 787-9,Etihad Airways,Boeing 787-9 2015 cabin iteration,8,28,0,190,226,230,200,24,4,5
+b789_etihad_airways_2,b789,Boeing 787-9,Etihad Airways,Boeing 787-9 2015 cabin iteration,0,28,0,262,290,230,200,30,5,6
+b789_etihad_airways_3,b789,Boeing 787-9,Etihad Airways,Boeing 787-9 2024 cabin iteration,0,32,0,271,303,230,200,32,6,6
+b789_etihad_airways_4,b789,Boeing 787-9,Etihad Airways,Boeing 787-9 2026 cabin iteration,0,28,0,271,299,230,200,31,6,6
+b789_eva_air_1,b789,Boeing 787-9,EVA Air,Boeing 787-9,0,26,0,278,304,230,200,32,6,6
+b789_eva_air_2,b789,Boeing 787-9,EVA Air,Boeing 787-9,0,26,28,224,278,230,200,29,5,6
+b789_gulf_air,b789,Boeing 787-9,Gulf Air,Boeing 787-9,0,26,0,256,282,230,200,30,5,6
+b789_hainan_airlines_1,b789,Boeing 787-9,Hainan Airlines,Boeing 787-9 Aura Lite,0,30,0,259,289,230,200,30,5,6
+b789_hainan_airlines_2,b789,Boeing 787-9,Hainan Airlines,Boeing 787-9 Cirrus III,0,30,0,262,292,230,200,31,6,6
+b789_hainan_airlines_3,b789,Boeing 787-9,Hainan Airlines,Boeing 787-9 Dream Feather interior,0,26,21,247,294,230,200,31,6,6
+b789_indigo,b789,Boeing 787-9,IndiGo,Boeing 787-9,0,56,0,282,338,230,200,35,6,7
+b789_japan_airlines_1,b789,Boeing 787-9,Japan Airlines,Boeing 787-9 International Apex,0,44,35,116,195,230,200,21,4,4
+b789_japan_airlines_2,b789,Boeing 787-9,Japan Airlines,Boeing 787-9 International Sky Suite III,0,52,35,116,203,230,200,21,4,4
+b789_japan_airlines_3,b789,Boeing 787-9,Japan Airlines,Boeing 787-9 International Sky Suite III,0,28,21,190,239,230,200,25,5,5
+b789_juneyao_air,b789,Boeing 787-9,Juneyao Air,Boeing 787-9,0,29,0,295,324,230,200,34,6,7
+b789_klm,b789,Boeing 787-9,KLM,Boeing 787-9,0,30,21,224,275,230,200,29,5,6
+b789_korean_air_1,b789,Boeing 787-9,Korean Air,Boeing 787-9,0,24,0,245,269,230,200,28,5,6
+b789_korean_air_2,b789,Boeing 787-9,Korean Air,Boeing 787-9,0,24,0,254,278,230,200,29,5,6
+b789_latam_1,b789,Boeing 787-9,LATAM,Boeing 787-9 2015 cabin iteration,0,30,0,277,307,230,200,32,6,6
+b789_latam_2,b789,Boeing 787-9,LATAM,Boeing 787-9 2019 cabin iteration,0,30,0,273,303,230,200,32,6,6
+b789_latam_3,b789,Boeing 787-9,LATAM,Boeing 787-9 2026 cabin iteration,0,30,0,273,303,230,200,32,6,6
+b789_lot_polish_airlines,b789,Boeing 787-9,LOT Polish Airlines,Boeing 787-9,0,24,21,249,294,230,200,31,6,6
+b789_lufthansa_1,b789,Boeing 787-9,Lufthansa,Boeing 787-9,0,26,21,247,294,230,200,31,6,6
+b789_lufthansa_2,b789,Boeing 787-9,Lufthansa,Boeing 787-9 Allegris,0,28,28,231,287,230,200,30,5,6
+b789_mongolian_airlines,b789,Boeing 787-9,Mongolian Airlines,Boeing 787-9,0,30,36,226,292,230,200,31,6,6
+b789_neos_1,b789,Boeing 787-9,Neos,Boeing 787-9,0,28,0,331,359,230,200,38,7,7
+b789_neos_2,b789,Boeing 787-9,Neos,Boeing 787-9,0,28,0,327,355,230,200,37,7,7
+b789_norse_atlantic_airways,b789,Boeing 787-9,Norse Atlantic Airways,Boeing 787-9,0,0,56,282,338,230,200,35,6,7
+b789_oman_air_1,b789,Boeing 787-9,Oman Air,Boeing 787-9,0,30,0,258,288,230,200,30,5,6
+b789_oman_air_2,b789,Boeing 787-9,Oman Air,Boeing 787-9,8,24,0,232,264,230,200,28,5,5
+b789_qantas,b789,Boeing 787-9,Qantas,Boeing 787-9,0,42,28,166,236,230,200,25,5,5
+b789_qatar_airways,b789,Boeing 787-9,Qatar Airways,Boeing 787-9 Adient Ascent,0,30,0,281,311,230,200,33,6,6
+b789_riyadh_air_1,b789,Boeing 787-9,Riyadh Air,Boeing 787-9,0,28,39,223,290,230,200,30,5,6
+b789_riyadh_air_2,b789,Boeing 787-9,Riyadh Air,Boeing 787-9 HZ-RXX,0,30,0,258,288,230,200,30,5,6
+b789_royal_air_maroc_1,b789,Boeing 787-9,Royal Air Maroc,Boeing 787-9,0,26,0,276,302,230,200,32,6,6
+b789_royal_air_maroc_2,b789,Boeing 787-9,Royal Air Maroc,Boeing 787-9 CN-RHA/B,0,16,28,276,320,230,200,34,6,7
+b789_royal_jordanian,b789,Boeing 787-9,Royal Jordanian,Boeing 787-9,0,32,0,280,312,230,200,33,6,6
+b789_saudia,b789,Boeing 787-9,Saudia,Boeing 787-9,0,24,0,274,298,230,200,31,6,6
+b789_scoot,b789,Boeing 787-9,Scoot,Boeing 787-9,0,35,0,343,378,230,200,40,7,8
+b789_shanghai_airlines,b789,Boeing 787-9,Shanghai Airlines,Boeing 787-9,0,30,28,227,285,230,200,30,5,6
+b789_taag_angola_airlines_1,b789,Boeing 787-9,TAAG Angola Airlines,Boeing 787-9,0,16,21,276,313,230,200,33,6,6
+b789_taag_angola_airlines_2,b789,Boeing 787-9,TAAG Angola Airlines,Boeing 787-9,0,63,0,282,345,230,200,36,6,7
+b789_thai_airways_1,b789,Boeing 787-9,Thai Airways,Boeing 787-9,0,30,0,268,298,230,200,31,6,6
+b789_thai_airways_2,b789,Boeing 787-9,Thai Airways,Boeing 787-9,0,30,0,262,292,230,200,31,6,6
+b789_tui_airways,b789,Boeing 787-9,TUI Airways,Boeing 787-9 SE UK,0,63,0,282,345,230,200,36,6,7
+b789_turkish_airlines,b789,Boeing 787-9,Turkish Airlines,Boeing 787-9,0,30,0,270,300,230,200,32,6,6
+b789_united_airlines_1,b789,Boeing 787-9,United Airlines,Boeing 787-9 Polaris,0,48,21,188,257,230,200,27,5,5
+b789_united_airlines_2,b789,Boeing 787-9,United Airlines,Boeing 787-9 Elevated interiors,0,64,35,123,222,230,200,23,4,5
+b789_vietnam_airlines_1,b789,Boeing 787-9,Vietnam Airlines,Boeing 787-9,0,28,35,211,274,230,200,29,5,6
+b789_vietnam_airlines_2,b789,Boeing 787-9,Vietnam Airlines,Boeing 787-9,0,28,0,283,311,230,200,33,6,6
+b789_virgin_atlantic,b789,Boeing 787-9,Virgin Atlantic,Boeing 787-9,0,31,35,192,258,230,200,27,5,5
+b789_westjet,b789,Boeing 787-9,WestJet,Boeing 787-9,0,16,28,276,320,230,200,34,6,7
+b789_xiamenair,b789,Boeing 787-9,XiamenAir,Boeing 787-9 Super Diamond,0,30,0,257,287,230,200,30,5,6
+crj9_air_canada,crj9,Bombardier CRJ-900,Air Canada,Bombardier CRJ-900,0,12,0,64,76,40.7,76,5,1,2
+crj9_american_airlines_1,crj9,Bombardier CRJ-900,American Airlines,Bombardier CRJ-900 operated by PSA,0,12,0,64,76,40.7,76,5,1,2
+crj9_american_airlines_2,crj9,Bombardier CRJ-900,American Airlines,Bombardier CRJ-900 2025 cabin iteration,0,12,0,64,76,40.7,76,5,1,2
+crj9_china_express,crj9,Bombardier CRJ-900,China Express,Bombardier CRJ-900,0,3,0,86,89,40.7,76,6,1,2
+crj9_delta_air_lines_1,crj9,Bombardier CRJ-900,Delta Air Lines,Bombardier CRJ-900 Endeavor / SkyWest,0,12,0,64,76,40.7,76,5,1,2
+crj9_delta_air_lines_2,crj9,Bombardier CRJ-900,Delta Air Lines,Bombardier CRJ-900 SkyWest,0,12,0,58,70,40.7,76,5,1,1
+crj9_rwandair,crj9,Bombardier CRJ-900,RwandAir,Bombardier CRJ-900,0,7,0,68,75,40.7,76,5,1,2
+crj9_sas_1,crj9,Bombardier CRJ-900,SAS,Bombardier CRJ-900,0,0,0,90,90,40.7,76,6,1,2
+crj9_sas_2,crj9,Bombardier CRJ-900,SAS,Bombardier CRJ-900,0,0,0,88,88,40.7,76,6,1,2
+crj9_uganda_airlines,crj9,Bombardier CRJ-900,Uganda Airlines,Bombardier CRJ-900,0,12,0,64,76,40.7,76,5,1,2
+e145_air_peace,e145,Embraer 145,Air Peace,Embraer 145,0,0,0,50,50,25.9,59,3,1,1
+e145_airlink,e145,Embraer 145,Airlink,Embraer 140LR,0,0,0,44,44,25.9,59,3,1,1
+e145_american_airlines,e145,Embraer 145,American Airlines,Embraer 145LR,0,0,0,50,50,25.9,59,3,1,1
+e145_jsx,e145,Embraer 145,JSX,Embraer 145,0,0,0,30,30,25.9,59,2,1,1
+e145_loganair,e145,Embraer 145,Loganair,Embraer 145,0,0,0,49,49,25.9,59,3,1,1
+e145_sunrise_airways,e145,Embraer 145,Sunrise Airways,Embraer 145,0,0,0,50,50,25.9,59,3,1,1
+e145_united_airlines,e145,Embraer 145,United Airlines,Embraer 145 6 Economy Plus seats,0,0,0,50,50,25.9,59,3,1,1
+e170_air_france,e170,Embraer E170,Air France,Embraer 170,0,0,0,76,76,41.0,71,5,1,2
+e170_airlink,e170,Embraer E170,Airlink,Embraer 170LR,0,6,0,68,74,41.0,71,5,1,2
+e170_american_airlines,e170,Embraer E170,American Airlines,Embraer 170LR,0,12,0,53,65,41.0,71,4,1,1
+e170_delta_air_lines,e170,Embraer E170,Delta Air Lines,Embraer 170LR Republic,0,9,0,60,69,41.0,71,5,1,1
+e170_japan_airlines,e170,Embraer E170,Japan Airlines,Embraer 170,0,0,0,76,76,41.0,71,5,1,2
+e170_lot_polish_airlines,e170,Embraer E170,LOT Polish Airlines,Embraer 170,0,0,0,76,76,41.0,71,5,1,2
+e170_united_airlines,e170,Embraer E170,United Airlines,Embraer 170 16 Economy Plus seats,0,6,0,64,70,41.0,71,5,1,1
+e75l_aeroitalia,e75l,Embraer E175,Aeroitalia,Embraer 175STD,0,0,0,88,88,43.5,76,6,1,2
+e75l_air_canada,e75l,Embraer E175,Air Canada,Embraer 175,0,12,0,64,76,43.5,76,5,1,2
+e75l_alaska_airlines,e75l,Embraer E175,Alaska Airlines,Embraer 175,0,12,0,64,76,43.5,76,5,1,2
+e75l_american_airlines,e75l,Embraer E175,American Airlines,Embraer 175LR 2013 cabin iteration,0,12,0,64,76,43.5,76,5,1,2
+e75l_bermudair,e75l,Embraer E175,BermudAir,Embraer 175,0,12,0,68,80,43.5,76,5,1,2
+e75l_delta_air_lines_1,e75l,Embraer E175,Delta Air Lines,Embraer 175LR Republic / SkyWest,0,12,0,64,76,43.5,76,5,1,2
+e75l_delta_air_lines_2,e75l,Embraer E175,Delta Air Lines,Embraer 175LL SkyWest,0,12,0,58,70,43.5,76,5,1,1
+e75l_klm,e75l,Embraer E175,KLM,Embraer 175,0,0,0,88,88,43.5,76,6,1,2
+e75l_lot_polish_airlines_1,e75l,Embraer E175,LOT Polish Airlines,Embraer 175,0,0,0,82,82,43.5,76,5,1,2
+e75l_lot_polish_airlines_2,e75l,Embraer E175,LOT Polish Airlines,Embraer 175,0,0,0,88,88,43.5,76,6,1,2
+e75l_united_airlines_1,e75l,Embraer E175,United Airlines,Embraer 175 SC 32 Economy Plus seats,0,12,0,58,70,43.5,76,5,1,1
+e75l_united_airlines_2,e75l,Embraer E175,United Airlines,Embraer 175 16 Economy Plus seats,0,12,0,64,76,43.5,76,5,1,2
+e190_aeroitalia,e190,Embraer E190,Aeroitalia,Embraer 190SR,0,0,0,100,100,49.7,87,6,1,2
+e190_aerolineas_argentinas,e190,Embraer E190,Aerolíneas Argentinas,Embraer 190,0,8,0,88,96,49.7,87,6,1,2
+e190_aeromexico,e190,Embraer E190,Aeroméxico,Embraer 190,0,11,0,88,99,49.7,87,6,1,2
+e190_air_cairo,e190,Embraer E190,Air Cairo,Embraer 190,0,0,0,114,114,49.7,87,7,2,2
+e190_air_dolomiti,e190,Embraer E190,Air Dolomiti,Embraer 190,0,0,0,108,108,49.7,87,7,2,2
+e190_air_france_1,e190,Embraer E190,Air France,Embraer 190STD,0,0,0,110,110,49.7,87,7,2,2
+e190_air_france_2,e190,Embraer E190,Air France,Embraer 190,0,0,0,100,100,49.7,87,6,1,2
+e190_air_peace_1,e190,Embraer E190,Air Peace,Embraer 190,0,12,0,84,96,49.7,87,6,1,2
+e190_air_peace_2,e190,Embraer E190,Air Peace,Embraer 190,0,11,0,88,99,49.7,87,6,1,2
+e190_airlink_1,e190,Embraer E190,Airlink,Embraer 190,0,6,0,92,98,49.7,87,6,1,2
+e190_airlink_2,e190,Embraer E190,Airlink,Embraer 190,0,11,0,88,99,49.7,87,6,1,2
+e190_azerbaijan_airlines,e190,Embraer E190,Azerbaijan Airlines,Embraer 190,0,0,0,106,106,49.7,87,7,2,2
+e190_bermudair,e190,Embraer E190,BermudAir,Embraer 190,0,8,0,88,96,49.7,87,6,1,2
+e190_breeze_airways,e190,Embraer E190,Breeze Airways,Embraer 190,0,0,0,108,108,49.7,87,7,2,2
+e190_british_airways,e190,Embraer E190,British Airways,Embraer 190LR BA Cityflyer,0,0,0,106,106,49.7,87,7,2,2
+e190_bulgaria_air,e190,Embraer E190,Bulgaria Air,Embraer 190,0,0,0,108,108,49.7,87,7,2,2
+e190_finnair,e190,Embraer E190,Finnair,Embraer 190LR,0,0,0,100,100,49.7,87,6,1,2
+e190_helvetic_airways,e190,Embraer E190,Helvetic Airways,Embraer 190,0,0,0,112,112,49.7,87,7,2,2
+e190_japan_airlines,e190,Embraer E190,Japan Airlines,Embraer 190,0,15,0,80,95,49.7,87,6,1,2
+e190_kenya_airways,e190,Embraer E190,Kenya Airways,Embraer 190,0,12,0,84,96,49.7,87,6,1,2
+e190_klm,e190,Embraer E190,KLM,Embraer 190,0,0,0,100,100,49.7,87,6,1,2
+e190_lot_polish_airlines,e190,Embraer E190,LOT Polish Airlines,Embraer 190,0,0,0,106,106,49.7,87,7,2,2
+e190_qantas_1,e190,Embraer E190,Qantas,Embraer 190AR,0,10,0,84,94,49.7,87,6,1,2
+e190_qantas_2,e190,Embraer E190,Qantas,Embraer 190AR,0,9,0,88,97,49.7,87,6,1,2
+e190_royal_air_maroc,e190,Embraer E190,Royal Air Maroc,Embraer 190,0,12,0,84,96,49.7,87,6,1,2
+e190_tap_air_portugal,e190,Embraer E190,TAP Air Portugal,Embraer 190,0,0,0,106,106,49.7,87,7,2,2
+e190_tianjin_airlines,e190,Embraer E190,Tianjin Airlines,Embraer 190,0,0,0,106,106,49.7,87,7,2,2
+e195_air_dolomiti,e195,Embraer E195,Air Dolomiti,Embraer 195,0,0,0,120,120,53.0,92,7,2,2
+e195_air_serbia,e195,Embraer E195,Air Serbia,Embraer 195,0,0,0,118,118,53.0,92,7,2,2
+e195_airlink,e195,Embraer E195,Airlink,Embraer 195LR,0,11,0,96,107,53.0,92,7,2,2
+e195_arkia,e195,Embraer E195,Arkia,Embraer 195,0,0,0,122,122,53.0,92,8,2,3
+e195_austrian_airlines,e195,Embraer E195,Austrian Airlines,Embraer 195,0,0,0,120,120,53.0,92,7,2,2
+e195_azul,e195,Embraer E195,Azul,Embraer 195,0,0,0,118,118,53.0,92,7,2,2
+e195_helvetic_airways,e195,Embraer E195,Helvetic Airways,Embraer 195,0,0,0,122,122,53.0,92,8,2,3
+e195_lot_polish_airlines_1,e195,Embraer E195,LOT Polish Airlines,Embraer 195,0,0,0,112,112,53.0,92,7,2,2
+e195_lot_polish_airlines_2,e195,Embraer E195,LOT Polish Airlines,Embraer 195,0,0,0,118,118,53.0,92,7,2,2
+e195_lot_polish_airlines_3,e195,Embraer E195,LOT Polish Airlines,Embraer 195 SP-LNO,0,0,0,118,118,53.0,92,7,2,2
+e195_sas,e195,Embraer E195,SAS,Embraer 195,0,0,0,122,122,53.0,92,8,2,3
+e195_tap_air_portugal,e195,Embraer E195,TAP Air Portugal,Embraer 195,0,0,0,118,118,53.0,92,7,2,2
+e195_tianjin_airlines,e195,Embraer E195,Tianjin Airlines,Embraer 195,0,0,0,122,122,53.0,92,8,2,3

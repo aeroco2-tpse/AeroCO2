@@ -1,65 +1,52 @@
-def calculate_weight_saving(
-    quantity: float,
-    unit_mass: float,
-    reduction_percent: float
-) -> float:
+import openap
+import math
+WHOLE_UNITS = {"oven"}
+
+def default_oew(aircraft):
     """
-    Calculate the weight saving based on the number of components, their unit mass, and the reduction percentage.
+        input : str aircraft type
+        output : openap OEW
     """
-    if quantity < 0:
-        raise ValueError("Quantity cannot be negative")
+    return openap.prop.aircraft(aircraft)["oew"]
 
-    if unit_mass < 0:
-        raise ValueError("Unit mass cannot be negative")
 
-    if not 0 <= reduction_percent <= 100:
-        raise ValueError("Reduction must be between 0 and 100")
-
-    return (
-        quantity
-        * unit_mass
-        * reduction_percent / 100
-    )
-
-def calculate_total_weight_saving(selected_components):
+def adjusted_oew(baseline_oew, baseline_cabin_kg, adjusted_cabin_kg):
     """
-    Calculate the total weight saving for a list of selected components.
-
-    Args:
-        selected_components : Each dict should contain 'quantity', 'unit_mass', and 'reduction_percent'.
-    Returns:
-        float: Total weight saving in kg.
+        get the OEW after adjusted it's cabin.
     """
-    total_saving = 0.0
-    for component in selected_components:
-        saving = calculate_weight_saving(
-            quantity=component["quantity"],
-            unit_mass=component["unit_mass"],
-            reduction_percent=component["reduction_percent"]
-        )
-        total_saving += saving
-    return total_saving
+    return baseline_oew + adjusted_cabin_kg - baseline_cabin_kg
 
-def calculate_new_weight(old_weight, savings ):
-    """
-    Calculate the new weight based on the old weight.
-    
-    Parameters:
-    old_weight (float): The previous weight value.
-    savings (float): The amount by which to reduce the weight.
+def component_masses(components, config):
+    table = components[["component", "count_basis", "count_per_basis", "unit_mass"]].copy()
 
-    Returns:
-    float: The new weight value.
-    """
-    if old_weight <= 0:
-        raise ValueError("Old weight must be positive")
+    quantities = []
+    for _, row in table.iterrows():
+        attribute = row["count_basis"]
+        if not hasattr(config, attribute):
+            raise ValueError(f"Config has no attribute '{attribute}' for {row['component']}")
+        quantity = row["count_per_basis"] * getattr(config, attribute)
+        if row["component"] in WHOLE_UNITS:
+            quantity = math.ceil(quantity)
+        quantities.append(quantity)
 
-    if savings < 0:
-        raise ValueError("Savings cannot be negative")
+    table["quantity"] = quantities
+    table["mass_kg"] = table["quantity"] * table["unit_mass"]
+    return table
 
-    new_weight = old_weight - savings
+def adjust_component_masses (components, changes :dict[str,float]):
 
-    if new_weight < 0:
-        raise ValueError("New weight must be positive")
+    adjusted = components.copy()
+    for component, percent in changes.items():
+        if component not in adjusted["component"].values:
+            raise ValueError(f"Unknown component: {component}")
+        if percent < -100:
+            raise ValueError(f"{component}: cannot reduce by more than 100 %")
+        factor = 1 + percent/100
+        row = adjusted["component"]==component
+        adjusted.loc[row,"unit_mass"] = adjusted.loc [row,"unit_mass"] * factor
+    return adjusted
 
-    return new_weight
+
+def cabin_mass(components, cabinconfig):
+    table = component_masses(components, cabinconfig)
+    return float(table["mass_kg"].sum())

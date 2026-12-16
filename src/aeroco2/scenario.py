@@ -1,55 +1,37 @@
-
-import pandas as pd
-import openap
+from aeroco2.calculations import adjust_component_masses, adjusted_oew, cabin_mass
 from aeroco2.flight_model import simulate_flight
-from aeroco2.data_loader import load_flight_data
-from aeroco2.calculations import calculate_new_weight, calculate_weight_saving, calculate_total_weight_saving
-def compare_flight_scenarios(airplane: str, baseline_mass: float, flight_data: pd.DataFrame, selected_components: pd.DataFrame)-> dict:
+
+
+def compare_scenarios(baseline_config, components, flight, oew, payload, reserve,
+                      mass_changes=None, config_changes=None):
+    """Fly the same flight with the baseline cabin and an adjusted cabin.
+
+    mass_changes:   {"economy_seat": -10}   economy seats are 10 % lighter
+    config_changes: {"meal_trolleys": 25}   25 trolleys instead of the baseline number
     """
-    Compare the baseline flight scenario with a reduced mass scenario.
+    aircraft = baseline_config.aircraft
 
-    Args:
-        airplane (str): The type of airplane.
-        baseline_mass (float): The assumed takeoff mass in kg for the baseline scenario.
-        flight_data (pd.DataFrame): The flight data for the simulation.
-        selected_components (pd.DataFrame): DataFrame containing selected components and their weights.
-    Returns:
-        dict: A dictionary containing the results of both scenarios.
-    """
-    components = selected_components.to_dict(orient="records")
-    # Calulate the total weight sacing
-    weight_saving=calculate_total_weight_saving(components)
+    # 1. Adjusted cabin: a changed copy of the baseline
+    adjusted_config = baseline_config.copy_with(**(config_changes or {}))
+    adjusted_components = adjust_component_masses(components, mass_changes or {})
 
-    #Calculate new aircraft mass
-    new_mass = calculate_new_weight(baseline_mass, weight_saving)
-    if new_mass <= 0:
-        raise ValueError(f"New mass must be positive, got {new_mass}")
+    # 2. Cabin mass and OEW
+    baseline_cabin = cabin_mass(components, baseline_config)
+    adjusted_cabin = cabin_mass(adjusted_components, adjusted_config)
+    new_oew = adjusted_oew(oew, baseline_cabin, adjusted_cabin)
 
-    #Simulate baseline
-    baseline=simulate_flight(
-        airplane=airplane,
-        mass_takeoff_assumed=baseline_mass,
-        flight_data=flight_data
-    )
+    # 3. Same flight, payload and reserve for both
+    baseline = simulate_flight(aircraft, oew, flight, payload, reserve)
+    adjusted = simulate_flight(aircraft, new_oew, flight, payload, reserve)
 
-    #Simulate redced mass
-    scenario=simulate_flight(
-        airplane=airplane,
-        mass_takeoff_assumed=new_mass,
-        flight_data=flight_data
-    )   
-   
-   #Calculate savigns
-    fuel_saved=(baseline["fuel_consumed"] - scenario["fuel_consumed"])
-    co2_saved=(baseline["co2_emissions"] - scenario["co2_emissions"])
+    # 4. Add the cabin results
+    baseline.update(config=baseline_config, cabin_mass=baseline_cabin, oew=oew)
+    adjusted.update(config=adjusted_config, cabin_mass=adjusted_cabin, oew=new_oew)
+
     return {
         "baseline": baseline,
-        "scenario": scenario,
-        "weight_saving": weight_saving,
-        "new_mass": new_mass,
-        "baseline_mass": baseline_mass,
-        "fuel_saved": fuel_saved,
-        "co2_saved": co2_saved
+        "adjusted": adjusted,
+        "oew_saved": oew - new_oew,
+        "fuel_saved": baseline["fuel_consumed"] - adjusted["fuel_consumed"],
+        "co2_saved": baseline["co2_emissions"] - adjusted["co2_emissions"],
     }
-
-

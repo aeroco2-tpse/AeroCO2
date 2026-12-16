@@ -1,62 +1,49 @@
-
-import pandas as pd
 import openap
+import pandas as pd
 
-def simulate_flight(airplane: str, mass_takeoff_assumed: float, flight_data: pd.DataFrame):
-    """
-    Simulate a flight using the reference model.
 
-    Args:
-        airplane (str): The type of airplane (e.g., "A319").
-        mass_takeoff_assumed (float): The assumed takeoff mass in kg.
-    """
-    if mass_takeoff_assumed <= 0:
-            raise ValueError(f"mass_takeoff_assumed must be positive, got {mass_takeoff_assumed}")
-    
+def simulate_flight(airplane: str, oew: float, flight_data: pd.DataFrame,
+                    payload: float = 0, reserve: float = 0):
+    """Simulate a flight backwards, from landing to takeoff. Masses in kg."""
+    if oew <= 0:
+        raise ValueError(f"oew must be positive, got {oew}")
 
     fuelflow = openap.FuelFlow(airplane)
     emission = openap.Emission(ac=airplane)
 
-    mass_current = mass_takeoff_assumed
-    fuel_every_step = []
-    fuel_flow_every_step = []
+    result = flight_data.copy()
+    result["d_ts"] = result["t"].diff().shift(-1).fillna(0)     # seconds per row
 
-    for i, row in flight_data.iterrows():
-        ff = fuelflow.enroute(
-            mass=mass_current,
-            tas=row.groundspeed,
-            alt=row.altitude,
-            vs=row.vertical_rate,
-        )
-        fuel = ff * row.d_ts
+    landing_mass = oew + payload + reserve
+    mass = landing_mass
+    landed = True
+    fuel_flows = []
 
-        fuel_flow_every_step.append(ff)
-        fuel_every_step.append(fuel)
-        mass_current -= fuel
-        
-       
-    result_df = flight_data.copy()
+    for _, row in result[::-1].iterrows():                      # last row first
+        if row.altitude > 0:                                    # descent, cruise, climb
+            landed = False
+            ff = float(fuelflow.enroute(mass=mass, tas=row.groundspeed,
+                                        alt=row.altitude, vs=row.vertical_rate))
+        elif landed:                                            # landing roll
+            ff = 0.0
+        else:                                                   # takeoff roll
+            ff = float(fuelflow.takeoff(tas=row.groundspeed, alt=0))
 
-    result_df["fuel_flow"] = fuel_flow_every_step
-    result_df["fuel"] = fuel_every_step
+        fuel_flows.append(ff)
+        mass += ff * row.d_ts                                   # add the fuel back
 
-    result_df["co2_flow"] = emission.co2(
-        result_df["fuel_flow"]
-    )
+    result["fuel_flow"] = fuel_flows[::-1]                      # back to normal order
+    result["fuel"] = result["fuel_flow"] * result["d_ts"]
+    result["co2"] = emission.co2(result["fuel_flow"]) * result["d_ts"] / 1000
 
-    result_df["co2"] = (
-        result_df["co2_flow"] * result_df["d_ts"] / 1000
-    )
-
-    total_fuel = result_df["fuel"].sum()
-    total_co2 = result_df["co2"].sum()
+    mtow = openap.prop.aircraft(airplane)["mtow"]
+    if mass > mtow:
+        print(f"Warning: takeoff mass {mass:,.0f} kg is above MTOW {mtow:,} kg")
 
     return {
-        "fuel_consumed": total_fuel,
-        "co2_emissions": total_co2,
-        "flight_data": result_df,
-        "initial_mass": mass_takeoff_assumed,
-        "final_mass": mass_current
+        "fuel_consumed": result["fuel"].sum(),
+        "co2_emissions": result["co2"].sum(),
+        "takeoff_mass": mass,
+        "landing_mass": landing_mass,
+        "flight_data": result,
     }
-    
-   
