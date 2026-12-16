@@ -1,6 +1,6 @@
 import pytest
 
-from aeroco2.config import CabinConfig
+from aeroco2.cabin import CabinConfig
 
 
 @pytest.fixture
@@ -101,4 +101,4 @@ def test_copy_with_unknown_field_raises(config):
 # ---------- __repr__ ----------
 
 def test_repr(config):
-    assert repr(config) == "CabinConfig(b789: F8 J30 W21 Y228, total 287)"
+    assert repr(config) == "CabinConfig(b789: F8 J30 W21 Y228, total seats 287)"

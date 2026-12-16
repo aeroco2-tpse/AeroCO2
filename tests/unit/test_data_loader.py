@@ -1,7 +1,7 @@
 import pandas as pd
 import pytest
 
-from aeroco2.config import CabinConfig
+from aeroco2.cabin import CabinConfig
 from aeroco2.data_loader import load_flight_data, load_components, load_config
 
 
