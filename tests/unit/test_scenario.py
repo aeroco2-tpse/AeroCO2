@@ -4,7 +4,8 @@ import pytest
 from unittest.mock import patch, call
 
 from aeroco2.cabin import CabinConfig
-from aeroco2.scenario import compare_scenarios
+from aeroco2.calculations import fuel_from_phases
+from aeroco2.scenario import CO2_FACTOR, compare_scenarios, savings_per_component
 
 OEW = 40000
 PAYLOAD = 10000
@@ -137,3 +138,96 @@ def test_savings_exceeding_oew_are_rejected(config, components, cruise_flight):
         compare_scenarios(
             config, components, cruise_flight, 500, PAYLOAD, RESERVE, {"economy_seat": -100}
         )
+
+
+# ---------- Savings per component ----------
+
+@pytest.fixture
+def powered_components(components):
+    """Same components, but the carpet uses 100 W per m2 all the time (5 kW in total)."""
+    return components.assign(power=[0.0, 100.0], duty_cycle=[0.0, 100.0])
+
+
+@pytest.fixture
+def mock_simulate():
+    """Replace simulate_flight: the fuel is always 10 % of the OEW."""
+    def fake_flight(airplane, oew, flight_data, payload, reserve):
+        return {"fuel_consumed": 0.1 * oew}
+
+    with patch("aeroco2.scenario.simulate_flight", side_effect=fake_flight) as mock:
+        yield mock
+
+
+def test_baseline_is_simulated_once(
+    config, components, cruise_flight, mass_changes, mock_simulate
+):
+    savings_per_component(
+        config, components, cruise_flight, OEW, PAYLOAD, RESERVE, mass_changes
+    )
+
+    # baseline, only the seats changed, only the carpet changed
+    simulated_oews = [c.args[1] for c in mock_simulate.call_args_list]
+    assert simulated_oews == pytest.approx([40000, 39990, 39995])
+
+
+def test_unchanged_component_is_not_in_result(
+    config, components, cruise_flight, mock_simulate
+):
+    result = savings_per_component(
+        config, components, cruise_flight, OEW, PAYLOAD, RESERVE,
+        mass_changes={"economy_seat": -10, "carpet": 0}, power_changes={"carpet": 0},
+    )
+
+    assert list(result["component"]) == ["economy_seat"]
+
+
+def test_mass_only_component(config, powered_components, cruise_flight, mock_simulate):
+    result = savings_per_component(
+        config, powered_components, cruise_flight, OEW, PAYLOAD, RESERVE,
+        mass_changes={"economy_seat": -10},
+    )
+
+    row = result.iloc[0]
+    assert row["mass_saved_kg"] == pytest.approx(100)
+    assert row["mass_fuel_saved_kg"] == pytest.approx(10)
+    assert row["power_fuel_saved_kg"] == 0
+    assert row["co2_saved_kg"] == pytest.approx(31.6)
+
+
+def test_power_only_component(config, powered_components, cruise_flight, mock_simulate):
+    result = savings_per_component(
+        config, powered_components, cruise_flight, OEW, PAYLOAD, RESERVE,
+        power_changes={"carpet": -50},
+    )
+
+    # 5 kW reduced by 50 % for the 4 minutes of cruise_flight
+    expected_fuel = fuel_from_phases(2.5, {"cruise": 4})
+    row = result.iloc[0]
+    assert row["component"] == "carpet"
+    assert row["mass_saved_kg"] == 0
+    assert row["mass_fuel_saved_kg"] == 0
+    assert row["power_fuel_saved_kg"] == pytest.approx(expected_fuel)
+    assert row["co2_saved_kg"] == pytest.approx(expected_fuel * CO2_FACTOR)
+    assert mock_simulate.call_count == 1       # only the baseline
+
+
+def test_result_is_sorted_by_co2(config, components, cruise_flight, mock_simulate):
+    # the seats come first in the table, but save less (10 kg) than the carpet (50 kg)
+    result = savings_per_component(
+        config, components, cruise_flight, OEW, PAYLOAD, RESERVE,
+        mass_changes={"economy_seat": -1, "carpet": -50},
+    )
+
+    assert list(result["component"]) == ["carpet", "economy_seat"]
+    assert result["co2_saved_kg"].is_monotonic_decreasing
+
+
+def test_savings_unknown_component_is_rejected(
+    config, components, cruise_flight, mock_simulate
+):
+    with pytest.raises(ValueError, match="Unknown component"):
+        savings_per_component(
+            config, components, cruise_flight, OEW, PAYLOAD, RESERVE, {"spaceship": -10}
+        )
+
+    mock_simulate.assert_not_called()

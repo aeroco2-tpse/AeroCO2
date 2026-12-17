@@ -9,7 +9,7 @@ from aeroco2.cabin import CabinConfig
 from aeroco2.calculations import (adjust_component_masses, adjust_component_power,
                                   component_masses, default_oew)
 from aeroco2.flight_model import phase_times
-from aeroco2.scenario import compare_scenarios
+from aeroco2.scenario import CO2_FACTOR, compare_scenarios, savings_per_component
 
 DATA = Path(__file__).resolve().parents[2] / "data"
 DUTY_CASES = {"Typical": "duty_cycle", "Low": "duty_cycle_min", "High": "duty_cycle_max"}
@@ -60,6 +60,20 @@ def bar_chart(base, new, column, unit):
                       x=table.loc[used, column], orientation="h", marker_color=color,
                       hovertemplate="%{y}: %{x:,.1f} " + unit)
     chart.update_layout(xaxis_title=unit, yaxis_autorange="reversed", height=420, margin_t=40,
+                        legend=dict(orientation="h", y=1.02, yanchor="bottom"))
+    return chart
+
+
+def savings_chart(savings):
+    """CO2 saved by each component, split into weight and power. Largest on top."""
+    names = savings["component"].map(label)
+    chart = go.Figure()
+    for name, column, color in [("From weight", "mass_fuel_saved_kg", "#257de0"),
+                                ("From power", "power_fuel_saved_kg", "#f47230")]:
+        chart.add_bar(name=name, y=names, x=savings[column] * CO2_FACTOR, orientation="h",
+                      marker_color=color, hovertemplate="%{y}: %{x:,.1f} kg")
+    chart.update_layout(barmode="relative", xaxis_title="CO₂ saved per flight (kg)",
+                        yaxis_autorange="reversed", margin_t=40,
                         legend=dict(orientation="h", y=1.02, yanchor="bottom"))
     return chart
 
@@ -155,13 +169,31 @@ if adjusted["config"].total_seats != cabin.total_seats:
 
 # show the results
 st.subheader("Savings")
-c1, c2, c3, c4 = st.columns(4)
-c1.metric("Fuel per flight", f"{result['fuel_saved']:,.1f} kg")
-c2.metric("CO₂ per flight", f"{result['co2_saved']:,.1f} kg")
-c3.metric("Fuel per year", f"{result['fuel_saved'] * flights / 1000:,.1f} t")
-c4.metric("CO₂ per year", f"{result['co2_saved'] * flights / 1000:,.1f} t")
+st.write("Compared with the baseline, this is how much lighter the adjusted cabin is, "
+         "how much less electricity it uses, and how much less CO₂ it causes per flight, "
+         "per passenger and per year for one aircraft.")
+power_cut = baseline["power_kw"] - adjusted["power_kw"]
+co2_per_passenger = f"{result['co2_saved'] / passengers:,.2f} kg" if passengers > 0 else "–"
+c1, c2, c3, c4, c5 = st.columns(5)
+c1.metric("Weight cut", f"{result['oew_saved']:,.1f} kg")
+c2.metric("Power cut", f"{power_cut:,.2f} kW")
+c3.metric("CO₂ per flight", f"{result['co2_saved']:,.1f} kg")
+c4.metric("CO₂ per passenger", co2_per_passenger)
+c5.metric("CO₂ per year", f"{result['co2_saved'] * flights / 1000:,.1f} t")
 st.write(f"From lower weight: **{result['mass_fuel_saved']:,.1f} kg** of fuel per flight. "
          f"From lower power: **{result['power_fuel_saved']:,.1f} kg**.")
+
+st.subheader("Which component saves the most?")
+st.write("CO₂ saved per flight by each changed component on its own.")
+savings = savings_per_component(cabin, components, flight, oew, payload, reserve,
+                                mass_changes, power_changes)
+if savings.empty:
+    st.info("Change a component's weight or power above to see what it saves on its own.")
+else:
+    st.plotly_chart(savings_chart(savings))
+    st.caption("The bars can add up to slightly more or less than the total above, because "
+               "fuel burn does not grow exactly in step with mass. "
+               "Changed quantities are not included here.")
 
 st.subheader("Baseline and adjusted")
 rows = [
@@ -171,11 +203,13 @@ rows = [
     ("OEW (kg)", baseline["oew"], adjusted["oew"]),
     ("Trip fuel (kg)", baseline["fuel_consumed"], adjusted["fuel_consumed"]),
     ("CO₂ (kg)", baseline["co2_emissions"], adjusted["co2_emissions"]),
-    ("CO₂ (kg) per passenger", baseline["co2_emissions"] / passengers, adjusted["co2_emissions"]/passengers),
+    ("CO₂ (kg) per passenger",
+     baseline["co2_emissions"] / passengers if passengers > 0 else float("nan"),
+     adjusted["co2_emissions"] / passengers if passengers > 0 else float("nan")),
 ]
 table = pd.DataFrame(rows, columns=["", "Baseline", "Adjusted"]).set_index("")
 table["Change"] = table["Adjusted"] - table["Baseline"]
-st.table(table.style.format("{:,.1f}"))
+st.table(table.style.format("{:,.1f}", na_rep="–"))
 
 # show charts
 new_components = adjust_component_masses(components, mass_changes)
