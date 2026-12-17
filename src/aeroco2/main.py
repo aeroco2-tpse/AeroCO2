@@ -31,11 +31,8 @@ print(cabinpower)
 flight = openap.FlightGenerator(ac=reference.aircraft, use_synonym=True).complete(dt=10, range_cr= 8_000_000)
 times = flight_model.phase_times(flight)
 print(times)
-
 print(calculations.fuel_from_phases(cabinpower,times))
-
 pprint.pprint(flight)
-
 
 
 ### calculate the reference aircraft cabin mass
