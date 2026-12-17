@@ -1,5 +1,6 @@
 # AeroCO2
 ![Python](https://img.shields.io/badge/Python-3.12-blue) ![Streamlit](https://img.shields.io/badge/dashboard-Streamlit-red) ![OpenAP](https://img.shields.io/badge/flight_model-OpenAP-green)
+
 Software tool for evaluating the CO₂ reduction potential of lighter and more energy-efficient aircraft cabin components.
 
 # About
