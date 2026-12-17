@@ -49,10 +49,15 @@ def simulate_flight(airplane: str, oew: float, flight_data: pd.DataFrame,
     }
 
 def phase_times(flight):
-    """Time spent in each flight phase, in minutes."""
+    """Time spent in each flight phase, in minutes.
+    args : 
+        flight dataframe
+    returns : 
+        dict {"takeoff" : 10 minutes, ....} 
+    """
     step = flight["t"].diff().shift(-1).fillna(0)            # seconds per row
     in_air = flight["altitude"] > 0
-    top = flight["altitude"] > 0.95 * flight["altitude"].max()
+    top = flight["altitude"] > 0.95 * flight["altitude"].max() # is the aircraft near its highes altitudes?
     cruise = flight[top & (flight["vertical_rate"] == 0)]
     start, end = cruise.index[0], cruise.index[-1]           # first and last cruise row
     row = flight.index
@@ -64,4 +69,9 @@ def phase_times(flight):
         "descent": in_air & (row > end),
         "landing": ~in_air & (row > end),
     }
-    return {name: float(step[rows].sum() / 60) for name, rows in phases.items()}
+
+    result_in_minutes ={}                       #create a new temp and empty dictionary
+    for phase, is_phase in phases.items():      #phase= key , is_phase = value true or false
+        seconds = step[is_phase].sum()          # add up the seconds of this phase
+        result_in_minutes[phase] = float(seconds / 60)    # seconds to minutes
+    return result_in_minutes

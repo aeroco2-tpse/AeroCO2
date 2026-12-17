@@ -1,15 +1,19 @@
 # AeroCO2
+![Python](https://img.shields.io/badge/Python-3.11-blue) ![Streamlit](https://img.shields.io/badge/dashboard-Streamlit-red) ![OpenAP](https://img.shields.io/badge/flight_model-OpenAP-green)
 
 Software tool for evaluating the CO₂ reduction potential of lighter and more energy-efficient aircraft cabin components.
 
 # About
 
 AeroCO2 calculates how much fuel and CO₂ can be saved on a reference long-haul flight when cabin components become lighter or use less power. The Boeing 787 is the preferred reference aircraft.
+> [!WARNING]
+> The total fuel has not been validated against real flight data.
 
 # Current status
 
-First runnable prototype: `src/aeroco2/main.py` calculates fuel burn and CO₂ for an example A319 flight using OpenAP and plots the fuel flow. It is adapted from the OpenAP examples (see [Acknowledgements](#acknowledgements)). See [Setup](#setup) and [Usage](#usage) for how to run it.
-
+The dashboard calculates the effect of cabin mass and power on fuel and CO₂
+for 32 aircraft types. The total fuel has not been validated yet, and some
+input values are assumptions (see "Data and assumptions").
 # Requirements
 - Python 3.11 or newer
 - pip
@@ -43,35 +47,49 @@ Install the dependencies:
 pip install -r requirements.txt
 ```
 
-## Usage
+# Usage
 
-From the project root, with the virtual environment active:
+From the project root, with the environment active:
 
 ```bash
-python src/aeroco2/main.py
+streamlit run src/aeroco2/app.py
 ```
 
-A window opens with a plot of the fuel flow over time. After closing it, the total fuel and CO₂ are printed in the terminal.
+The dashboard opens in the browser. Choose an aircraft and cabin in the
+sidebar, change the cabin components, and read the fuel and CO₂ savings.
 
-## Project structure
+# Project structure
 
 ```
 .
 ├── data/
-│   └── flight_a319_opensky.csv   # example flight data (OpenAP)
+│   ├── cabin_configurations.csv   # cabin layouts per airline
+│   └── cabin_components.csv       # mass, power and duty cycle per component
 ├── src/
 │   └── aeroco2/
-│       └── main.py               # fuel and CO2 calculation
-├── requirements.txt              # Python dependencies
+│       ├── app.py                 # Streamlit dashboard
+│       ├── scenario.py            # compares baseline and adjusted cabin
+│       ├── flight_model.py        # flight simulation with OpenAP
+│       ├── calculations.py        # cabin mass, power and OEW
+│       └── cabin.py               # CabinConfig class
+├── tests/
+├── requirements.txt               # Python dependencies
 └── README.md
 ```
 
-## Data and assumptions
+# Data and assumptions
 
-- **Flight data:** `data/flight_a319_opensky.csv` is an Airbus A319 flight from Paris-Le Bourget to Stockholm-Bromma on 2 January 2018, recorded by the [OpenSky Network](https://opensky-network.org). It contains no fuel or mass data, and the take-off and landing phases below about 8,000 ft are missing.
-- **Take-off mass:** assumed to be 66,000 kg.
-- **True airspeed:** the ground speed from the flight data is used as an approximation of true airspeed. This ignores wind.
-- **CO₂ factor:** 3.16 kg CO₂ per kg of fuel (ICAO), as applied by the OpenAP emission model.
+* **Flight data:** generated with the OpenAP flight generator, from take-off
+  to landing. The chosen distance is the cruise distance; climb and descent
+  are added.
+* **Take-off mass:** calculated from OEW, payload, reserve and trip fuel.
+* **OEW:** taken from OpenAP and assumed to include the baseline cabin.
+* **Payload:** entered by the user as passengers, weight per passenger and cargo.
+* **True airspeed:** equal to ground speed, because no wind is assumed.
+* **Cabin power:** converted to fuel with the shaft power method of
+  Scholz et al. (2013). Duty cycles and thrust ratios are assumptions.
+* **CO₂ factor:** 3.16 kg CO₂ per kg of fuel (ICAO).
+* **Not included:** taxi, ground power and wind.
 
 ## Acknowledgements
 

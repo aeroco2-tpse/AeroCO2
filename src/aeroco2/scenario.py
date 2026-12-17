@@ -13,12 +13,12 @@ def compare_scenarios(baseline_config, components, flight, oew, payload, reserve
     """Compare the baseline cabin with an adjusted cabin on the same flight."""
     aircraft = baseline_config.aircraft
 
-    # 1. Adjusted cabin
+    # Adjusted cabin
     adjusted_config = baseline_config.copy_with(**(config_changes or {}))
     adjusted_components = adjust_component_masses(components, mass_changes or {})
     adjusted_components = adjust_component_power(adjusted_components, power_changes or {})
 
-    # 2. Mass effect: two flights with different OEW
+    # Mass effect: two flights with different OEW
     baseline_cabin = cabin_mass(components, baseline_config)
     adjusted_cabin = cabin_mass(adjusted_components, adjusted_config)
     new_oew = adjusted_oew(oew, baseline_cabin, adjusted_cabin)
@@ -27,12 +27,12 @@ def compare_scenarios(baseline_config, components, flight, oew, payload, reserve
     adjusted = simulate_flight(aircraft, new_oew, flight, payload, reserve)
     mass_fuel_saved = baseline["fuel_consumed"] - adjusted["fuel_consumed"]
 
-    # 3. Power effect: saved kW -> saved fuel
+    # Power effect: saved kW -> saved fuel
     baseline_power = cabin_power(components, baseline_config)
     adjusted_power = cabin_power(adjusted_components, adjusted_config)
     power_fuel_saved = calculations.fuel_from_phases(baseline_power - adjusted_power, phase_times(flight))
 
-    # 4. Add both effects
+    # Add both effects
     fuel_saved = mass_fuel_saved + power_fuel_saved
     adjusted["fuel_consumed"] -= power_fuel_saved
     adjusted["co2_emissions"] -= power_fuel_saved * CO2_FACTOR

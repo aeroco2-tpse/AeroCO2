@@ -108,3 +108,4 @@ def test_adjust_then_cabin_mass(components, config):
     adjusted = adjust_component_masses(components, {"economy_seat": -20})
     saved = cabin_mass(components, config) - cabin_mass(adjusted, config)
     assert saved == pytest.approx(200.0)           # 100 seats × 2 kg
+
