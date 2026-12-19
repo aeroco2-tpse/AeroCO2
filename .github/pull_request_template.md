@@ -4,7 +4,7 @@
 
 1. Functionality
 - [ ] Does the code work as intended?
-- [ ] re edge cases and invalid inputs handled?
+- [ ] Are edge cases and invalid inputs handled?
 - [ ] Are there any logical errors?
 
 2. Code Structure and Readability
