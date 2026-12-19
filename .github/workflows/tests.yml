@@ -29,4 +29,20 @@ jobs:
       - name: Tests ausführen
         run: |
           pytest -v
+  docs:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Repository auschecken
+        uses: actions/checkout@v4
 
+      - name: Python installieren
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: pip
+
+      - name: Abhängigkeiten installieren
+        run: pip install -r docs/requirements.txt
+
+      - name: Dokumentation bauen
+        run: sphinx-build -W --keep-going -b html docs docs/_build

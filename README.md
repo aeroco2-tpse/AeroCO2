@@ -14,7 +14,7 @@ The dashboard calculates the effect of cabin mass and power on fuel and CO₂
 for 32 aircraft types. The total fuel has not been validated yet, and some
 input values are assumptions (see "Data and assumptions").
 # Requirements
-- Python 3.11 or newer
+- Python 3.12 or newer
 - pip
 - Git
 - Runs on Windows, macOS and Linux
@@ -64,6 +64,7 @@ sidebar, change the cabin components, and read the fuel and CO₂ savings.
 ├── data/
 │   ├── cabin_configurations.csv   # cabin layouts per airline
 │   └── cabin_components.csv       # mass, power and duty cycle per component
+├── docs/                          # Sphinx documentation
 ├── src/
 │   └── aeroco2/
 │       ├── app.py                 # Streamlit dashboard
@@ -89,6 +90,33 @@ sidebar, change the cabin components, and read the fuel and CO₂ savings.
   Scholz et al. (2013). Duty cycles and thrust ratios are assumptions.
 * **CO₂ factor:** 3.16 kg CO₂ per kg of fuel (ICAO).
 * **Not included:** taxi, ground power and wind.
+
+# Documentation 
+
+The API documentation is generated from the docstrings in `src/aeroco2` with
+[Sphinx](https://www.sphinx-doc.org/). Building it requires Python 3.12 or newer.
+
+From the project root, install the documentation dependencies and build the HTML pages:
+
+```bash
+pip install -r docs/requirements.txt
+sphinx-build -b html docs docs/_build
+```
+
+Then open `docs/_build/index.html` in a browser. The `docs/_build/` folder is not
+tracked by Git.
+
+If you add a new module, regenerate the API pages before building:
+
+```bash
+sphinx-apidoc -f -o docs/api src/aeroco2 src/aeroco2/app.py src/aeroco2/main.py
+```
+
+`app.py` and `main.py` are excluded because they run code when they are imported.
+
+New functions and classes should use the same Google-style docstring format
+(summary, `Args:`, `Returns:`, `Raises:`). The CI builds the documentation with
+warnings treated as errors, so malformed docstrings fail the pull request.
 
 ## Acknowledgements
 
